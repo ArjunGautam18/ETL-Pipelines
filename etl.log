@@ -1,0 +1,37 @@
+2026-03-25 21:51:51,159 - INFO - Starting scheduler
+2026-03-25 21:51:51,161 - INFO - ETL Process Started
+2026-03-25 21:51:51,161 - INFO - Starting data extraction
+2026-03-25 21:51:51,167 - INFO - Extraction completed
+2026-03-25 21:51:51,167 - INFO - Starting transformation
+2026-03-25 21:51:51,173 - INFO - Transformation completed
+2026-03-25 21:51:51,173 - INFO - Starting load process
+2026-03-25 21:51:51,198 - INFO - Data loaded successfully
+2026-03-25 21:51:51,198 - INFO - ETL Process Completed Successfully
+2026-03-26 07:34:27,084 - INFO - ETL Process Started
+2026-03-26 07:35:05,938 - INFO - ETL Process Started
+2026-03-26 07:35:05,938 - INFO - Starting data extraction
+2026-03-26 07:35:05,970 - INFO - Extraction completed
+2026-03-26 07:35:05,970 - INFO - Starting transformation
+2026-03-26 07:35:05,984 - INFO - Transformation completed
+2026-03-26 07:35:05,984 - INFO - Starting load process
+2026-03-26 07:35:06,009 - INFO - Data loaded successfully
+2026-03-26 07:35:06,009 - INFO - ETL Process Completed Successfully
+2026-03-26 10:15:22,418 - INFO - Running ETL once
+2026-03-26 10:15:22,419 - INFO - ETL Process Started
+2026-03-26 10:15:22,419 - INFO - Starting data extraction
+2026-03-26 10:15:22,435 - INFO - Extraction completed
+2026-03-26 10:15:22,435 - INFO - Starting transformation
+2026-03-26 10:15:22,451 - INFO - Transformation completed
+2026-03-26 10:15:22,451 - INFO - Starting load process
+2026-03-26 10:15:22,474 - INFO - Data loaded successfully
+2026-03-26 10:15:22,474 - INFO - ETL Process Completed Successfully
+2026-03-26 10:16:02,673 - INFO - Starting scheduler
+2026-03-26 10:16:02,674 - INFO - ETL Process Started
+2026-03-26 10:16:02,674 - INFO - Starting data extraction
+2026-03-26 10:16:02,678 - INFO - Extraction completed
+2026-03-26 10:16:02,678 - INFO - Starting transformation
+2026-03-26 10:16:02,685 - INFO - Transformation completed
+2026-03-26 10:16:02,685 - INFO - Starting load process
+2026-03-26 10:16:02,708 - INFO - Data loaded successfully
+2026-03-26 10:16:02,708 - INFO - ETL Process Completed Successfully
+2026-03-26 10:17:03,698 - INFO - Generating charts

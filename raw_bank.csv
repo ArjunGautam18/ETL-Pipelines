@@ -1,0 +1,901 @@
+Customer_ID,Full_Name,Age,Gender,Occupation,Branch,Account_Type,Account_Open_Date,Account_Balance_NPR,Credit_Score,KYC_Status,Risk_Level,Mobile_Number,Email,Data_Source_System,ETL_Batch_ID,Record_Created_At
+CUST-00001,Customer_1,56.0,Male,Self-Employed,Kathmandu,Current,2022-12-28,1395586.1,318.0,Expired,Low,9812729224.0,customer1@email.com,Core Banking System (CBS),BATCH-CBS-027,2024-12-25 00:00:00
+CUST-00002,Customer_2,69.0,Male,Salaried,Hetauda,Fixed Deposit,2015-08-18,1593147.08,753.0,Verified,,9862405812.0,customer2@email.com,Core Banking System (CBS),BATCH-CBS-003,2023-05-21 00:00:00
+CUST-00003,Customer_3,46.0,Male,Salaried,Pokhara,Loan Account,2013-04-03,919234.27,781.0,Pending,Medium,9873100462.0,customer3@email.com,Core Banking System (CBS),BATCH-CBS-011,2024-12-19 00:00:00
+CUST-00004,Customer_4,32.0,Female,Government,Bhaktapur,Savings,2016-12-01,1684340.74,893.0,Verified,Low,9815843091.0,customer4@email.com,Core Banking System (CBS),BATCH-CBS-020,2023-01-12 00:00:00
+CUST-00005,Customer_5,60.0,Female,Government,Biratnagar,Business,2017-10-27,1538066.56,696.0,Verified,Low,9895318289.0,customer5@email.com,Core Banking System (CBS),BATCH-CBS-025,2023-12-06 00:00:00
+CUST-00006,Customer_6,25.0,Female,Retired,Bhaktapur,Current,2018-05-15,133405.72,578.0,Verified,High,9861926331.0,customer6@email.com,Core Banking System (CBS),BATCH-CBS-020,2024-05-23 00:00:00
+CUST-00007,Customer_7,38.0,Female,Retired,Pokhara,Loan Account,2022-05-24,92676.67,664.0,Verified,Medium,N/A,customer7@email.com,Core Banking System (CBS),BATCH-CBS-020,2023-12-22 00:00:00
+CUST-00008,Customer_8,56.0,Male,Retired,Pokhara,Fixed Deposit,2020-11-24,1241990.56,630.0,Verified,Low,9844044361.0,customer8@email.com,Core Banking System (CBS),BATCH-CBS-013,2024-06-19 00:00:00
+CUST-00009,Customer_9,36.0,Female,Salaried,Pokhara,Savings,2017-03-10,695479.4,643.0,Verified,Low,9812179995.0,customer9@email.com,Core Banking System (CBS),BATCH-CBS-025,2024-06-13 00:00:00
+CUST-00010,Customer_10,40.0,Male,Self-Employed,Dharan,Current,2018-12-12,419052.45,754.0,Rejected,Low,N/A,N/A,Core Banking System (CBS),BATCH-CBS-011,2023-09-23 00:00:00
+CUST-00011,Customer_11,28.0,Male,Student,Lalitpur,Savings,2016-01-08,1159720.22,364.0,Verified,Medium,9819067690.0,customer11@email.com,Core Banking System (CBS),BATCH-CBS-001,2023-06-20 00:00:00
+CUST-00012,Customer_12,28.0,Male,Retired,Butwal,Business,2014-07-09,683784.86,375.0,Verified,Low,9856278607.0,customer12@email.com,Core Banking System (CBS),BATCH-CBS-021,2024-01-16 00:00:00
+CUST-00013,Customer_13,,Male,Self-Employed,Bhaktapur,Fixed Deposit,2017-05-31,1074989.57,442.0,Pending,High,N/A,customer13@email.com,Core Banking System (CBS),BATCH-CBS-009,2023-05-10 00:00:00
+CUST-00014,Customer_14,53.0,Male,Business,Hetauda,Savings,2015-12-28,920778.2,772.0,Verified,Low,9898195059.0,customer14@email.com,Core Banking System (CBS),BATCH-CBS-026,2023-10-03 00:00:00
+CUST-00015,Customer_15,,Male,Retired,Dharan,Loan Account,2018-01-17,1169947.45,716.0,Verified,Low,9894323222.0,customer15@email.com,Core Banking System (CBS),BATCH-CBS-015,2023-12-06 00:00:00
+CUST-00016,Customer_16,41.0,Male,Student,Hetauda,Fixed Deposit,2014-06-25,801200.68,604.0,Pending,Medium,9823913528.0,customer16@email.com,Core Banking System (CBS),BATCH-CBS-016,2023-01-31 00:00:00
+CUST-00017,Customer_17,20.0,Female,Business,Butwal,Loan Account,2022-06-04,1395637.48,796.0,Verified,,N/A,N/A,Core Banking System (CBS),BATCH-CBS-008,2023-12-10 00:00:00
+CUST-00018,Customer_18,39.0,Male,Business,Butwal,Savings,2020-09-20,360954.48,590.0,Pending,Medium,N/A,customer18@email.com,Core Banking System (CBS),BATCH-CBS-012,2024-03-15 00:00:00
+CUST-00019,Customer_19,19.0,Male,Student,Biratnagar,Fixed Deposit,2020-01-04,1048026.915,401.0,Pending,Low,9827905932.0,customer19@email.com,Core Banking System (CBS),BATCH-CBS-018,2023-10-06 00:00:00
+CUST-00020,Customer_20,41.0,Male,Retired,Pokhara,Loan Account,2016-11-04,823910.77,566.0,Verified,Medium,9815950635.0,customer20@email.com,Core Banking System (CBS),BATCH-CBS-013,2024-06-20 00:00:00
+CUST-00021,Customer_21,61.0,Female,Salaried,Lalitpur,Business,2021-07-14,1748760.89,302.0,Verified,Medium,9857284777.0,customer21@email.com,Core Banking System (CBS),BATCH-CBS-014,2023-03-07 00:00:00
+CUST-00022,Customer_22,47.0,Male,Retired,Biratnagar,Business,2019-10-10,1030956.87,384.0,Verified,Low,9883284724.0,customer22@email.com,Core Banking System (CBS),BATCH-CBS-006,2023-09-27 00:00:00
+CUST-00023,Customer_23,55.0,Male,Student,Kathmandu,Savings,2018-02-02,1946247.59,627.0,Verified,Low,9855439043.0,customer23@email.com,Core Banking System (CBS),BATCH-CBS-022,2024-12-30 00:00:00
+CUST-00024,Customer_24,19.0,Male,Student,Dharan,Fixed Deposit,2013-02-15,1204268.86,749.0,Verified,Low,9896274567.0,customer24@email.com,Core Banking System (CBS),BATCH-CBS-019,2024-08-13 00:00:00
+CUST-00025,Customer_25,38.0,Male,Business,Dharan,Current,2015-03-04,448474.28,753.0,Expired,Low,9833500064.0,customer25@email.com,Core Banking System (CBS),BATCH-CBS-022,2024-10-04 00:00:00
+CUST-00026,Customer_26,50.0,Male,Self-Employed,Lalitpur,Fixed Deposit,2017-07-26,1643759.48,520.0,Verified,High,9872360629.0,customer26@email.com,Core Banking System (CBS),BATCH-CBS-013,2023-03-20 00:00:00
+CUST-00027,Customer_27,29.0,Male,Retired,Butwal,Business,2021-08-22,690820.17,453.0,Verified,Low,9874227366.0,customer27@email.com,Core Banking System (CBS),BATCH-CBS-003,2024-05-23 00:00:00
+CUST-00028,Customer_28,39.0,Male,Retired,Hetauda,Loan Account,2022-09-05,695890.81,311.0,Verified,High,9894790150.0,customer28@email.com,Core Banking System (CBS),BATCH-CBS-025,2024-04-11 00:00:00
+CUST-00029,Customer_29,61.0,Male,Retired,Dharan,Current,2015-12-09,64577.56,432.0,Verified,Medium,9834464938.0,customer29@email.com,Core Banking System (CBS),BATCH-CBS-020,2024-06-07 00:00:00
+CUST-00030,Customer_30,42.0,Male,Self-Employed,Lalitpur,Savings,2016-03-05,1097881.9,603.0,Verified,Medium,9828099607.0,customer30@email.com,Core Banking System (CBS),BATCH-CBS-010,2024-01-04 00:00:00
+CUST-00031,Customer_31,66.0,Female,Student,Dharan,Current,2014-01-15,1069312.58,592.0,Verified,Medium,9818469210.0,customer31@email.com,Core Banking System (CBS),BATCH-CBS-026,2023-02-26 00:00:00
+CUST-00032,Customer_32,44.0,Female,Salaried,Dharan,Savings,2020-04-26,712626.98,599.0,Expired,Low,9871428713.0,customer32@email.com,Core Banking System (CBS),BATCH-CBS-008,2024-05-26 00:00:00
+CUST-00033,Customer_33,59.0,Male,Retired,Pokhara,Current,2015-01-16,1788540.31,342.0,Verified,Low,9814963880.0,N/A,Core Banking System (CBS),BATCH-CBS-023,2024-08-03 00:00:00
+CUST-00034,Customer_34,45.0,Male,Government,Kathmandu,Savings,2021-03-24,258368.05,642.0,Expired,Low,9849385195.0,N/A,Core Banking System (CBS),BATCH-CBS-003,2023-06-20 00:00:00
+CUST-00035,Customer_35,33.0,Female,Retired,Pokhara,Savings,2019-07-09,660868.93,625.0,Verified,Medium,N/A,customer35@email.com,Core Banking System (CBS),BATCH-CBS-003,2024-01-12 00:00:00
+CUST-00036,Customer_36,32.0,Male,Student,Kathmandu,Current,2016-10-28,643843.95,797.0,Pending,Low,9815879578.0,customer36@email.com,Core Banking System (CBS),BATCH-CBS-009,2023-06-11 00:00:00
+CUST-00037,Customer_37,64.0,Male,Government,Dharan,Current,2022-11-06,185488.88,663.0,Pending,Medium,9836772387.0,customer37@email.com,Core Banking System (CBS),BATCH-CBS-005,2023-09-19 00:00:00
+CUST-00038,Customer_38,68.0,Female,Self-Employed,Biratnagar,Current,2016-10-22,962809.64,726.0,Verified,Low,9815624520.0,customer38@email.com,Core Banking System (CBS),BATCH-CBS-013,2023-04-16 00:00:00
+CUST-00039,Customer_39,61.0,Male,Salaried,Hetauda,Business,2018-06-05,1375881.65,,Verified,Low,9852358553.0,customer39@email.com,Core Banking System (CBS),BATCH-CBS-023,2023-12-06 00:00:00
+CUST-00040,Customer_40,69.0,Male,Self-Employed,Butwal,Current,2021-12-16,1023802.37,706.0,Verified,Low,9851617680.0,customer40@email.com,Core Banking System (CBS),BATCH-CBS-026,2024-11-21 00:00:00
+CUST-00041,Customer_41,20.0,Male,Retired,Dharan,Fixed Deposit,2013-04-01,314798.39,635.0,Pending,High,9879173614.0,customer41@email.com,Core Banking System (CBS),BATCH-CBS-021,2023-04-29 00:00:00
+CUST-00042,Customer_42,54.0,Female,Salaried,Kathmandu,Current,2013-07-26,755194.64,416.0,Verified,Medium,9863448727.0,customer42@email.com,Core Banking System (CBS),BATCH-CBS-005,2023-08-22 00:00:00
+CUST-00043,Customer_43,68.0,Male,Salaried,Kathmandu,Savings,2021-09-24,6187.45,423.0,Verified,Low,9882884346.0,customer43@email.com,Core Banking System (CBS),BATCH-CBS-024,2024-06-05 00:00:00
+CUST-00044,Customer_44,24.0,Female,Retired,Kathmandu,Savings,2017-10-29,1736733.91,698.0,Verified,Medium,9873538641.0,N/A,Core Banking System (CBS),BATCH-CBS-013,2023-01-03 00:00:00
+CUST-00045,Customer_45,38.0,Other,Retired,Dharan,Loan Account,2021-09-07,169949.5,,Verified,Low,9843999198.0,customer45@email.com,Core Banking System (CBS),BATCH-CBS-011,2023-02-15 00:00:00
+CUST-00046,Customer_46,26.0,Male,Salaried,Lalitpur,Business,2015-09-27,1194958.89,623.0,Verified,High,9814915156.0,customer46@email.com,Core Banking System (CBS),BATCH-CBS-012,2023-01-13 00:00:00
+CUST-00047,Customer_47,,Male,Government,Biratnagar,Loan Account,2013-09-02,1972527.73,440.0,Verified,Medium,9896825515.0,customer47@email.com,Core Banking System (CBS),BATCH-CBS-004,2023-09-08 00:00:00
+CUST-00048,Customer_48,35.0,Male,Business,Lalitpur,Current,2021-04-11,1073644.7,769.0,Verified,Low,9835649468.0,N/A,Core Banking System (CBS),BATCH-CBS-003,2023-02-17 00:00:00
+CUST-00049,Customer_49,21.0,Male,Retired,Butwal,Loan Account,2017-05-31,1848159.48,633.0,Expired,,9848401154.0,customer49@email.com,Core Banking System (CBS),BATCH-CBS-001,2024-04-28 00:00:00
+CUST-00050,Customer_50,42.0,Male,Business,Dharan,Savings,2014-12-19,472996.95,672.0,Verified,Low,N/A,customer50@email.com,Core Banking System (CBS),BATCH-CBS-010,2024-01-08 00:00:00
+CUST-00051,Customer_51,31.0,Female,Government,Kathmandu,Loan Account,2019-09-24,1520150.86,863.0,Verified,High,9816416148.0,customer51@email.com,Core Banking System (CBS),BATCH-CBS-015,2024-01-28 00:00:00
+CUST-00052,Customer_52,67.0,Female,Salaried,Biratnagar,Fixed Deposit,2017-04-18,1063000.24,793.0,Rejected,Low,9898010774.0,customer52@email.com,Core Banking System (CBS),BATCH-CBS-012,2023-06-03 00:00:00
+CUST-00053,Customer_53,,Female,Government,Biratnagar,Current,2015-02-03,1441311.61,838.0,Pending,Medium,9854550177.0,customer53@email.com,Core Banking System (CBS),BATCH-CBS-025,2023-07-03 00:00:00
+CUST-00054,Customer_54,43.0,Male,Retired,Bhaktapur,Loan Account,2019-12-09,1048026.915,,Expired,Low,9846670512.0,customer54@email.com,Core Banking System (CBS),BATCH-CBS-009,2023-02-06 00:00:00
+CUST-00055,Customer_55,,Female,Self-Employed,Butwal,Savings,2018-05-06,296330.44,590.0,Verified,Medium,9826706752.0,N/A,Core Banking System (CBS),BATCH-CBS-004,2024-07-20 00:00:00
+CUST-00056,Customer_56,,Female,Salaried,Hetauda,Current,2013-08-22,267100.74,443.0,Verified,Medium,9859394697.0,customer56@email.com,Core Banking System (CBS),BATCH-CBS-005,2024-11-02 00:00:00
+CUST-00057,Customer_57,45.0,Female,Student,Hetauda,Savings,2017-08-04,1374643.85,405.0,Verified,Medium,9868646621.0,customer57@email.com,Core Banking System (CBS),BATCH-CBS-003,2024-03-05 00:00:00
+CUST-00058,Customer_58,64.0,Male,Business,Biratnagar,Business,2017-09-15,1689036.9,719.0,Pending,Medium,9863690013.0,N/A,Core Banking System (CBS),BATCH-CBS-006,2023-08-18 00:00:00
+CUST-00059,Customer_59,24.0,Female,Government,Dharan,Fixed Deposit,2020-04-08,1499482.85,301.0,Verified,High,9869020451.0,customer59@email.com,Core Banking System (CBS),BATCH-CBS-014,2023-11-26 00:00:00
+CUST-00060,Customer_60,61.0,Male,Salaried,Kathmandu,Business,2017-11-18,61913.83,888.0,Verified,Low,9861894582.0,customer60@email.com,Core Banking System (CBS),BATCH-CBS-015,2023-09-12 00:00:00
+CUST-00061,Customer_61,25.0,Male,Government,Kathmandu,Fixed Deposit,2016-10-27,1734562.75,389.0,Verified,Low,N/A,customer61@email.com,Core Banking System (CBS),BATCH-CBS-018,2024-03-02 00:00:00
+CUST-00062,Customer_62,64.0,Male,Retired,Biratnagar,Loan Account,2021-05-19,708939.19,644.0,Verified,Low,N/A,customer62@email.com,Core Banking System (CBS),BATCH-CBS-018,2023-11-24 00:00:00
+CUST-00063,Customer_63,52.0,Female,Retired,Lalitpur,Current,2018-09-13,794930.5,649.0,Verified,High,9876599269.0,customer63@email.com,Core Banking System (CBS),BATCH-CBS-017,2023-10-05 00:00:00
+CUST-00064,Customer_64,31.0,Female,Retired,Butwal,Loan Account,2013-04-01,210633.46,758.0,Verified,Low,9876776459.0,customer64@email.com,Core Banking System (CBS),BATCH-CBS-014,2023-03-21 00:00:00
+CUST-00065,Customer_65,34.0,Male,Retired,Kathmandu,Fixed Deposit,2016-04-12,1475073.01,562.0,Verified,,9859304469.0,customer65@email.com,Core Banking System (CBS),BATCH-CBS-004,2024-08-08 00:00:00
+CUST-00066,Customer_66,53.0,Male,Government,Biratnagar,Fixed Deposit,2017-04-21,365385.47,650.0,Verified,Medium,9879696025.0,customer66@email.com,Core Banking System (CBS),BATCH-CBS-001,2024-01-17 00:00:00
+CUST-00067,Customer_67,,Male,Student,Kathmandu,Fixed Deposit,2014-08-20,1128366.22,407.0,Rejected,Low,9845798645.0,customer67@email.com,Core Banking System (CBS),BATCH-CBS-003,2023-05-03 00:00:00
+CUST-00068,Customer_68,57.0,Male,Retired,Hetauda,Savings,2013-02-21,1048026.915,885.0,Pending,Low,9821087928.0,customer68@email.com,Core Banking System (CBS),BATCH-CBS-012,2024-05-29 00:00:00
+CUST-00069,Customer_69,21.0,Male,Salaried,Biratnagar,Current,2021-06-21,179319.45,338.0,Expired,Low,9866975380.0,customer69@email.com,Core Banking System (CBS),BATCH-CBS-018,2024-11-20 00:00:00
+CUST-00070,Customer_70,19.0,Male,Retired,Butwal,Loan Account,2013-04-24,1071135.79,458.0,Pending,,N/A,customer70@email.com,Core Banking System (CBS),BATCH-CBS-003,2023-02-23 00:00:00
+CUST-00071,Customer_71,23.0,Female,Self-Employed,Biratnagar,Loan Account,2022-03-22,467199.61,882.0,Verified,Low,9867795113.0,customer71@email.com,Core Banking System (CBS),BATCH-CBS-020,2023-07-03 00:00:00
+CUST-00072,Customer_72,59.0,Male,Retired,Bhaktapur,Business,2019-11-27,686510.8,611.0,Verified,Low,9890859912.0,customer72@email.com,Core Banking System (CBS),BATCH-CBS-020,2023-08-17 00:00:00
+CUST-00073,Customer_73,21.0,Male,Government,Biratnagar,Fixed Deposit,2014-05-04,948465.91,540.0,Verified,High,9834220459.0,customer73@email.com,Core Banking System (CBS),BATCH-CBS-026,2024-06-12 00:00:00
+CUST-00074,Customer_74,46.0,Male,Retired,Biratnagar,Fixed Deposit,2014-02-22,710853.5,744.0,Verified,High,9883212334.0,customer74@email.com,Core Banking System (CBS),BATCH-CBS-011,2023-02-17 00:00:00
+CUST-00075,Customer_75,35.0,Female,Self-Employed,Dharan,Fixed Deposit,2013-06-03,1297996.86,597.0,Verified,Low,9849428661.0,customer75@email.com,Core Banking System (CBS),BATCH-CBS-028,2024-02-15 00:00:00
+CUST-00076,Customer_76,,Female,Government,Hetauda,Loan Account,2018-05-08,959684.62,335.0,Verified,Low,9853112268.0,customer76@email.com,Core Banking System (CBS),BATCH-CBS-013,2023-03-12 00:00:00
+CUST-00077,Customer_77,61.0,Male,Government,Butwal,Business,2019-03-11,1168814.77,383.0,Verified,Low,N/A,N/A,Core Banking System (CBS),BATCH-CBS-001,2024-04-21 00:00:00
+CUST-00078,Customer_78,51.0,Male,Government,Dharan,Savings,2014-03-03,1473908.13,751.0,Verified,Medium,9820746667.0,customer78@email.com,Core Banking System (CBS),BATCH-CBS-010,2023-10-17 00:00:00
+CUST-00079,Customer_79,27.0,Female,Salaried,Biratnagar,Current,2017-04-23,1115926.79,684.0,Verified,Medium,9854012664.0,N/A,Core Banking System (CBS),BATCH-CBS-014,2023-11-15 00:00:00
+CUST-00080,Customer_80,53.0,Male,Government,Butwal,Savings,2020-01-03,1048026.915,471.0,Verified,Low,9898707076.0,customer80@email.com,Core Banking System (CBS),BATCH-CBS-013,2023-12-02 00:00:00
+CUST-00081,Customer_81,31.0,Female,Salaried,Bhaktapur,Loan Account,2013-10-20,1129352.63,675.0,Pending,Low,9849680122.0,N/A,Core Banking System (CBS),BATCH-CBS-025,2023-03-30 00:00:00
+CUST-00082,Customer_82,48.0,Female,Government,Butwal,Fixed Deposit,2022-12-22,758166.48,661.0,Verified,Medium,9851137177.0,customer82@email.com,Core Banking System (CBS),BATCH-CBS-003,2024-07-20 00:00:00
+CUST-00083,Customer_83,65.0,Female,Retired,Kathmandu,Current,2019-10-31,675556.22,858.0,Verified,Medium,9869849800.0,N/A,Core Banking System (CBS),BATCH-CBS-024,2024-04-12 00:00:00
+CUST-00084,Customer_84,32.0,Male,Self-Employed,Dharan,Loan Account,2014-11-11,1048026.915,440.0,Verified,Low,9890882505.0,customer84@email.com,Core Banking System (CBS),BATCH-CBS-029,2023-01-09 00:00:00
+CUST-00085,Customer_85,25.0,Female,Business,Butwal,Loan Account,2019-08-28,1215502.89,417.0,Verified,Medium,9867192331.0,N/A,Core Banking System (CBS),BATCH-CBS-018,2024-01-13 00:00:00
+CUST-00086,Customer_86,31.0,Male,Government,Hetauda,Loan Account,2013-08-11,489461.96,,Verified,Low,9832366682.0,customer86@email.com,Core Banking System (CBS),BATCH-CBS-029,2023-07-25 00:00:00
+CUST-00087,Customer_87,40.0,Female,Self-Employed,Bhaktapur,Current,2013-04-01,1048026.915,519.0,Verified,Low,9869580374.0,customer87@email.com,Core Banking System (CBS),BATCH-CBS-008,2023-10-26 00:00:00
+CUST-00088,Customer_88,,Male,Self-Employed,Pokhara,Current,2016-07-01,661366.61,325.0,Verified,,9857183837.0,customer88@email.com,Core Banking System (CBS),BATCH-CBS-019,2024-07-31 00:00:00
+CUST-00089,Customer_89,38.0,Female,Student,Biratnagar,Business,2015-08-08,1867449.96,820.0,Verified,Medium,9870012727.0,customer89@email.com,Core Banking System (CBS),BATCH-CBS-017,2023-11-08 00:00:00
+CUST-00090,Customer_90,33.0,Male,Business,Butwal,Business,2017-07-06,16061.19,309.0,Expired,Low,9815684813.0,customer90@email.com,Core Banking System (CBS),BATCH-CBS-006,2024-09-29 00:00:00
+CUST-00091,Customer_91,62.0,Male,Student,Biratnagar,Current,2013-04-19,451440.26,677.0,Expired,High,9857319709.0,customer91@email.com,Core Banking System (CBS),BATCH-CBS-022,2023-12-06 00:00:00
+CUST-00092,Customer_92,35.0,Male,Self-Employed,Lalitpur,Current,2021-05-03,731348.28,883.0,Verified,Low,9892523968.0,customer92@email.com,Core Banking System (CBS),BATCH-CBS-013,2024-04-20 00:00:00
+CUST-00093,Customer_93,64.0,Male,Salaried,Kathmandu,Current,2017-12-29,976131.79,451.0,Verified,Medium,9868376726.0,customer93@email.com,Core Banking System (CBS),BATCH-CBS-006,2024-01-13 00:00:00
+CUST-00094,Customer_94,41.0,Male,Retired,Dharan,Current,2016-12-17,1701784.22,348.0,Verified,Low,9846850196.0,customer94@email.com,Core Banking System (CBS),BATCH-CBS-005,2024-08-28 00:00:00
+CUST-00095,Customer_95,43.0,Female,Student,Kathmandu,Business,2017-07-28,176687.36,453.0,Verified,High,9895828117.0,customer95@email.com,Core Banking System (CBS),BATCH-CBS-009,2024-05-20 00:00:00
+CUST-00096,Customer_96,42.0,Male,Business,Lalitpur,Loan Account,2019-02-18,1048026.915,592.0,Verified,High,9817698469.0,N/A,Core Banking System (CBS),BATCH-CBS-010,2023-07-20 00:00:00
+CUST-00097,Customer_97,62.0,Male,Government,Lalitpur,Fixed Deposit,2019-04-11,1048026.915,879.0,Verified,Low,9820071854.0,customer97@email.com,Core Banking System (CBS),BATCH-CBS-009,2024-07-13 00:00:00
+CUST-00098,Customer_98,58.0,Female,Government,Dharan,Business,2016-10-24,1684785.76,349.0,Expired,High,9895565484.0,N/A,Core Banking System (CBS),BATCH-CBS-016,2023-09-09 00:00:00
+CUST-00099,Customer_99,46.0,Male,Business,Butwal,Current,2014-06-13,104219.32,830.0,Verified,Medium,N/A,customer99@email.com,Core Banking System (CBS),BATCH-CBS-005,2023-06-04 00:00:00
+CUST-00100,Customer_100,32.0,Female,Government,Lalitpur,Business,2016-11-28,37466.72,359.0,Verified,Medium,9858762794.0,customer100@email.com,Core Banking System (CBS),BATCH-CBS-003,2023-01-07 00:00:00
+CUST-00101,Customer_101,62.0,Female,Government,Pokhara,Savings,2018-10-09,1394225.96,466.0,Pending,Low,9878865239.0,N/A,Core Banking System (CBS),BATCH-CBS-006,2024-02-24 00:00:00
+CUST-00102,Customer_102,18.0,Male,Student,Biratnagar,Current,2017-11-23,1994513.81,501.0,Verified,Medium,9831473054.0,customer102@email.com,Core Banking System (CBS),BATCH-CBS-014,2023-01-25 00:00:00
+CUST-00103,Customer_103,42.0,Female,Business,Biratnagar,Savings,2019-05-24,1793323.92,445.0,Verified,High,9814179623.0,customer103@email.com,Core Banking System (CBS),BATCH-CBS-009,2023-08-27 00:00:00
+CUST-00104,Customer_104,24.0,Male,Retired,Bhaktapur,Current,2013-04-02,1048026.915,738.0,Rejected,Low,9829163535.0,customer104@email.com,Core Banking System (CBS),BATCH-CBS-014,2024-07-08 00:00:00
+CUST-00105,Customer_105,26.0,Female,Salaried,Hetauda,Business,2020-11-20,1834873.83,541.0,Verified,High,9891547054.0,customer105@email.com,Core Banking System (CBS),BATCH-CBS-010,2023-12-21 00:00:00
+CUST-00106,Customer_106,,Male,Salaried,Lalitpur,Loan Account,2013-04-01,11594.71,,Verified,Low,9868810561.0,customer106@email.com,Core Banking System (CBS),BATCH-CBS-016,2024-10-13 00:00:00
+CUST-00107,Customer_107,18.0,Male,Government,Lalitpur,Fixed Deposit,2020-04-28,1950159.26,860.0,Verified,Low,9814670638.0,customer107@email.com,Core Banking System (CBS),BATCH-CBS-026,2024-12-11 00:00:00
+CUST-00108,Customer_108,61.0,Female,Salaried,Pokhara,Current,2016-08-03,982006.81,782.0,Verified,Medium,9826942307.0,customer108@email.com,Core Banking System (CBS),BATCH-CBS-003,2023-01-10 00:00:00
+CUST-00109,Customer_109,25.0,Male,Business,Kathmandu,Business,2018-09-16,1446069.3,407.0,Verified,Medium,9819023909.0,customer109@email.com,Core Banking System (CBS),BATCH-CBS-012,2023-12-10 00:00:00
+CUST-00110,Customer_110,41.0,Female,Business,Kathmandu,Loan Account,2020-05-20,1641902.08,525.0,Verified,Medium,N/A,customer110@email.com,Core Banking System (CBS),BATCH-CBS-009,2023-01-02 00:00:00
+CUST-00111,Customer_111,28.0,Female,Self-Employed,Biratnagar,Business,2013-05-27,1437196.08,731.0,Verified,Low,9896592295.0,customer111@email.com,Core Banking System (CBS),BATCH-CBS-008,2024-11-04 00:00:00
+CUST-00112,Customer_112,68.0,Female,Self-Employed,Biratnagar,Savings,2014-04-22,1070538.43,718.0,Pending,High,9859167775.0,customer112@email.com,Core Banking System (CBS),BATCH-CBS-024,2024-01-21 00:00:00
+CUST-00113,Customer_113,34.0,Female,Salaried,Butwal,Fixed Deposit,2018-05-25,953762.35,754.0,Verified,Low,9858607028.0,customer113@email.com,Core Banking System (CBS),BATCH-CBS-021,2023-11-11 00:00:00
+CUST-00114,Customer_114,25.0,Male,Retired,Dharan,Business,2022-07-07,1677326.53,459.0,Verified,,9861385847.0,customer114@email.com,Core Banking System (CBS),BATCH-CBS-016,2023-04-17 00:00:00
+CUST-00115,Customer_115,52.0,Male,Self-Employed,Hetauda,Current,2019-06-08,410950.04,822.0,Verified,Low,9886134287.0,customer115@email.com,Core Banking System (CBS),BATCH-CBS-020,2023-07-30 00:00:00
+CUST-00116,Customer_116,52.0,Female,Self-Employed,Pokhara,Loan Account,2014-08-26,1936020.14,889.0,Pending,Medium,9814346684.0,customer116@email.com,Core Banking System (CBS),BATCH-CBS-020,2024-06-26 00:00:00
+CUST-00117,Customer_117,,Male,Business,Dharan,Business,2017-09-12,1422194.01,376.0,Verified,High,9891214453.0,customer117@email.com,Core Banking System (CBS),BATCH-CBS-007,2023-09-01 00:00:00
+CUST-00118,Customer_118,22.0,Female,Retired,Dharan,Loan Account,2015-02-04,399814.35,808.0,Verified,Medium,9830594121.0,customer118@email.com,Core Banking System (CBS),BATCH-CBS-015,2024-03-05 00:00:00
+CUST-00119,Customer_119,59.0,Female,Government,Bhaktapur,Current,2013-11-26,1472758.12,740.0,Verified,Medium,9870387584.0,customer119@email.com,Core Banking System (CBS),BATCH-CBS-004,2024-05-18 00:00:00
+CUST-00120,Customer_120,56.0,Female,Salaried,Dharan,Fixed Deposit,2018-09-23,1060150.21,553.0,Verified,Low,9859790013.0,customer120@email.com,Core Banking System (CBS),BATCH-CBS-005,2023-03-03 00:00:00
+CUST-00121,Customer_121,58.0,Male,Self-Employed,Bhaktapur,Fixed Deposit,2018-09-03,1414752.96,619.0,Verified,Medium,9859930790.0,customer121@email.com,Core Banking System (CBS),BATCH-CBS-010,2023-05-26 00:00:00
+CUST-00122,Customer_122,,Male,Retired,Dharan,Current,2015-07-24,1535791.22,562.0,Pending,Low,9869584522.0,customer122@email.com,Core Banking System (CBS),BATCH-CBS-001,2024-12-29 00:00:00
+CUST-00123,Customer_123,24.0,Male,Retired,Pokhara,Loan Account,2014-02-12,175493.07,896.0,Verified,Low,9820319387.0,customer123@email.com,Core Banking System (CBS),BATCH-CBS-013,2023-10-14 00:00:00
+CUST-00124,Customer_124,26.0,Male,Salaried,Bhaktapur,Business,2013-10-19,1012701.81,853.0,Verified,Low,9887030477.0,customer124@email.com,Core Banking System (CBS),BATCH-CBS-011,2023-04-06 00:00:00
+CUST-00125,Customer_125,25.0,Female,Retired,Kathmandu,Current,2015-09-10,1864096.67,673.0,Verified,,9828481124.0,customer125@email.com,Core Banking System (CBS),BATCH-CBS-027,2023-02-14 00:00:00
+CUST-00126,Customer_126,29.0,Male,Retired,Bhaktapur,Savings,2021-04-18,641963.74,466.0,Pending,Medium,9881062902.0,customer126@email.com,Core Banking System (CBS),BATCH-CBS-020,2023-08-26 00:00:00
+CUST-00127,Customer_127,51.0,Male,Retired,Bhaktapur,Loan Account,2017-06-13,1188172.31,758.0,Verified,Medium,9859251188.0,customer127@email.com,Core Banking System (CBS),BATCH-CBS-013,2024-06-16 00:00:00
+CUST-00128,Customer_128,50.0,Male,Retired,Pokhara,Fixed Deposit,2022-08-03,739091.73,,Verified,Low,9863423225.0,customer128@email.com,Core Banking System (CBS),BATCH-CBS-026,2024-02-27 00:00:00
+CUST-00129,Customer_129,65.0,Female,Salaried,Pokhara,Current,2021-08-02,909081.68,601.0,Verified,Low,9852196099.0,customer129@email.com,Core Banking System (CBS),BATCH-CBS-028,2024-12-18 00:00:00
+CUST-00130,Customer_130,,Female,Retired,Bhaktapur,Fixed Deposit,2017-05-15,1097657.63,830.0,Verified,Medium,9897182566.0,customer130@email.com,Core Banking System (CBS),BATCH-CBS-011,2024-01-17 00:00:00
+CUST-00131,Customer_131,41.0,Male,Retired,Hetauda,Loan Account,2016-05-20,1048026.915,879.0,Verified,Low,9847405107.0,customer131@email.com,Core Banking System (CBS),BATCH-CBS-015,2024-04-14 00:00:00
+CUST-00132,Customer_132,54.0,Male,Self-Employed,Lalitpur,Fixed Deposit,2019-04-13,404259.19,517.0,Verified,High,9843502308.0,customer132@email.com,Core Banking System (CBS),BATCH-CBS-011,2023-03-28 00:00:00
+CUST-00133,Customer_133,52.0,Male,Salaried,Hetauda,Current,2013-04-01,1048026.915,401.0,Verified,Medium,9825226815.0,customer133@email.com,Core Banking System (CBS),BATCH-CBS-014,2023-12-06 00:00:00
+CUST-00134,Customer_134,61.0,Male,Business,Pokhara,Loan Account,2021-11-16,176648.35,853.0,Verified,Low,9813478029.0,customer134@email.com,Core Banking System (CBS),BATCH-CBS-027,2023-04-08 00:00:00
+CUST-00135,Customer_135,57.0,Female,Self-Employed,Hetauda,Savings,2013-03-14,278510.72,,Verified,High,9834970946.0,customer135@email.com,Core Banking System (CBS),BATCH-CBS-027,2024-06-01 00:00:00
+CUST-00136,Customer_136,39.0,Female,Salaried,Hetauda,Current,2013-07-11,6419.09,466.0,Verified,Medium,9876980546.0,customer136@email.com,Core Banking System (CBS),BATCH-CBS-028,2023-05-17 00:00:00
+CUST-00137,Customer_137,44.0,Male,Retired,Butwal,Business,2018-01-24,234275.43,335.0,Verified,Low,9879490594.0,customer137@email.com,Core Banking System (CBS),BATCH-CBS-021,2024-10-14 00:00:00
+CUST-00138,Customer_138,52.0,Male,Salaried,Butwal,Current,2021-11-19,946859.24,652.0,Pending,Medium,9861940566.0,customer138@email.com,Core Banking System (CBS),BATCH-CBS-020,2024-02-08 00:00:00
+CUST-00139,Customer_139,18.0,Other,Salaried,Kathmandu,Loan Account,2017-02-07,1212597.66,372.0,Rejected,Low,9885386435.0,customer139@email.com,Core Banking System (CBS),BATCH-CBS-005,2023-03-18 00:00:00
+CUST-00140,Customer_140,52.0,Male,Government,Dharan,Current,2017-11-17,1588784.61,652.0,Rejected,Medium,9825805613.0,customer140@email.com,Core Banking System (CBS),BATCH-CBS-010,2024-08-29 00:00:00
+CUST-00141,Customer_141,54.0,Female,Salaried,Bhaktapur,Savings,2022-10-31,1048026.915,369.0,Verified,Medium,N/A,customer141@email.com,Core Banking System (CBS),BATCH-CBS-011,2024-08-04 00:00:00
+CUST-00142,Customer_142,64.0,Male,Business,Lalitpur,Savings,2014-11-25,1701604.19,,Verified,High,9844935501.0,customer142@email.com,Core Banking System (CBS),BATCH-CBS-020,2023-03-05 00:00:00
+CUST-00143,Customer_143,31.0,Male,Salaried,Kathmandu,Business,2021-05-21,1492203.08,860.0,Verified,Medium,9869897763.0,customer143@email.com,Core Banking System (CBS),BATCH-CBS-023,2024-03-21 00:00:00
+CUST-00144,Customer_144,20.0,Male,Business,Bhaktapur,Fixed Deposit,2018-05-28,817628.07,816.0,Verified,Low,9838799154.0,N/A,Core Banking System (CBS),BATCH-CBS-007,2024-11-09 00:00:00
+CUST-00145,Customer_145,18.0,Male,Retired,Hetauda,Loan Account,2013-03-27,1048026.915,727.0,Verified,Medium,9892124765.0,customer145@email.com,Core Banking System (CBS),BATCH-CBS-016,2023-05-14 00:00:00
+CUST-00146,Customer_146,22.0,Female,Retired,Pokhara,Loan Account,2015-08-30,1981868.02,838.0,Verified,Low,9848329479.0,customer146@email.com,Core Banking System (CBS),BATCH-CBS-011,2023-08-31 00:00:00
+CUST-00147,Customer_147,43.0,Male,Retired,Butwal,Fixed Deposit,2021-04-09,410798.62,459.0,Verified,Medium,9875927774.0,customer147@email.com,Core Banking System (CBS),BATCH-CBS-006,2023-10-26 00:00:00
+CUST-00148,Customer_148,31.0,Male,Retired,Biratnagar,Savings,2022-03-01,759077.94,448.0,Pending,,9836867482.0,N/A,Core Banking System (CBS),BATCH-CBS-013,2023-09-25 00:00:00
+CUST-00149,Customer_149,56.0,Male,Business,Lalitpur,Savings,2017-09-26,1852972.4,529.0,Verified,Low,9826460116.0,customer149@email.com,Core Banking System (CBS),BATCH-CBS-011,2023-11-19 00:00:00
+CUST-00150,Customer_150,44.0,Male,Self-Employed,Hetauda,Current,2014-03-28,1443471.5,861.0,Verified,Low,9828217159.0,customer150@email.com,Core Banking System (CBS),BATCH-CBS-010,2024-02-07 00:00:00
+CUST-00151,Customer_151,26.0,Male,Student,Biratnagar,Business,2020-01-12,97141.19,366.0,Verified,High,9819939096.0,customer151@email.com,Core Banking System (CBS),BATCH-CBS-024,2024-12-18 00:00:00
+CUST-00152,Customer_152,32.0,Male,Salaried,Butwal,Business,2019-03-17,1563247.45,680.0,Verified,High,9870672142.0,customer152@email.com,Core Banking System (CBS),BATCH-CBS-023,2023-12-01 00:00:00
+CUST-00153,Customer_153,,Female,Retired,Hetauda,Business,2016-01-06,1656053.83,357.0,Verified,Low,N/A,customer153@email.com,Core Banking System (CBS),BATCH-CBS-021,2023-11-22 00:00:00
+CUST-00154,Customer_154,43.0,Male,Student,Dharan,Current,2015-03-27,1048026.915,558.0,Verified,Low,9869741812.0,customer154@email.com,Core Banking System (CBS),BATCH-CBS-016,2024-04-08 00:00:00
+CUST-00155,Customer_155,59.0,Male,Salaried,Dharan,Business,2013-04-01,1599274.72,641.0,Verified,Low,N/A,customer155@email.com,Core Banking System (CBS),BATCH-CBS-019,2023-10-06 00:00:00
+CUST-00156,Customer_156,,Female,Salaried,Biratnagar,Fixed Deposit,2015-09-19,1650440.22,429.0,Verified,High,9852894344.0,customer156@email.com,Core Banking System (CBS),BATCH-CBS-026,2023-08-28 00:00:00
+CUST-00157,Customer_157,68.0,Male,Retired,Pokhara,Current,2022-02-07,373623.57,471.0,Verified,Low,9899635939.0,customer157@email.com,Core Banking System (CBS),BATCH-CBS-008,2023-03-18 00:00:00
+CUST-00158,Customer_158,49.0,Female,Salaried,Hetauda,Fixed Deposit,2013-06-14,472147.8,,Verified,Medium,9856630633.0,customer158@email.com,Core Banking System (CBS),BATCH-CBS-011,2023-07-27 00:00:00
+CUST-00159,Customer_159,56.0,Male,Government,Bhaktapur,Current,2019-04-27,1048026.915,653.0,Expired,Low,9818715975.0,customer159@email.com,Core Banking System (CBS),BATCH-CBS-013,2023-05-20 00:00:00
+CUST-00160,Customer_160,66.0,Female,Salaried,Hetauda,Business,2013-06-11,1815824.39,770.0,Verified,Medium,9883819367.0,customer160@email.com,Core Banking System (CBS),BATCH-CBS-009,2024-08-21 00:00:00
+CUST-00161,Customer_161,69.0,Male,Business,Pokhara,Fixed Deposit,2015-06-10,633076.97,415.0,Verified,Low,9882769008.0,customer161@email.com,Core Banking System (CBS),BATCH-CBS-027,2023-04-22 00:00:00
+CUST-00162,Customer_162,49.0,Female,Student,Hetauda,Fixed Deposit,2013-05-14,1177025.04,563.0,Verified,Medium,9848971765.0,customer162@email.com,Core Banking System (CBS),BATCH-CBS-026,2023-06-09 00:00:00
+CUST-00163,Customer_163,21.0,Other,Business,Biratnagar,Fixed Deposit,2013-04-01,1366281.14,741.0,Verified,Low,9850259503.0,customer163@email.com,Core Banking System (CBS),BATCH-CBS-013,2023-12-06 00:00:00
+CUST-00164,Customer_164,47.0,Male,Government,Pokhara,Current,2018-09-28,904445.25,847.0,Rejected,Medium,9831139996.0,customer164@email.com,Core Banking System (CBS),BATCH-CBS-012,2023-06-18 00:00:00
+CUST-00165,Customer_165,54.0,Female,Salaried,Butwal,Current,2019-06-14,1427851.13,,Verified,Low,9895590648.0,customer165@email.com,Core Banking System (CBS),BATCH-CBS-004,2024-04-05 00:00:00
+CUST-00166,Customer_166,40.0,Male,Government,Lalitpur,Business,2015-12-22,1799435.22,,Verified,Medium,9833366099.0,customer166@email.com,Core Banking System (CBS),BATCH-CBS-030,2024-04-22 00:00:00
+CUST-00167,Customer_167,56.0,Male,Retired,Pokhara,Fixed Deposit,2014-12-11,1248578.99,,Verified,High,9858518659.0,N/A,Core Banking System (CBS),BATCH-CBS-019,2023-11-18 00:00:00
+CUST-00168,Customer_168,62.0,Male,Business,Hetauda,Loan Account,2013-01-19,1080022.34,602.0,Verified,Low,9878284040.0,customer168@email.com,Core Banking System (CBS),BATCH-CBS-007,2024-02-21 00:00:00
+CUST-00169,Customer_169,32.0,Female,Business,Butwal,Business,2014-06-27,878050.61,610.0,Expired,High,9840097200.0,customer169@email.com,Core Banking System (CBS),BATCH-CBS-019,2023-05-04 00:00:00
+CUST-00170,Customer_170,60.0,Male,Retired,Lalitpur,Business,2017-07-13,1155395.06,,Verified,Medium,9826288992.0,customer170@email.com,Core Banking System (CBS),BATCH-CBS-018,2024-07-02 00:00:00
+CUST-00171,Customer_171,46.0,Female,Salaried,Dharan,Fixed Deposit,2013-03-21,711369.54,745.0,Verified,Low,9836975128.0,customer171@email.com,Core Banking System (CBS),BATCH-CBS-006,2024-01-02 00:00:00
+CUST-00172,Customer_172,53.0,Female,Retired,Bhaktapur,Fixed Deposit,2016-12-07,783572.74,354.0,Verified,Low,9828639738.0,customer172@email.com,Core Banking System (CBS),BATCH-CBS-022,2023-08-01 00:00:00
+CUST-00173,Customer_173,30.0,Female,Business,Biratnagar,Current,2022-08-07,1064183.1,311.0,Pending,Low,9841774192.0,customer173@email.com,Core Banking System (CBS),BATCH-CBS-025,2024-04-07 00:00:00
+CUST-00174,Customer_174,49.0,Female,Business,Hetauda,Loan Account,2016-01-29,134171.61,699.0,Verified,Medium,9876306502.0,customer174@email.com,Core Banking System (CBS),BATCH-CBS-018,2023-11-12 00:00:00
+CUST-00175,Customer_175,24.0,Male,Retired,Hetauda,Loan Account,2022-03-27,458821.76,814.0,Expired,Medium,9813527782.0,customer175@email.com,Core Banking System (CBS),BATCH-CBS-001,2024-04-19 00:00:00
+CUST-00176,Customer_176,68.0,Male,Government,Dharan,Fixed Deposit,2020-05-15,1086155.77,841.0,Verified,Low,9858438711.0,N/A,Core Banking System (CBS),BATCH-CBS-024,2023-09-29 00:00:00
+CUST-00177,Customer_177,39.0,Male,Government,Bhaktapur,Business,2013-04-01,863624.76,536.0,Expired,Medium,9884359498.0,customer177@email.com,Core Banking System (CBS),BATCH-CBS-015,2023-05-03 00:00:00
+CUST-00178,Customer_178,45.0,Male,Salaried,Dharan,Fixed Deposit,2015-04-30,666298.76,578.0,Verified,Medium,9886809773.0,customer178@email.com,Core Banking System (CBS),BATCH-CBS-023,2023-04-03 00:00:00
+CUST-00179,Customer_179,19.0,Male,Self-Employed,Kathmandu,Business,2019-10-12,1461367.72,647.0,Verified,High,9859514418.0,customer179@email.com,Core Banking System (CBS),BATCH-CBS-007,2023-06-11 00:00:00
+CUST-00180,Customer_180,59.0,Male,Business,Dharan,Current,2020-06-14,1387741.5,403.0,Verified,Medium,9872734149.0,customer180@email.com,Core Banking System (CBS),BATCH-CBS-015,2024-12-03 00:00:00
+CUST-00181,Customer_181,62.0,Male,Self-Employed,Butwal,Fixed Deposit,2014-08-18,334294.79,816.0,Verified,High,9884040798.0,customer181@email.com,Core Banking System (CBS),BATCH-CBS-026,2023-11-08 00:00:00
+CUST-00182,Customer_182,23.0,Female,Government,Lalitpur,Savings,2021-12-27,1757379.6,547.0,Expired,Medium,9827417599.0,customer182@email.com,Core Banking System (CBS),BATCH-CBS-010,2024-12-22 00:00:00
+CUST-00183,Customer_183,45.0,Female,Government,Hetauda,Loan Account,2018-02-19,991351.83,663.0,Pending,Low,9892134318.0,customer183@email.com,Core Banking System (CBS),BATCH-CBS-027,2024-12-14 00:00:00
+CUST-00184,Customer_184,,Male,Student,Dharan,Business,2021-11-24,1483180.36,620.0,Verified,Medium,N/A,N/A,Core Banking System (CBS),BATCH-CBS-023,2024-09-09 00:00:00
+CUST-00185,Customer_185,61.0,Female,Salaried,Hetauda,Business,2014-06-23,1048026.915,585.0,Verified,Low,9818824561.0,customer185@email.com,Core Banking System (CBS),BATCH-CBS-003,2023-02-11 00:00:00
+CUST-00186,Customer_186,61.0,Male,Student,Pokhara,Current,2015-11-24,1995387.54,,Verified,Low,9851512297.0,customer186@email.com,Core Banking System (CBS),BATCH-CBS-027,2023-08-09 00:00:00
+CUST-00187,Customer_187,37.0,Male,Student,Bhaktapur,Current,2015-02-09,1505053.84,383.0,Pending,Low,9863440127.0,customer187@email.com,Core Banking System (CBS),BATCH-CBS-028,2023-12-02 00:00:00
+CUST-00188,Customer_188,47.0,Female,Student,Dharan,Savings,2013-03-20,1414253.94,705.0,Verified,Medium,9874245343.0,customer188@email.com,Core Banking System (CBS),BATCH-CBS-026,2023-06-01 00:00:00
+CUST-00189,Customer_189,,Male,Salaried,Lalitpur,Savings,2021-11-16,1557365.31,755.0,Verified,Medium,9880557676.0,customer189@email.com,Core Banking System (CBS),BATCH-CBS-026,2023-04-04 00:00:00
+CUST-00190,Customer_190,45.0,Male,Salaried,Butwal,Business,2018-01-10,287112.84,460.0,Verified,Low,9865135987.0,customer190@email.com,Core Banking System (CBS),BATCH-CBS-014,2024-12-29 00:00:00
+CUST-00191,Customer_191,42.0,Other,Retired,Kathmandu,Loan Account,2021-02-19,409884.64,759.0,Verified,Low,9864953237.0,customer191@email.com,Core Banking System (CBS),BATCH-CBS-022,2023-09-12 00:00:00
+CUST-00192,Customer_192,56.0,Female,Self-Employed,Hetauda,Savings,2015-03-22,1428414.1,849.0,Verified,,9887161840.0,customer192@email.com,Core Banking System (CBS),BATCH-CBS-016,2023-12-31 00:00:00
+CUST-00193,Customer_193,50.0,Female,Self-Employed,Bhaktapur,Current,2013-04-01,988468.99,799.0,Verified,Medium,9819898653.0,customer193@email.com,Core Banking System (CBS),BATCH-CBS-005,2024-02-10 00:00:00
+CUST-00194,Customer_194,18.0,Female,Retired,Biratnagar,Fixed Deposit,2022-09-05,1509515.95,808.0,Verified,Low,9826821075.0,customer194@email.com,Core Banking System (CBS),BATCH-CBS-021,2024-06-09 00:00:00
+CUST-00195,Customer_195,44.0,Female,Retired,Lalitpur,Savings,2022-06-27,206729.15,780.0,Rejected,Medium,9852550733.0,customer195@email.com,Core Banking System (CBS),BATCH-CBS-010,2023-02-20 00:00:00
+CUST-00196,Customer_196,69.0,Male,Government,Biratnagar,Savings,2019-05-14,1073426.22,413.0,Verified,Low,9896213226.0,customer196@email.com,Core Banking System (CBS),BATCH-CBS-008,2023-12-06 00:00:00
+CUST-00197,Customer_197,30.0,Male,Student,Lalitpur,Current,2014-01-27,1048026.915,877.0,Verified,Low,N/A,customer197@email.com,Core Banking System (CBS),BATCH-CBS-009,2023-11-03 00:00:00
+CUST-00198,Customer_198,58.0,Male,Retired,Lalitpur,Loan Account,2022-05-17,914543.44,660.0,Verified,Low,9870394554.0,customer198@email.com,Core Banking System (CBS),BATCH-CBS-022,2023-09-24 00:00:00
+CUST-00199,Customer_199,20.0,Male,Business,Butwal,Savings,2019-09-18,1208311.79,,Pending,Low,9872523073.0,customer199@email.com,Core Banking System (CBS),BATCH-CBS-005,2023-06-28 00:00:00
+CUST-00200,Customer_200,56.0,Female,Self-Employed,Butwal,Savings,2018-12-25,1005074.41,748.0,Verified,High,9879438885.0,customer200@email.com,Core Banking System (CBS),BATCH-CBS-023,2023-02-01 00:00:00
+CUST-00201,Customer_201,23.0,Male,Retired,Butwal,Loan Account,2018-10-19,1080181.41,479.0,Verified,Low,9856239991.0,customer201@email.com,Core Banking System (CBS),BATCH-CBS-014,2024-02-19 00:00:00
+CUST-00202,Customer_202,25.0,Female,Business,Dharan,Current,2018-03-04,973228.61,706.0,Verified,Low,9827224779.0,customer202@email.com,Core Banking System (CBS),BATCH-CBS-026,2024-04-08 00:00:00
+CUST-00203,Customer_203,44.0,Female,Retired,Pokhara,Savings,2021-05-15,818501.4,495.0,Verified,Low,9883994695.0,customer203@email.com,Core Banking System (CBS),BATCH-CBS-013,2024-07-23 00:00:00
+CUST-00204,Customer_204,26.0,Female,Business,Lalitpur,Loan Account,2020-04-06,1543992.08,765.0,Verified,Low,9895871687.0,customer204@email.com,Core Banking System (CBS),BATCH-CBS-003,2024-07-17 00:00:00
+CUST-00205,Customer_205,54.0,Female,Government,Bhaktapur,Savings,2017-01-17,25393.94,,Pending,Low,9888891300.0,customer205@email.com,Core Banking System (CBS),BATCH-CBS-015,2023-12-06 00:00:00
+CUST-00206,Customer_206,50.0,Female,Government,Biratnagar,Fixed Deposit,2018-05-20,1197286.96,561.0,Expired,Low,9834422678.0,customer206@email.com,Core Banking System (CBS),BATCH-CBS-020,2023-04-07 00:00:00
+CUST-00207,Customer_207,68.0,Male,Business,Butwal,Business,2016-08-27,1131451.19,718.0,Verified,Medium,9827318510.0,customer207@email.com,Core Banking System (CBS),BATCH-CBS-016,2024-04-18 00:00:00
+CUST-00208,Customer_208,59.0,Female,Government,Dharan,Fixed Deposit,2015-05-11,1432641.97,705.0,Verified,Medium,9868065043.0,customer208@email.com,Core Banking System (CBS),BATCH-CBS-019,2023-04-15 00:00:00
+CUST-00209,Customer_209,61.0,Male,Student,Butwal,Savings,2014-02-11,1198459.7,442.0,Expired,Low,9877493234.0,customer209@email.com,Core Banking System (CBS),BATCH-CBS-013,2023-05-24 00:00:00
+CUST-00210,Customer_210,41.0,Female,Business,Biratnagar,Current,2020-12-25,1653770.86,641.0,Verified,Low,9817437386.0,customer210@email.com,Core Banking System (CBS),BATCH-CBS-018,2023-05-05 00:00:00
+CUST-00211,Customer_211,32.0,Male,Student,Biratnagar,Business,2021-02-04,1918190.51,615.0,Pending,High,9826664623.0,customer211@email.com,Core Banking System (CBS),BATCH-CBS-017,2023-01-13 00:00:00
+CUST-00212,Customer_212,49.0,Female,Student,Hetauda,Fixed Deposit,2021-01-14,685705.99,400.0,Verified,Low,9879538491.0,customer212@email.com,Core Banking System (CBS),BATCH-CBS-030,2023-03-05 00:00:00
+CUST-00213,Customer_213,49.0,Male,Business,Lalitpur,Loan Account,2022-02-12,455474.62,543.0,Expired,Low,9830537388.0,N/A,Core Banking System (CBS),BATCH-CBS-030,2023-08-16 00:00:00
+CUST-00214,Customer_214,41.0,Male,Self-Employed,Butwal,Current,2016-03-02,847770.13,789.0,Pending,Low,9850818905.0,customer214@email.com,Core Banking System (CBS),BATCH-CBS-028,2023-05-14 00:00:00
+CUST-00215,Customer_215,58.0,Male,Business,Biratnagar,Fixed Deposit,2013-03-28,576571.3,311.0,Expired,Low,9832099899.0,customer215@email.com,Core Banking System (CBS),BATCH-CBS-023,2023-07-22 00:00:00
+CUST-00216,Customer_216,69.0,Other,Business,Pokhara,Loan Account,2018-09-18,1230285.58,538.0,Verified,Medium,9831738837.0,customer216@email.com,Core Banking System (CBS),BATCH-CBS-014,2024-02-15 00:00:00
+CUST-00217,Customer_217,66.0,Male,Government,Pokhara,Savings,2016-01-20,1823792.97,860.0,Verified,Low,9853306792.0,N/A,Core Banking System (CBS),BATCH-CBS-018,2024-01-17 00:00:00
+CUST-00218,Customer_218,66.0,Female,Business,Butwal,Loan Account,2015-05-05,279093.27,341.0,Expired,Medium,9840262109.0,customer218@email.com,Core Banking System (CBS),BATCH-CBS-002,2024-12-03 00:00:00
+CUST-00219,Customer_219,69.0,Female,Self-Employed,Dharan,Fixed Deposit,2020-04-20,202488.41,893.0,Verified,Low,9856442431.0,customer219@email.com,Core Banking System (CBS),BATCH-CBS-026,2024-10-07 00:00:00
+CUST-00220,Customer_220,29.0,Male,Government,Biratnagar,Fixed Deposit,2017-06-03,1048026.915,728.0,Verified,Low,9879645282.0,customer220@email.com,Core Banking System (CBS),BATCH-CBS-012,2024-10-22 00:00:00
+CUST-00221,Customer_221,56.0,Male,Salaried,Hetauda,Savings,2016-06-18,1452465.08,457.0,Verified,Medium,9848124318.0,customer221@email.com,Core Banking System (CBS),BATCH-CBS-023,2023-03-28 00:00:00
+CUST-00222,Customer_222,19.0,Male,Salaried,Lalitpur,Loan Account,2021-05-25,1186332.85,515.0,Pending,Low,9820584397.0,customer222@email.com,Core Banking System (CBS),BATCH-CBS-029,2024-08-19 00:00:00
+CUST-00223,Customer_223,20.0,Female,Student,Lalitpur,Loan Account,2020-05-25,205323.12,761.0,Expired,Medium,9843635675.0,customer223@email.com,Core Banking System (CBS),BATCH-CBS-026,2024-08-23 00:00:00
+CUST-00224,Customer_224,66.0,Male,Student,Dharan,Savings,2017-10-31,1837582.29,433.0,Verified,Low,N/A,customer224@email.com,Core Banking System (CBS),BATCH-CBS-018,2023-09-23 00:00:00
+CUST-00225,Customer_225,54.0,Male,Self-Employed,Hetauda,Loan Account,2015-11-07,1580379.19,366.0,Pending,Medium,9895235919.0,customer225@email.com,Core Banking System (CBS),BATCH-CBS-020,2023-03-18 00:00:00
+CUST-00226,Customer_226,66.0,Male,Retired,Lalitpur,Savings,2020-02-26,47022.19,306.0,Pending,Low,9883932683.0,customer226@email.com,Core Banking System (CBS),BATCH-CBS-021,2023-01-23 00:00:00
+CUST-00227,Customer_227,34.0,Female,Salaried,Hetauda,Current,2017-11-06,1303083.05,825.0,Verified,High,9846836194.0,customer227@email.com,Core Banking System (CBS),BATCH-CBS-030,2023-03-08 00:00:00
+CUST-00228,Customer_228,66.0,Female,Student,Kathmandu,Fixed Deposit,2020-02-21,1542722.09,372.0,Verified,Low,9826800072.0,customer228@email.com,Core Banking System (CBS),BATCH-CBS-003,2023-07-22 00:00:00
+CUST-00229,Customer_229,19.0,Other,Salaried,Butwal,Current,2015-07-11,749496.3,698.0,Verified,High,9893889081.0,customer229@email.com,Core Banking System (CBS),BATCH-CBS-004,2024-10-23 00:00:00
+CUST-00230,Customer_230,19.0,Male,Self-Employed,Lalitpur,Business,2022-11-24,138774.16,704.0,Verified,Low,9850644430.0,customer230@email.com,Core Banking System (CBS),BATCH-CBS-025,2024-03-30 00:00:00
+CUST-00231,Customer_231,45.0,Female,Retired,Pokhara,Business,2013-12-24,155564.81,877.0,Rejected,Medium,9892467167.0,customer231@email.com,Core Banking System (CBS),BATCH-CBS-008,2023-05-12 00:00:00
+CUST-00232,Customer_232,,Female,Retired,Biratnagar,Business,2017-10-14,1048026.915,429.0,Verified,Low,9881602209.0,N/A,Core Banking System (CBS),BATCH-CBS-022,2023-04-05 00:00:00
+CUST-00233,Customer_233,,Female,Retired,Hetauda,Savings,2019-10-11,1681038.82,765.0,Pending,High,9822539748.0,customer233@email.com,Core Banking System (CBS),BATCH-CBS-022,2023-12-06 00:00:00
+CUST-00234,Customer_234,49.0,Female,Government,Hetauda,Loan Account,2015-05-28,1821461.71,505.0,Rejected,Low,9877454225.0,customer234@email.com,Core Banking System (CBS),BATCH-CBS-012,2023-05-06 00:00:00
+CUST-00235,Customer_235,50.0,Male,Retired,Bhaktapur,Current,2016-11-15,246498.75,565.0,Verified,Low,9896031876.0,customer235@email.com,Core Banking System (CBS),BATCH-CBS-006,2023-02-13 00:00:00
+CUST-00236,Customer_236,18.0,Male,Student,Dharan,Current,2021-03-25,472576.16,836.0,Pending,Low,9832633927.0,N/A,Core Banking System (CBS),BATCH-CBS-021,2024-04-17 00:00:00
+CUST-00237,Customer_237,36.0,Female,Salaried,Bhaktapur,Current,2022-03-05,331875.5,552.0,Verified,Low,N/A,customer237@email.com,Core Banking System (CBS),BATCH-CBS-020,2023-02-21 00:00:00
+CUST-00238,Customer_238,19.0,Male,Business,Lalitpur,Current,2018-01-18,373455.44,588.0,Expired,Low,9887933054.0,N/A,Core Banking System (CBS),BATCH-CBS-002,2023-06-22 00:00:00
+CUST-00239,Customer_239,61.0,Female,Retired,Bhaktapur,Business,2019-02-16,1675144.09,463.0,Verified,High,9830695604.0,customer239@email.com,Core Banking System (CBS),BATCH-CBS-019,2024-08-10 00:00:00
+CUST-00240,Customer_240,43.0,Male,Business,Bhaktapur,Current,2016-05-31,664960.68,,Expired,High,9832978158.0,customer240@email.com,Core Banking System (CBS),BATCH-CBS-021,2024-03-19 00:00:00
+CUST-00241,Customer_241,49.0,Male,Student,Kathmandu,Loan Account,2019-08-25,623577.08,409.0,Verified,Low,9898413629.0,customer241@email.com,Core Banking System (CBS),BATCH-CBS-022,2024-02-09 00:00:00
+CUST-00242,Customer_242,23.0,Female,Retired,Hetauda,Business,2015-11-02,455563.85,635.0,Verified,High,9893816177.0,customer242@email.com,Core Banking System (CBS),BATCH-CBS-021,2024-05-23 00:00:00
+CUST-00243,Customer_243,49.0,Male,Business,Pokhara,Current,2018-03-31,1216180.89,537.0,Pending,Medium,9891220369.0,customer243@email.com,Core Banking System (CBS),BATCH-CBS-013,2023-01-31 00:00:00
+CUST-00244,Customer_244,21.0,Male,Student,Dharan,Savings,2015-04-06,759232.09,,Verified,,9855314533.0,customer244@email.com,Core Banking System (CBS),BATCH-CBS-025,2024-01-27 00:00:00
+CUST-00245,Customer_245,28.0,Female,Salaried,Pokhara,Fixed Deposit,2020-03-13,1488755.05,,Verified,,9885647532.0,customer245@email.com,Core Banking System (CBS),BATCH-CBS-011,2024-11-30 00:00:00
+CUST-00246,Customer_246,34.0,Male,Student,Kathmandu,Fixed Deposit,2017-11-17,411954.04,782.0,Verified,Medium,9815529005.0,customer246@email.com,Core Banking System (CBS),BATCH-CBS-026,2024-03-12 00:00:00
+CUST-00247,Customer_247,55.0,Male,Government,Kathmandu,Fixed Deposit,2013-07-10,1575791.99,324.0,Pending,,N/A,N/A,Core Banking System (CBS),BATCH-CBS-014,2023-06-26 00:00:00
+CUST-00248,Customer_248,41.0,Male,Retired,Bhaktapur,Business,2019-08-13,1207839.34,416.0,Verified,,9820901547.0,customer248@email.com,Core Banking System (CBS),BATCH-CBS-004,2023-12-29 00:00:00
+CUST-00249,Customer_249,22.0,Female,Self-Employed,Butwal,Current,2020-10-08,229420.33,781.0,Verified,Medium,9816101779.0,customer249@email.com,Core Banking System (CBS),BATCH-CBS-001,2023-08-08 00:00:00
+CUST-00250,Customer_250,69.0,Female,Salaried,Hetauda,Business,2018-09-09,829594.66,691.0,Verified,Low,9896094462.0,N/A,Core Banking System (CBS),BATCH-CBS-004,2023-07-11 00:00:00
+CUST-00251,Customer_251,51.0,Female,Business,Biratnagar,Loan Account,2013-06-07,1727172.76,836.0,Verified,Low,9887412924.0,customer251@email.com,Core Banking System (CBS),BATCH-CBS-009,2023-10-09 00:00:00
+CUST-00252,Customer_252,23.0,Male,Retired,Hetauda,Savings,2017-08-01,1845997.5,378.0,Verified,Low,9845521514.0,customer252@email.com,Core Banking System (CBS),BATCH-CBS-008,2023-10-14 00:00:00
+CUST-00253,Customer_253,39.0,Male,Self-Employed,Biratnagar,Savings,2021-10-22,931934.54,879.0,Verified,High,9897393186.0,customer253@email.com,Core Banking System (CBS),BATCH-CBS-017,2024-04-01 00:00:00
+CUST-00254,Customer_254,28.0,Male,Student,Bhaktapur,Fixed Deposit,2013-04-01,962193.12,472.0,Verified,Medium,9838294221.0,customer254@email.com,Core Banking System (CBS),BATCH-CBS-024,2023-06-02 00:00:00
+CUST-00255,Customer_255,,Female,Self-Employed,Biratnagar,Fixed Deposit,2018-09-22,1836991.0,311.0,Verified,Medium,9886790955.0,customer255@email.com,Core Banking System (CBS),BATCH-CBS-017,2023-02-05 00:00:00
+CUST-00256,Customer_256,33.0,Male,Retired,Kathmandu,Fixed Deposit,2016-08-03,1174549.38,427.0,Verified,Medium,9865913331.0,customer256@email.com,Core Banking System (CBS),BATCH-CBS-018,2024-09-20 00:00:00
+CUST-00257,Customer_257,50.0,Male,Retired,Pokhara,Current,2018-12-23,66660.49,,Expired,Low,9892961108.0,customer257@email.com,Core Banking System (CBS),BATCH-CBS-019,2024-09-26 00:00:00
+CUST-00258,Customer_258,26.0,Female,Government,Biratnagar,Loan Account,2016-07-22,1825586.18,842.0,Verified,Low,9895763946.0,customer258@email.com,Core Banking System (CBS),BATCH-CBS-023,2024-09-23 00:00:00
+CUST-00259,Customer_259,,Male,Government,Hetauda,Current,2019-09-08,1048026.915,831.0,Verified,Low,N/A,customer259@email.com,Core Banking System (CBS),BATCH-CBS-019,2023-09-09 00:00:00
+CUST-00260,Customer_260,33.0,Other,Self-Employed,Dharan,Loan Account,2015-02-28,1155686.28,746.0,Verified,Low,9876845536.0,customer260@email.com,Core Banking System (CBS),BATCH-CBS-008,2024-10-24 00:00:00
+CUST-00261,Customer_261,46.0,Female,Student,Bhaktapur,Loan Account,2019-09-10,331861.12,689.0,Verified,Medium,9894176528.0,customer261@email.com,Core Banking System (CBS),BATCH-CBS-015,2023-10-30 00:00:00
+CUST-00262,Customer_262,20.0,Female,Self-Employed,Butwal,Fixed Deposit,2022-10-04,68724.44,342.0,Pending,Medium,9883226170.0,customer262@email.com,Core Banking System (CBS),BATCH-CBS-012,2024-05-25 00:00:00
+CUST-00263,Customer_263,37.0,Male,Retired,Bhaktapur,Savings,2013-09-11,623634.87,553.0,Verified,Low,9848879071.0,customer263@email.com,Core Banking System (CBS),BATCH-CBS-013,2024-02-26 00:00:00
+CUST-00264,Customer_264,53.0,Male,Retired,Lalitpur,Fixed Deposit,2015-08-15,1561210.92,429.0,Verified,Low,9896155337.0,customer264@email.com,Core Banking System (CBS),BATCH-CBS-015,2024-07-17 00:00:00
+CUST-00265,Customer_265,36.0,Female,Business,Bhaktapur,Loan Account,2018-07-25,555896.76,359.0,Verified,Low,9850546385.0,customer265@email.com,Core Banking System (CBS),BATCH-CBS-025,2024-05-05 00:00:00
+CUST-00266,Customer_266,43.0,Female,Government,Kathmandu,Fixed Deposit,2019-12-04,440974.33,766.0,Verified,Low,9874819756.0,customer266@email.com,Core Banking System (CBS),BATCH-CBS-022,2023-03-04 00:00:00
+CUST-00267,Customer_267,20.0,Female,Business,Pokhara,Loan Account,2022-11-29,426148.89,586.0,Verified,High,9842866956.0,customer267@email.com,Core Banking System (CBS),BATCH-CBS-019,2023-03-31 00:00:00
+CUST-00268,Customer_268,36.0,Male,Salaried,Pokhara,Business,2016-08-27,1030832.19,816.0,Verified,Medium,9864504816.0,customer268@email.com,Core Banking System (CBS),BATCH-CBS-023,2023-10-14 00:00:00
+CUST-00269,Customer_269,37.0,Female,Retired,Dharan,Savings,2013-04-20,1951107.09,766.0,Verified,Medium,9849920898.0,customer269@email.com,Core Banking System (CBS),BATCH-CBS-017,2024-01-28 00:00:00
+CUST-00270,Customer_270,49.0,Female,Business,Biratnagar,Business,2015-04-24,918518.99,644.0,Rejected,Low,9870873663.0,customer270@email.com,Core Banking System (CBS),BATCH-CBS-005,2023-05-21 00:00:00
+CUST-00271,Customer_271,24.0,Male,Self-Employed,Kathmandu,Current,2014-04-11,1115053.43,681.0,Verified,Low,9819794273.0,customer271@email.com,Core Banking System (CBS),BATCH-CBS-012,2024-03-05 00:00:00
+CUST-00272,Customer_272,69.0,Female,Government,Lalitpur,Fixed Deposit,2014-08-26,1721403.4,552.0,Verified,Low,9818041391.0,customer272@email.com,Core Banking System (CBS),BATCH-CBS-001,2023-07-24 00:00:00
+CUST-00273,Customer_273,58.0,Female,Retired,Kathmandu,Current,2022-06-15,1070604.37,355.0,Expired,High,9831217198.0,customer273@email.com,Core Banking System (CBS),BATCH-CBS-016,2024-10-20 00:00:00
+CUST-00274,Customer_274,50.0,Female,Student,Bhaktapur,Fixed Deposit,2016-03-15,369741.28,762.0,Pending,Medium,N/A,customer274@email.com,Core Banking System (CBS),BATCH-CBS-004,2024-06-22 00:00:00
+CUST-00275,Customer_275,57.0,Male,Self-Employed,Kathmandu,Business,2014-08-24,599892.23,756.0,Verified,Low,9865783806.0,customer275@email.com,Core Banking System (CBS),BATCH-CBS-010,2023-09-13 00:00:00
+CUST-00276,Customer_276,56.0,Male,Retired,Kathmandu,Loan Account,2017-06-07,620563.92,382.0,Pending,Medium,9874995086.0,customer276@email.com,Core Banking System (CBS),BATCH-CBS-014,2024-10-07 00:00:00
+CUST-00277,Customer_277,35.0,Male,Business,Dharan,Loan Account,2013-08-30,795238.91,398.0,Expired,Low,9872336371.0,customer277@email.com,Core Banking System (CBS),BATCH-CBS-030,2024-07-10 00:00:00
+CUST-00278,Customer_278,57.0,Male,Salaried,Lalitpur,Fixed Deposit,2019-10-17,854151.02,448.0,Verified,Medium,9837383505.0,N/A,Core Banking System (CBS),BATCH-CBS-003,2023-01-20 00:00:00
+CUST-00279,Customer_279,18.0,Male,Retired,Bhaktapur,Loan Account,2014-04-21,1599764.26,628.0,Verified,High,9855659873.0,customer279@email.com,Core Banking System (CBS),BATCH-CBS-004,2024-01-27 00:00:00
+CUST-00280,Customer_280,28.0,Male,Self-Employed,Butwal,Business,2014-01-16,699424.61,,Verified,Medium,9891424562.0,customer280@email.com,Core Banking System (CBS),BATCH-CBS-027,2024-01-03 00:00:00
+CUST-00281,Customer_281,,Male,Self-Employed,Dharan,Loan Account,2020-06-03,936995.43,489.0,Rejected,Medium,9829282885.0,customer281@email.com,Core Banking System (CBS),BATCH-CBS-024,2024-05-06 00:00:00
+CUST-00282,Customer_282,42.0,Male,Student,Butwal,Business,2016-03-12,1250327.0,793.0,Verified,Low,N/A,customer282@email.com,Core Banking System (CBS),BATCH-CBS-005,2024-07-11 00:00:00
+CUST-00283,Customer_283,67.0,Female,Business,Dharan,Current,2014-01-04,756074.17,562.0,Verified,Low,9852857920.0,customer283@email.com,Core Banking System (CBS),BATCH-CBS-012,2024-05-11 00:00:00
+CUST-00284,Customer_284,40.0,Female,Self-Employed,Pokhara,Business,2019-01-19,1673293.06,379.0,Expired,Low,9856354851.0,customer284@email.com,Core Banking System (CBS),BATCH-CBS-010,2023-12-19 00:00:00
+CUST-00285,Customer_285,48.0,Male,Self-Employed,Hetauda,Current,2020-07-18,1175319.75,699.0,Verified,Low,9863514837.0,customer285@email.com,Core Banking System (CBS),BATCH-CBS-011,2024-08-02 00:00:00
+CUST-00286,Customer_286,47.0,Female,Government,Dharan,Savings,2015-11-12,588795.31,559.0,Verified,Medium,9827551135.0,customer286@email.com,Core Banking System (CBS),BATCH-CBS-015,2024-05-29 00:00:00
+CUST-00287,Customer_287,59.0,Female,Salaried,Biratnagar,Savings,2020-11-14,1428404.34,851.0,Verified,Medium,9859733063.0,customer287@email.com,Core Banking System (CBS),BATCH-CBS-026,2023-11-26 00:00:00
+CUST-00288,Customer_288,52.0,Male,Government,Kathmandu,Fixed Deposit,2016-01-15,1055767.81,400.0,Verified,Low,9879119463.0,N/A,Core Banking System (CBS),BATCH-CBS-007,2024-02-02 00:00:00
+CUST-00289,Customer_289,24.0,Male,Government,Pokhara,Fixed Deposit,2020-03-11,1069377.33,,Expired,Medium,9885383550.0,customer289@email.com,Core Banking System (CBS),BATCH-CBS-017,2023-10-04 00:00:00
+CUST-00290,Customer_290,33.0,Male,Salaried,Lalitpur,Fixed Deposit,2013-04-01,962694.81,679.0,Verified,Low,9824251766.0,customer290@email.com,Core Banking System (CBS),BATCH-CBS-016,2023-07-04 00:00:00
+CUST-00291,Customer_291,43.0,Female,Business,Butwal,Business,2014-07-13,1048026.915,520.0,Pending,Low,9852831009.0,customer291@email.com,Core Banking System (CBS),BATCH-CBS-012,2023-01-27 00:00:00
+CUST-00292,Customer_292,,Female,Government,Hetauda,Fixed Deposit,2014-12-02,1530947.21,,Verified,Low,9842445506.0,customer292@email.com,Core Banking System (CBS),BATCH-CBS-016,2023-11-23 00:00:00
+CUST-00293,Customer_293,69.0,Male,Business,Hetauda,Current,2014-05-25,206859.98,423.0,Verified,Low,9872608888.0,customer293@email.com,Core Banking System (CBS),BATCH-CBS-004,2024-09-03 00:00:00
+CUST-00294,Customer_294,66.0,Male,Government,Dharan,Savings,2015-08-11,669391.26,721.0,Verified,Low,N/A,customer294@email.com,Core Banking System (CBS),BATCH-CBS-015,2023-08-13 00:00:00
+CUST-00295,Customer_295,19.0,Male,Retired,Kathmandu,Business,2015-05-15,151931.22,530.0,Verified,Low,9845899440.0,customer295@email.com,Core Banking System (CBS),BATCH-CBS-024,2023-01-31 00:00:00
+CUST-00296,Customer_296,18.0,Male,Retired,Lalitpur,Current,2013-08-08,1506739.2,362.0,Verified,,9870343755.0,customer296@email.com,Core Banking System (CBS),BATCH-CBS-023,2023-10-15 00:00:00
+CUST-00297,Customer_297,65.0,Male,Government,Biratnagar,Fixed Deposit,2021-06-20,545331.41,784.0,Verified,High,9843275109.0,customer297@email.com,Core Banking System (CBS),BATCH-CBS-015,2023-03-01 00:00:00
+CUST-00298,Customer_298,29.0,Male,Retired,Lalitpur,Business,2015-12-16,1794963.39,873.0,Expired,Low,9828908276.0,customer298@email.com,Core Banking System (CBS),BATCH-CBS-011,2024-04-28 00:00:00
+CUST-00299,Customer_299,22.0,Male,Student,Kathmandu,Loan Account,2021-11-30,1053630.35,782.0,Verified,,9822993840.0,customer299@email.com,Core Banking System (CBS),BATCH-CBS-003,2024-06-26 00:00:00
+CUST-00300,Customer_300,,Female,Retired,Biratnagar,Current,2015-12-19,1601698.79,818.0,Verified,Low,9816792127.0,customer300@email.com,Core Banking System (CBS),BATCH-CBS-010,2024-01-02 00:00:00
+CUST-00301,Customer_301,49.0,Male,Self-Employed,Lalitpur,Fixed Deposit,2015-10-03,1957883.94,454.0,Verified,Medium,9848951595.0,customer301@email.com,Core Banking System (CBS),BATCH-CBS-002,2024-08-21 00:00:00
+CUST-00302,Customer_302,26.0,Female,Government,Biratnagar,Fixed Deposit,2022-07-24,1679737.93,391.0,Verified,Low,9861559717.0,customer302@email.com,Core Banking System (CBS),BATCH-CBS-026,2023-08-27 00:00:00
+CUST-00303,Customer_303,58.0,Male,Retired,Dharan,Current,2019-07-16,1048026.915,825.0,Pending,Medium,9892594562.0,customer303@email.com,Core Banking System (CBS),BATCH-CBS-023,2023-06-13 00:00:00
+CUST-00304,Customer_304,52.0,Male,Business,Dharan,Current,2014-02-27,816561.01,754.0,Verified,Medium,9866121095.0,customer304@email.com,Core Banking System (CBS),BATCH-CBS-004,2023-04-13 00:00:00
+CUST-00305,Customer_305,36.0,Male,Student,Kathmandu,Loan Account,2018-01-22,1103893.47,897.0,Verified,Medium,9843322272.0,customer305@email.com,Core Banking System (CBS),BATCH-CBS-001,2023-09-11 00:00:00
+CUST-00306,Customer_306,65.0,Female,Government,Kathmandu,Fixed Deposit,2022-08-18,508523.24,809.0,Verified,Medium,9831434525.0,customer306@email.com,Core Banking System (CBS),BATCH-CBS-028,2024-11-03 00:00:00
+CUST-00307,Customer_307,33.0,Female,Self-Employed,Biratnagar,Fixed Deposit,2016-07-03,393030.09,482.0,Verified,Low,9853947691.0,N/A,Core Banking System (CBS),BATCH-CBS-011,2023-09-04 00:00:00
+CUST-00308,Customer_308,20.0,Female,Retired,Bhaktapur,Savings,2018-11-29,1011510.25,685.0,Expired,Low,9887535841.0,N/A,Core Banking System (CBS),BATCH-CBS-021,2023-09-30 00:00:00
+CUST-00309,Customer_309,37.0,Male,Student,Pokhara,Business,2014-10-16,1190502.91,873.0,Verified,,9851971886.0,customer309@email.com,Core Banking System (CBS),BATCH-CBS-004,2024-06-30 00:00:00
+CUST-00310,Customer_310,,Female,Government,Hetauda,Business,2021-07-12,679203.22,704.0,Rejected,Medium,9835479101.0,customer310@email.com,Core Banking System (CBS),BATCH-CBS-022,2023-02-27 00:00:00
+CUST-00311,Customer_311,50.0,Male,Student,Lalitpur,Savings,2021-12-28,1139317.59,545.0,Verified,Low,9831386576.0,customer311@email.com,Core Banking System (CBS),BATCH-CBS-026,2023-08-13 00:00:00
+CUST-00312,Customer_312,,Female,Retired,Lalitpur,Business,2019-09-11,1775033.5,890.0,Verified,Low,9876876068.0,customer312@email.com,Core Banking System (CBS),BATCH-CBS-006,2024-08-12 00:00:00
+CUST-00313,Customer_313,69.0,Male,Retired,Bhaktapur,Current,2019-05-04,1113886.45,770.0,Expired,High,9879085198.0,customer313@email.com,Core Banking System (CBS),BATCH-CBS-030,2024-02-02 00:00:00
+CUST-00314,Customer_314,28.0,Male,Student,Bhaktapur,Business,2014-08-15,1441905.38,722.0,Verified,Low,9872654864.0,customer314@email.com,Core Banking System (CBS),BATCH-CBS-024,2023-12-30 00:00:00
+CUST-00315,Customer_315,66.0,Female,Retired,Bhaktapur,Business,2018-05-06,1610824.62,364.0,Pending,Medium,9876942394.0,customer315@email.com,Core Banking System (CBS),BATCH-CBS-008,2023-06-27 00:00:00
+CUST-00316,Customer_316,25.0,Female,Salaried,Butwal,Savings,2021-01-12,1977468.84,312.0,Rejected,Medium,9851411602.0,customer316@email.com,Core Banking System (CBS),BATCH-CBS-017,2023-06-30 00:00:00
+CUST-00317,Customer_317,53.0,Male,Student,Butwal,Loan Account,2020-10-01,1048026.915,,Verified,Low,9876755908.0,customer317@email.com,Core Banking System (CBS),BATCH-CBS-006,2023-08-31 00:00:00
+CUST-00318,Customer_318,55.0,Female,Salaried,Biratnagar,Business,2021-07-09,1048026.915,541.0,Verified,Low,9813110670.0,customer318@email.com,Core Banking System (CBS),BATCH-CBS-018,2024-08-29 00:00:00
+CUST-00319,Customer_319,57.0,Male,Retired,Butwal,Business,2014-03-08,1925335.99,792.0,Pending,Low,9822086184.0,customer319@email.com,Core Banking System (CBS),BATCH-CBS-006,2023-11-22 00:00:00
+CUST-00320,Customer_320,37.0,Female,Government,Dharan,Loan Account,2016-12-14,1888875.04,512.0,Verified,Medium,9862780072.0,customer320@email.com,Core Banking System (CBS),BATCH-CBS-011,2024-12-15 00:00:00
+CUST-00321,Customer_321,52.0,Female,Government,Dharan,Savings,2013-03-05,283022.62,637.0,Verified,Medium,9877839607.0,customer321@email.com,Core Banking System (CBS),BATCH-CBS-018,2024-01-03 00:00:00
+CUST-00322,Customer_322,65.0,Female,Retired,Kathmandu,Loan Account,2018-11-25,813378.22,472.0,Verified,Medium,9871368457.0,customer322@email.com,Core Banking System (CBS),BATCH-CBS-014,2024-08-28 00:00:00
+CUST-00323,Customer_323,42.0,Female,Retired,Hetauda,Current,2017-01-18,648656.13,463.0,Verified,High,9842310051.0,N/A,Core Banking System (CBS),BATCH-CBS-015,2023-01-29 00:00:00
+CUST-00324,Customer_324,52.0,Female,Business,Biratnagar,Current,2017-05-17,174763.1,764.0,Pending,Medium,9838876195.0,customer324@email.com,Core Banking System (CBS),BATCH-CBS-008,2024-12-21 00:00:00
+CUST-00325,Customer_325,42.0,Male,Retired,Hetauda,Savings,2019-12-12,1266848.31,796.0,Verified,Low,9888295121.0,customer325@email.com,Core Banking System (CBS),BATCH-CBS-026,2024-12-18 00:00:00
+CUST-00326,Customer_326,46.0,Female,Student,Lalitpur,Current,2013-09-09,1472073.32,694.0,Verified,Low,9857364777.0,customer326@email.com,Core Banking System (CBS),BATCH-CBS-013,2023-12-27 00:00:00
+CUST-00327,Customer_327,35.0,Male,Government,Pokhara,Current,2021-02-27,1696408.06,607.0,Verified,Medium,9816530784.0,customer327@email.com,Core Banking System (CBS),BATCH-CBS-021,2024-08-04 00:00:00
+CUST-00328,Customer_328,63.0,Male,Self-Employed,Kathmandu,Savings,2020-02-14,246431.0,482.0,Verified,Low,9816783418.0,customer328@email.com,Core Banking System (CBS),BATCH-CBS-006,2024-07-31 00:00:00
+CUST-00329,Customer_329,35.0,Male,Government,Lalitpur,Current,2013-10-03,1753011.71,809.0,Verified,Low,9847763008.0,customer329@email.com,Core Banking System (CBS),BATCH-CBS-006,2023-05-26 00:00:00
+CUST-00330,Customer_330,19.0,Male,Salaried,Lalitpur,Savings,2013-04-01,1286208.2,845.0,Pending,Medium,9876423575.0,customer330@email.com,Core Banking System (CBS),BATCH-CBS-021,2023-12-06 00:00:00
+CUST-00331,Customer_331,52.0,Female,Retired,Biratnagar,Business,2013-12-16,1408188.32,863.0,Verified,Low,9890197611.0,customer331@email.com,Core Banking System (CBS),BATCH-CBS-022,2023-07-12 00:00:00
+CUST-00332,Customer_332,33.0,Male,Business,Bhaktapur,Current,2019-09-11,1821337.38,893.0,Pending,High,9897813295.0,customer332@email.com,Core Banking System (CBS),BATCH-CBS-014,2024-05-19 00:00:00
+CUST-00333,Customer_333,58.0,Female,Retired,Bhaktapur,Fixed Deposit,2014-08-19,1249897.78,526.0,Expired,Medium,9873161098.0,customer333@email.com,Core Banking System (CBS),BATCH-CBS-013,2024-07-09 00:00:00
+CUST-00334,Customer_334,53.0,Male,Retired,Hetauda,Current,2013-03-29,672395.85,735.0,Verified,Low,9848352498.0,customer334@email.com,Core Banking System (CBS),BATCH-CBS-001,2023-11-13 00:00:00
+CUST-00335,Customer_335,50.0,Male,Government,Kathmandu,Fixed Deposit,2019-03-16,1650389.56,721.0,Verified,High,9882033413.0,customer335@email.com,Core Banking System (CBS),BATCH-CBS-024,2023-06-29 00:00:00
+CUST-00336,Customer_336,21.0,Male,Self-Employed,Bhaktapur,Business,2013-12-25,726755.37,853.0,Verified,Low,9811097552.0,customer336@email.com,Core Banking System (CBS),BATCH-CBS-020,2024-05-17 00:00:00
+CUST-00337,Customer_337,50.0,Male,Self-Employed,Lalitpur,Fixed Deposit,2021-09-17,1048026.915,320.0,Verified,Low,9824428014.0,customer337@email.com,Core Banking System (CBS),BATCH-CBS-029,2023-02-08 00:00:00
+CUST-00338,Customer_338,31.0,Male,Business,Bhaktapur,Current,2017-10-01,1048026.915,853.0,Expired,Low,9867838146.0,customer338@email.com,Core Banking System (CBS),BATCH-CBS-007,2023-04-03 00:00:00
+CUST-00339,Customer_339,38.0,Female,Salaried,Butwal,Fixed Deposit,2022-02-27,691039.1,696.0,Expired,Low,9827976443.0,customer339@email.com,Core Banking System (CBS),BATCH-CBS-015,2023-02-27 00:00:00
+CUST-00340,Customer_340,65.0,Male,Government,Bhaktapur,Current,2021-06-04,1547895.21,404.0,Verified,Low,9845496951.0,N/A,Core Banking System (CBS),BATCH-CBS-019,2023-08-27 00:00:00
+CUST-00341,Customer_341,37.0,Female,Retired,Lalitpur,Savings,2014-07-18,726153.03,491.0,Verified,Low,9859093843.0,customer341@email.com,Core Banking System (CBS),BATCH-CBS-014,2024-09-08 00:00:00
+CUST-00342,Customer_342,25.0,Male,Government,Hetauda,Current,2020-06-21,1048026.915,316.0,Expired,Low,9864123845.0,customer342@email.com,Core Banking System (CBS),BATCH-CBS-013,2023-08-13 00:00:00
+CUST-00343,Customer_343,24.0,Male,Business,Biratnagar,Business,2013-05-10,1048026.915,419.0,Rejected,Low,9859115280.0,customer343@email.com,Core Banking System (CBS),BATCH-CBS-001,2023-01-21 00:00:00
+CUST-00344,Customer_344,20.0,Female,Student,Kathmandu,Business,2015-06-02,1949119.98,692.0,Verified,Medium,9816072331.0,customer344@email.com,Core Banking System (CBS),BATCH-CBS-023,2024-06-23 00:00:00
+CUST-00345,Customer_345,34.0,Male,Student,Pokhara,Fixed Deposit,2014-11-18,1559737.79,,Verified,Medium,9863765155.0,customer345@email.com,Core Banking System (CBS),BATCH-CBS-007,2024-05-04 00:00:00
+CUST-00346,Customer_346,50.0,Male,Business,Bhaktapur,Savings,2015-06-10,229361.61,428.0,Verified,Low,9816866268.0,customer346@email.com,Core Banking System (CBS),BATCH-CBS-007,2023-01-01 00:00:00
+CUST-00347,Customer_347,65.0,Male,Retired,Dharan,Loan Account,2013-04-01,1131987.46,429.0,Rejected,Low,9886541906.0,customer347@email.com,Core Banking System (CBS),BATCH-CBS-009,2023-12-06 00:00:00
+CUST-00348,Customer_348,29.0,Male,Business,Dharan,Savings,2013-07-08,1970749.26,871.0,Verified,Low,9885405783.0,customer348@email.com,Core Banking System (CBS),BATCH-CBS-025,2024-09-20 00:00:00
+CUST-00349,Customer_349,,Female,Retired,Hetauda,Business,2013-12-24,942659.84,859.0,Verified,Low,9836126192.0,customer349@email.com,Core Banking System (CBS),BATCH-CBS-023,2023-07-26 00:00:00
+CUST-00350,Customer_350,39.0,Male,Self-Employed,Lalitpur,Savings,2016-10-02,1048026.915,328.0,Verified,Medium,9858657117.0,customer350@email.com,Core Banking System (CBS),BATCH-CBS-026,2023-05-14 00:00:00
+CUST-00351,Customer_351,39.0,Female,Business,Pokhara,Loan Account,2018-11-25,970071.96,396.0,Verified,Medium,9884252324.0,customer351@email.com,Core Banking System (CBS),BATCH-CBS-026,2023-12-15 00:00:00
+CUST-00352,Customer_352,63.0,Female,Retired,Pokhara,Fixed Deposit,2013-04-01,1025402.85,309.0,Verified,Low,9848735464.0,customer352@email.com,Core Banking System (CBS),BATCH-CBS-003,2023-07-01 00:00:00
+CUST-00353,Customer_353,47.0,Male,Business,Butwal,Current,2014-02-19,1483632.2,541.0,Rejected,Low,9819869264.0,customer353@email.com,Core Banking System (CBS),BATCH-CBS-019,2023-11-28 00:00:00
+CUST-00354,Customer_354,55.0,Female,Business,Pokhara,Savings,2018-07-30,1397992.86,531.0,Verified,Low,9861854861.0,customer354@email.com,Core Banking System (CBS),BATCH-CBS-004,2023-03-02 00:00:00
+CUST-00355,Customer_355,55.0,Male,Retired,Dharan,Current,2022-11-05,805697.54,583.0,Verified,Medium,9877680031.0,N/A,Core Banking System (CBS),BATCH-CBS-026,2023-01-23 00:00:00
+CUST-00356,Customer_356,62.0,Female,Retired,Biratnagar,Business,2020-01-14,436828.19,499.0,Verified,Low,9870445541.0,customer356@email.com,Core Banking System (CBS),BATCH-CBS-028,2023-06-01 00:00:00
+CUST-00357,Customer_357,68.0,Male,Salaried,Lalitpur,Current,2016-12-26,1290463.28,378.0,Verified,High,9883800569.0,customer357@email.com,Core Banking System (CBS),BATCH-CBS-018,2024-08-23 00:00:00
+CUST-00358,Customer_358,25.0,Female,Business,Lalitpur,Fixed Deposit,2021-08-13,843986.17,472.0,Verified,Medium,9847543473.0,customer358@email.com,Core Banking System (CBS),BATCH-CBS-006,2024-12-22 00:00:00
+CUST-00359,Customer_359,44.0,Male,Student,Bhaktapur,Savings,2017-11-26,1048026.915,766.0,Verified,Low,9893650068.0,customer359@email.com,Core Banking System (CBS),BATCH-CBS-012,2023-05-26 00:00:00
+CUST-00360,Customer_360,44.0,Male,Business,Bhaktapur,Fixed Deposit,2018-11-14,1801244.03,880.0,Verified,Medium,9892012822.0,customer360@email.com,Core Banking System (CBS),BATCH-CBS-011,2023-04-24 00:00:00
+CUST-00361,Customer_361,51.0,Female,Business,Bhaktapur,Savings,2015-06-17,1382752.49,715.0,Verified,High,9825946545.0,customer361@email.com,Core Banking System (CBS),BATCH-CBS-007,2024-06-22 00:00:00
+CUST-00362,Customer_362,38.0,Female,Retired,Dharan,Savings,2014-08-09,1366684.53,748.0,Verified,,9827268907.0,customer362@email.com,Core Banking System (CBS),BATCH-CBS-015,2024-01-09 00:00:00
+CUST-00363,Customer_363,47.0,Male,Business,Dharan,Current,2015-06-19,1645345.17,386.0,Verified,Low,N/A,customer363@email.com,Core Banking System (CBS),BATCH-CBS-004,2023-03-16 00:00:00
+CUST-00364,Customer_364,50.0,Male,Government,Hetauda,Fixed Deposit,2020-01-24,1059793.7,400.0,Rejected,Low,9862868861.0,customer364@email.com,Core Banking System (CBS),BATCH-CBS-009,2024-01-18 00:00:00
+CUST-00365,Customer_365,45.0,Female,Business,Dharan,Savings,2016-06-12,1630293.8,307.0,Expired,Medium,9860089832.0,customer365@email.com,Core Banking System (CBS),BATCH-CBS-022,2024-12-22 00:00:00
+CUST-00366,Customer_366,64.0,Female,Government,Dharan,Current,2018-09-24,996683.42,499.0,Verified,Medium,9855511258.0,customer366@email.com,Core Banking System (CBS),BATCH-CBS-028,2024-11-09 00:00:00
+CUST-00367,Customer_367,50.0,Female,Student,Dharan,Loan Account,2013-10-12,135283.62,804.0,Verified,Medium,9884870921.0,customer367@email.com,Core Banking System (CBS),BATCH-CBS-016,2024-02-10 00:00:00
+CUST-00368,Customer_368,22.0,Female,Retired,Dharan,Current,2015-11-04,811090.93,386.0,Expired,High,9859070856.0,customer368@email.com,Core Banking System (CBS),BATCH-CBS-017,2024-08-23 00:00:00
+CUST-00369,Customer_369,65.0,Female,Business,Biratnagar,Current,2018-11-02,995432.32,342.0,Verified,High,9829363237.0,customer369@email.com,Core Banking System (CBS),BATCH-CBS-021,2023-04-14 00:00:00
+CUST-00370,Customer_370,,Female,Government,Dharan,Savings,2021-10-15,1440684.96,684.0,Pending,,9836717096.0,customer370@email.com,Core Banking System (CBS),BATCH-CBS-011,2023-12-11 00:00:00
+CUST-00371,Customer_371,21.0,Male,Government,Hetauda,Business,2015-06-08,1048026.915,734.0,Expired,Low,9890861208.0,customer371@email.com,Core Banking System (CBS),BATCH-CBS-020,2023-11-06 00:00:00
+CUST-00372,Customer_372,52.0,Male,Government,Pokhara,Business,2020-05-19,1048026.915,707.0,Verified,Medium,9878333267.0,customer372@email.com,Core Banking System (CBS),BATCH-CBS-013,2023-11-27 00:00:00
+CUST-00373,Customer_373,66.0,Female,Self-Employed,Pokhara,Business,2013-04-01,528103.92,782.0,Verified,Medium,9863873262.0,customer373@email.com,Core Banking System (CBS),BATCH-CBS-020,2023-05-20 00:00:00
+CUST-00374,Customer_374,34.0,Female,Salaried,Butwal,Current,2022-09-21,533730.29,,Rejected,Medium,9877119320.0,customer374@email.com,Core Banking System (CBS),BATCH-CBS-013,2023-06-11 00:00:00
+CUST-00375,Customer_375,61.0,Male,Student,Biratnagar,Savings,2016-01-21,1464636.97,447.0,Verified,Medium,9815402922.0,customer375@email.com,Core Banking System (CBS),BATCH-CBS-019,2024-03-23 00:00:00
+CUST-00376,Customer_376,45.0,Male,Business,Bhaktapur,Fixed Deposit,2013-02-01,502210.59,576.0,Verified,Low,9816080513.0,customer376@email.com,Core Banking System (CBS),BATCH-CBS-004,2024-10-16 00:00:00
+CUST-00377,Customer_377,47.0,Female,Self-Employed,Kathmandu,Current,2016-09-15,1266563.03,,Verified,Medium,9815222944.0,customer377@email.com,Core Banking System (CBS),BATCH-CBS-012,2024-05-13 00:00:00
+CUST-00378,Customer_378,46.0,Male,Business,Dharan,Current,2019-04-29,989053.43,665.0,Verified,Medium,9828392710.0,customer378@email.com,Core Banking System (CBS),BATCH-CBS-012,2024-10-26 00:00:00
+CUST-00379,Customer_379,63.0,Male,Business,Butwal,Savings,2016-02-29,1147015.46,527.0,Verified,Low,9854699966.0,customer379@email.com,Core Banking System (CBS),BATCH-CBS-028,2023-11-21 00:00:00
+CUST-00380,Customer_380,23.0,Male,Retired,Kathmandu,Loan Account,2020-07-09,1676375.82,735.0,Pending,Low,9873584863.0,customer380@email.com,Core Banking System (CBS),BATCH-CBS-015,2023-06-28 00:00:00
+CUST-00381,Customer_381,52.0,Male,Retired,Hetauda,Current,2015-09-28,809358.62,,Rejected,Low,9879703656.0,customer381@email.com,Core Banking System (CBS),BATCH-CBS-020,2024-12-25 00:00:00
+CUST-00382,Customer_382,58.0,Male,Retired,Pokhara,Loan Account,2013-04-01,1542051.84,510.0,Verified,Low,9871335966.0,customer382@email.com,Core Banking System (CBS),BATCH-CBS-006,2024-07-29 00:00:00
+CUST-00383,Customer_383,54.0,Male,Self-Employed,Butwal,Loan Account,2015-11-17,844650.08,690.0,Verified,Low,N/A,N/A,Core Banking System (CBS),BATCH-CBS-027,2023-12-06 00:00:00
+CUST-00384,Customer_384,41.0,Male,Business,Hetauda,Business,2013-10-06,708388.88,798.0,Verified,Low,9891370909.0,customer384@email.com,Core Banking System (CBS),BATCH-CBS-022,2024-09-20 00:00:00
+CUST-00385,Customer_385,46.0,Female,Salaried,Butwal,Savings,2017-10-18,1917295.73,839.0,Verified,Medium,9879190008.0,customer385@email.com,Core Banking System (CBS),BATCH-CBS-023,2024-01-01 00:00:00
+CUST-00386,Customer_386,66.0,Male,Student,Lalitpur,Loan Account,2015-02-21,1048026.915,,Verified,Medium,9828761086.0,customer386@email.com,Core Banking System (CBS),BATCH-CBS-026,2023-08-17 00:00:00
+CUST-00387,Customer_387,63.0,Female,Retired,Hetauda,Savings,2019-08-13,181583.58,790.0,Rejected,Medium,9854018830.0,N/A,Core Banking System (CBS),BATCH-CBS-010,2024-11-12 00:00:00
+CUST-00388,Customer_388,48.0,Female,Retired,Pokhara,Business,2015-09-21,1542200.87,741.0,Expired,Medium,9892284610.0,customer388@email.com,Core Banking System (CBS),BATCH-CBS-030,2024-08-26 00:00:00
+CUST-00389,Customer_389,52.0,Male,Business,Pokhara,Savings,2018-06-04,137431.16,560.0,Verified,Low,9852752377.0,N/A,Core Banking System (CBS),BATCH-CBS-020,2023-06-29 00:00:00
+CUST-00390,Customer_390,,Female,Business,Biratnagar,Current,2021-09-11,1674320.9,649.0,Verified,Low,9831810655.0,customer390@email.com,Core Banking System (CBS),BATCH-CBS-019,2024-01-23 00:00:00
+CUST-00391,Customer_391,69.0,Male,Self-Employed,Butwal,Loan Account,2021-06-08,874949.6,651.0,Verified,High,9862741471.0,customer391@email.com,Core Banking System (CBS),BATCH-CBS-003,2023-11-11 00:00:00
+CUST-00392,Customer_392,38.0,Female,Self-Employed,Dharan,Savings,2022-06-30,1831111.84,,Verified,Low,9892745294.0,customer392@email.com,Core Banking System (CBS),BATCH-CBS-022,2024-12-06 00:00:00
+CUST-00393,Customer_393,49.0,Male,Retired,Pokhara,Fixed Deposit,2022-08-02,1443344.19,619.0,Verified,High,9850162553.0,customer393@email.com,Core Banking System (CBS),BATCH-CBS-005,2023-12-06 00:00:00
+CUST-00394,Customer_394,40.0,Female,Business,Butwal,Savings,2019-08-04,1221198.93,437.0,Verified,Medium,9889688374.0,N/A,Core Banking System (CBS),BATCH-CBS-011,2023-05-11 00:00:00
+CUST-00395,Customer_395,50.0,Female,Salaried,Biratnagar,Loan Account,2017-06-24,1898664.29,849.0,Rejected,Medium,9855147280.0,customer395@email.com,Core Banking System (CBS),BATCH-CBS-004,2023-07-01 00:00:00
+CUST-00396,Customer_396,20.0,Male,Student,Dharan,Business,2021-09-13,1048026.915,667.0,Verified,High,9878090664.0,customer396@email.com,Core Banking System (CBS),BATCH-CBS-008,2023-01-02 00:00:00
+CUST-00397,Customer_397,35.0,Male,Business,Hetauda,Business,2013-04-01,1908219.79,519.0,Verified,Low,9878412668.0,customer397@email.com,Core Banking System (CBS),BATCH-CBS-010,2024-12-19 00:00:00
+CUST-00398,Customer_398,42.0,Female,Business,Biratnagar,Loan Account,2020-05-15,270867.55,636.0,Pending,Low,9881449442.0,customer398@email.com,Core Banking System (CBS),BATCH-CBS-004,2024-08-09 00:00:00
+CUST-00399,Customer_399,59.0,Female,Government,Lalitpur,Current,2013-01-19,968026.13,522.0,Verified,Medium,9875746104.0,N/A,Core Banking System (CBS),BATCH-CBS-006,2024-02-05 00:00:00
+CUST-00400,Customer_400,48.0,Male,Self-Employed,Dharan,Current,2016-12-22,540552.53,659.0,Verified,Low,9885554415.0,customer400@email.com,Core Banking System (CBS),BATCH-CBS-012,2024-08-04 00:00:00
+CUST-00401,Customer_401,20.0,Female,Student,Butwal,Business,2021-06-25,1080145.72,628.0,Verified,High,9850237208.0,customer401@email.com,Core Banking System (CBS),BATCH-CBS-023,2023-02-03 00:00:00
+CUST-00402,Customer_402,57.0,Male,Retired,Pokhara,Business,2018-08-24,1048026.915,762.0,Verified,Low,9873739005.0,customer402@email.com,Core Banking System (CBS),BATCH-CBS-005,2023-07-06 00:00:00
+CUST-00403,Customer_403,63.0,Female,Business,Pokhara,Loan Account,2017-11-30,1683217.79,860.0,Pending,Medium,9812232974.0,customer403@email.com,Core Banking System (CBS),BATCH-CBS-017,2024-09-08 00:00:00
+CUST-00404,Customer_404,41.0,Male,Retired,Butwal,Current,2018-11-04,1692969.29,681.0,Verified,Medium,9859440148.0,customer404@email.com,Core Banking System (CBS),BATCH-CBS-013,2023-11-22 00:00:00
+CUST-00405,Customer_405,67.0,Female,Business,Butwal,Business,2015-06-26,1910517.39,889.0,Pending,Medium,9854458225.0,customer405@email.com,Core Banking System (CBS),BATCH-CBS-014,2024-09-18 00:00:00
+CUST-00406,Customer_406,49.0,Male,Retired,Butwal,Current,2014-09-02,310189.61,468.0,Verified,Low,9824710878.0,customer406@email.com,Core Banking System (CBS),BATCH-CBS-020,2023-08-15 00:00:00
+CUST-00407,Customer_407,64.0,Male,Student,Bhaktapur,Business,2015-03-12,1247041.77,516.0,Verified,Low,9865907088.0,N/A,Core Banking System (CBS),BATCH-CBS-005,2024-10-16 00:00:00
+CUST-00408,Customer_408,39.0,Male,Self-Employed,Dharan,Savings,2016-12-11,949000.38,677.0,Pending,Medium,9888343175.0,N/A,Core Banking System (CBS),BATCH-CBS-019,2024-08-02 00:00:00
+CUST-00409,Customer_409,40.0,Male,Student,Pokhara,Fixed Deposit,2018-04-21,689423.08,418.0,Verified,Low,9851295819.0,customer409@email.com,Core Banking System (CBS),BATCH-CBS-013,2023-04-17 00:00:00
+CUST-00410,Customer_410,19.0,Male,Government,Dharan,Savings,2016-06-01,703728.78,489.0,Verified,Medium,9894457912.0,customer410@email.com,Core Banking System (CBS),BATCH-CBS-014,2024-05-23 00:00:00
+CUST-00411,Customer_411,,Male,Salaried,Biratnagar,Current,2014-09-05,826174.31,669.0,Verified,Medium,9813576520.0,customer411@email.com,Core Banking System (CBS),BATCH-CBS-006,2023-05-25 00:00:00
+CUST-00412,Customer_412,59.0,Female,Self-Employed,Pokhara,Fixed Deposit,2014-11-08,1410146.17,448.0,Verified,Medium,9890115852.0,customer412@email.com,Core Banking System (CBS),BATCH-CBS-016,2023-12-06 00:00:00
+CUST-00413,Customer_413,19.0,Male,Retired,Bhaktapur,Fixed Deposit,2021-04-09,1196973.83,787.0,Verified,Medium,9873698420.0,customer413@email.com,Core Banking System (CBS),BATCH-CBS-021,2023-03-21 00:00:00
+CUST-00414,Customer_414,43.0,Male,Government,Butwal,Current,2013-01-27,919903.34,673.0,Verified,Low,9845638891.0,customer414@email.com,Core Banking System (CBS),BATCH-CBS-018,2023-12-06 00:00:00
+CUST-00415,Customer_415,34.0,Male,Salaried,Lalitpur,Business,2018-05-08,152790.89,459.0,Verified,Medium,9897991930.0,customer415@email.com,Core Banking System (CBS),BATCH-CBS-023,2023-12-22 00:00:00
+CUST-00416,Customer_416,57.0,Male,Government,Butwal,Current,2015-08-29,156452.92,650.0,Verified,High,9887641510.0,N/A,Core Banking System (CBS),BATCH-CBS-030,2023-11-24 00:00:00
+CUST-00417,Customer_417,50.0,Male,Business,Hetauda,Business,2021-11-22,5676.44,587.0,Rejected,Low,9887528776.0,customer417@email.com,Core Banking System (CBS),BATCH-CBS-021,2023-06-21 00:00:00
+CUST-00418,Customer_418,26.0,Male,Business,Butwal,Loan Account,2013-08-27,1935431.08,587.0,Verified,High,9840540334.0,customer418@email.com,Core Banking System (CBS),BATCH-CBS-030,2024-10-13 00:00:00
+CUST-00419,Customer_419,60.0,Male,Retired,Bhaktapur,Current,2013-04-01,11502.38,525.0,Expired,Low,9816892773.0,customer419@email.com,Core Banking System (CBS),BATCH-CBS-006,2023-04-01 00:00:00
+CUST-00420,Customer_420,65.0,Male,Self-Employed,Dharan,Loan Account,2016-02-06,207084.4,822.0,Verified,Low,9888319168.0,customer420@email.com,Core Banking System (CBS),BATCH-CBS-018,2024-12-26 00:00:00
+CUST-00421,Customer_421,56.0,Female,Business,Pokhara,Business,2018-06-05,629878.52,,Verified,Low,9874484744.0,customer421@email.com,Core Banking System (CBS),BATCH-CBS-006,2024-11-17 00:00:00
+CUST-00422,Customer_422,46.0,Female,Government,Butwal,Current,2019-11-13,1615053.07,572.0,Expired,High,N/A,customer422@email.com,Core Banking System (CBS),BATCH-CBS-016,2024-10-16 00:00:00
+CUST-00423,Customer_423,59.0,Male,Self-Employed,Pokhara,Loan Account,2022-08-20,1924235.47,701.0,Verified,Low,N/A,customer423@email.com,Core Banking System (CBS),BATCH-CBS-010,2023-12-10 00:00:00
+CUST-00424,Customer_424,43.0,Male,Business,Kathmandu,Savings,2015-04-06,1580237.1,482.0,Pending,High,9894426338.0,customer424@email.com,Core Banking System (CBS),BATCH-CBS-005,2024-04-02 00:00:00
+CUST-00425,Customer_425,52.0,Female,Retired,Biratnagar,Loan Account,2018-11-06,1381429.9,787.0,Verified,High,9893179531.0,customer425@email.com,Core Banking System (CBS),BATCH-CBS-006,2023-01-12 00:00:00
+CUST-00426,Customer_426,67.0,Male,Student,Dharan,Current,2020-07-26,1043080.03,423.0,Verified,Low,9861028283.0,customer426@email.com,Core Banking System (CBS),BATCH-CBS-011,2023-09-29 00:00:00
+CUST-00427,Customer_427,,Female,Retired,Pokhara,Loan Account,2018-01-11,174323.72,713.0,Verified,,9829834119.0,customer427@email.com,Core Banking System (CBS),BATCH-CBS-027,2023-08-03 00:00:00
+CUST-00428,Customer_428,41.0,Male,Salaried,Lalitpur,Business,2018-01-06,1916383.42,471.0,Verified,Medium,9842507072.0,customer428@email.com,Core Banking System (CBS),BATCH-CBS-015,2023-09-13 00:00:00
+CUST-00429,Customer_429,30.0,Female,Business,Biratnagar,Business,2020-05-09,1517026.44,,Expired,Low,9814237322.0,customer429@email.com,Core Banking System (CBS),BATCH-CBS-020,2024-12-10 00:00:00
+CUST-00430,Customer_430,24.0,Female,Salaried,Hetauda,Current,2013-05-30,1278259.82,734.0,Verified,,9886849080.0,customer430@email.com,Core Banking System (CBS),BATCH-CBS-002,2023-03-11 00:00:00
+CUST-00431,Customer_431,53.0,Female,Salaried,Hetauda,Fixed Deposit,2018-12-08,1518312.66,412.0,Rejected,Low,9824749927.0,customer431@email.com,Core Banking System (CBS),BATCH-CBS-028,2023-12-25 00:00:00
+CUST-00432,Customer_432,62.0,Female,Government,Lalitpur,Business,2021-11-21,1448482.56,421.0,Rejected,Low,9835606639.0,customer432@email.com,Core Banking System (CBS),BATCH-CBS-012,2023-09-20 00:00:00
+CUST-00433,Customer_433,37.0,Male,Self-Employed,Butwal,Savings,2015-04-25,1274825.93,843.0,Verified,Medium,9812541730.0,customer433@email.com,Core Banking System (CBS),BATCH-CBS-001,2023-04-21 00:00:00
+CUST-00434,Customer_434,18.0,Male,Government,Biratnagar,Current,2018-11-19,1048026.915,521.0,Verified,Low,9869195194.0,customer434@email.com,Core Banking System (CBS),BATCH-CBS-016,2023-01-02 00:00:00
+CUST-00435,Customer_435,25.0,Female,Business,Pokhara,Loan Account,2016-11-23,1806824.26,338.0,Expired,Low,9852103092.0,customer435@email.com,Core Banking System (CBS),BATCH-CBS-005,2023-02-19 00:00:00
+CUST-00436,Customer_436,63.0,Female,Retired,Biratnagar,Loan Account,2015-10-09,1293683.17,796.0,Rejected,Low,9866207740.0,customer436@email.com,Core Banking System (CBS),BATCH-CBS-007,2024-01-31 00:00:00
+CUST-00437,Customer_437,33.0,Male,Student,Butwal,Savings,2018-12-24,1386657.25,532.0,Verified,Low,9830324759.0,customer437@email.com,Core Banking System (CBS),BATCH-CBS-027,2024-03-24 00:00:00
+CUST-00438,Customer_438,31.0,Male,Salaried,Bhaktapur,Business,2022-04-28,104140.02,829.0,Verified,Medium,9865426567.0,customer438@email.com,Core Banking System (CBS),BATCH-CBS-013,2024-03-05 00:00:00
+CUST-00439,Customer_439,29.0,Male,Student,Dharan,Current,2018-07-16,1340165.01,448.0,Verified,Medium,9837365878.0,customer439@email.com,Core Banking System (CBS),BATCH-CBS-018,2023-06-20 00:00:00
+CUST-00440,Customer_440,68.0,Male,Government,Lalitpur,Savings,2019-11-28,89286.71,696.0,Verified,,9865079923.0,customer440@email.com,Core Banking System (CBS),BATCH-CBS-017,2023-12-06 00:00:00
+CUST-00441,Customer_441,40.0,Female,Government,Butwal,Business,2020-11-15,1176939.25,601.0,Verified,Medium,N/A,customer441@email.com,Core Banking System (CBS),BATCH-CBS-021,2024-05-19 00:00:00
+CUST-00442,Customer_442,32.0,Male,Self-Employed,Bhaktapur,Current,2021-08-19,1998707.65,659.0,Pending,Medium,9892071195.0,customer442@email.com,Core Banking System (CBS),BATCH-CBS-016,2024-01-23 00:00:00
+CUST-00443,Customer_443,45.0,Male,Retired,Biratnagar,Loan Account,2013-06-29,1112057.36,537.0,Verified,Low,9873297813.0,customer443@email.com,Core Banking System (CBS),BATCH-CBS-014,2023-12-26 00:00:00
+CUST-00444,Customer_444,51.0,Male,Retired,Biratnagar,Current,2013-10-05,946947.03,535.0,Verified,Low,9818359252.0,customer444@email.com,Core Banking System (CBS),BATCH-CBS-022,2024-07-13 00:00:00
+CUST-00445,Customer_445,19.0,Male,Government,Butwal,Fixed Deposit,2017-11-26,626396.86,502.0,Verified,High,9828533117.0,N/A,Core Banking System (CBS),BATCH-CBS-016,2023-12-06 00:00:00
+CUST-00446,Customer_446,49.0,Male,Government,Pokhara,Current,2021-12-22,241924.63,555.0,Verified,Medium,9879616482.0,customer446@email.com,Core Banking System (CBS),BATCH-CBS-014,2023-04-14 00:00:00
+CUST-00447,Customer_447,40.0,Female,Self-Employed,Biratnagar,Current,2015-07-28,1462316.32,897.0,Verified,Medium,9837828932.0,customer447@email.com,Core Banking System (CBS),BATCH-CBS-023,2024-05-05 00:00:00
+CUST-00448,Customer_448,39.0,Female,Student,Pokhara,Current,2020-08-16,386005.46,534.0,Verified,Medium,9885280948.0,N/A,Core Banking System (CBS),BATCH-CBS-027,2024-08-14 00:00:00
+CUST-00449,Customer_449,68.0,Female,Retired,Pokhara,Fixed Deposit,2013-04-01,231448.76,,Verified,Low,9853627409.0,customer449@email.com,Core Banking System (CBS),BATCH-CBS-015,2024-10-28 00:00:00
+CUST-00450,Customer_450,42.0,Male,Retired,Dharan,Loan Account,2013-04-01,844103.56,833.0,Verified,Medium,9898882576.0,customer450@email.com,Core Banking System (CBS),BATCH-CBS-016,2024-12-04 00:00:00
+CUST-00451,Customer_451,39.0,Female,Business,Pokhara,Business,2016-04-22,1590888.33,765.0,Verified,Medium,9874205866.0,customer451@email.com,Core Banking System (CBS),BATCH-CBS-006,2023-08-19 00:00:00
+CUST-00452,Customer_452,,Female,Business,Kathmandu,Fixed Deposit,2022-10-06,1490384.03,,Rejected,Medium,9880528349.0,customer452@email.com,Core Banking System (CBS),BATCH-CBS-003,2023-06-16 00:00:00
+CUST-00453,Customer_453,66.0,Female,Student,Dharan,Current,2022-06-08,110710.35,512.0,Verified,Low,9860576565.0,customer453@email.com,Core Banking System (CBS),BATCH-CBS-019,2024-04-07 00:00:00
+CUST-00454,Customer_454,,Male,Government,Bhaktapur,Loan Account,2014-03-07,910832.23,762.0,Verified,Low,9852111160.0,customer454@email.com,Core Banking System (CBS),BATCH-CBS-001,2023-03-17 00:00:00
+CUST-00455,Customer_455,59.0,Male,Student,Bhaktapur,Fixed Deposit,2019-04-06,1045346.72,,Verified,Low,9833244151.0,customer455@email.com,Core Banking System (CBS),BATCH-CBS-026,2023-02-04 00:00:00
+CUST-00456,Customer_456,23.0,Male,Government,Biratnagar,Savings,2020-04-09,1289448.75,582.0,Rejected,High,9871694994.0,customer456@email.com,Core Banking System (CBS),BATCH-CBS-025,2023-10-29 00:00:00
+CUST-00457,Customer_457,32.0,Male,Government,Biratnagar,Loan Account,2021-08-04,1300684.53,861.0,Verified,Low,9881555103.0,customer457@email.com,Core Banking System (CBS),BATCH-CBS-008,2023-01-21 00:00:00
+CUST-00458,Customer_458,60.0,Male,Business,Pokhara,Savings,2014-03-06,730029.8,762.0,Verified,Low,9855946354.0,customer458@email.com,Core Banking System (CBS),BATCH-CBS-010,2023-11-23 00:00:00
+CUST-00459,Customer_459,54.0,Male,Student,Dharan,Loan Account,2016-09-02,1121793.71,706.0,Pending,Low,9883319550.0,customer459@email.com,Core Banking System (CBS),BATCH-CBS-002,2023-09-25 00:00:00
+CUST-00460,Customer_460,50.0,Male,Self-Employed,Dharan,Fixed Deposit,2020-09-13,962642.71,,Verified,Low,9857551594.0,customer460@email.com,Core Banking System (CBS),BATCH-CBS-009,2023-04-18 00:00:00
+CUST-00461,Customer_461,25.0,Female,Government,Kathmandu,Savings,2022-03-26,1770111.71,,Verified,Medium,9896343485.0,customer461@email.com,Core Banking System (CBS),BATCH-CBS-008,2023-03-17 00:00:00
+CUST-00462,Customer_462,,Male,Retired,Pokhara,Fixed Deposit,2013-04-01,1061000.0,760.0,Verified,Medium,9845482091.0,customer462@email.com,Core Banking System (CBS),BATCH-CBS-018,2023-12-17 00:00:00
+CUST-00463,Customer_463,61.0,Male,Retired,Kathmandu,Loan Account,2014-06-03,882623.29,577.0,Verified,Medium,9891883092.0,customer463@email.com,Core Banking System (CBS),BATCH-CBS-010,2023-06-24 00:00:00
+CUST-00464,Customer_464,22.0,Female,Self-Employed,Hetauda,Fixed Deposit,2016-10-14,809566.41,720.0,Verified,Low,9874985553.0,customer464@email.com,Core Banking System (CBS),BATCH-CBS-006,2024-01-20 00:00:00
+CUST-00465,Customer_465,56.0,Male,Retired,Pokhara,Savings,2020-09-05,1145283.09,652.0,Pending,Medium,9835805259.0,customer465@email.com,Core Banking System (CBS),BATCH-CBS-025,2023-06-14 00:00:00
+CUST-00466,Customer_466,21.0,Female,Salaried,Lalitpur,Current,2016-06-05,1608149.98,814.0,Verified,Low,9843087238.0,customer466@email.com,Core Banking System (CBS),BATCH-CBS-015,2023-03-18 00:00:00
+CUST-00467,Customer_467,23.0,Other,Government,Lalitpur,Fixed Deposit,2020-07-31,1077264.58,318.0,Pending,Low,N/A,customer467@email.com,Core Banking System (CBS),BATCH-CBS-019,2024-07-14 00:00:00
+CUST-00468,Customer_468,62.0,Female,Self-Employed,Butwal,Current,2013-11-19,1323648.69,322.0,Verified,Low,9884905122.0,customer468@email.com,Core Banking System (CBS),BATCH-CBS-024,2023-04-06 00:00:00
+CUST-00469,Customer_469,49.0,Female,Student,Pokhara,Loan Account,2013-04-01,1475973.68,712.0,Pending,,9850063879.0,customer469@email.com,Core Banking System (CBS),BATCH-CBS-025,2023-12-13 00:00:00
+CUST-00470,Customer_470,69.0,Male,Government,Dharan,Loan Account,2020-05-22,1040816.05,329.0,Verified,Low,9840181142.0,customer470@email.com,Core Banking System (CBS),BATCH-CBS-025,2024-08-31 00:00:00
+CUST-00471,Customer_471,47.0,Male,Self-Employed,Biratnagar,Fixed Deposit,2019-04-27,854207.3,407.0,Verified,Medium,9849945150.0,N/A,Core Banking System (CBS),BATCH-CBS-016,2024-09-20 00:00:00
+CUST-00472,Customer_472,64.0,Male,Business,Bhaktapur,Current,2014-04-27,1753454.09,666.0,Verified,Medium,9848789478.0,customer472@email.com,Core Banking System (CBS),BATCH-CBS-018,2024-05-09 00:00:00
+CUST-00473,Customer_473,52.0,Male,Student,Butwal,Savings,2021-05-07,835594.66,,Rejected,Medium,9837820354.0,customer473@email.com,Core Banking System (CBS),BATCH-CBS-017,2024-12-22 00:00:00
+CUST-00474,Customer_474,57.0,Male,Business,Biratnagar,Business,2014-02-27,924423.76,427.0,Verified,Low,9875632882.0,customer474@email.com,Core Banking System (CBS),BATCH-CBS-004,2023-02-01 00:00:00
+CUST-00475,Customer_475,69.0,Female,Government,Lalitpur,Business,2016-04-26,1980692.29,528.0,Verified,Low,9852552488.0,customer475@email.com,Core Banking System (CBS),BATCH-CBS-019,2024-03-17 00:00:00
+CUST-00476,Customer_476,33.0,Female,Student,Pokhara,Fixed Deposit,2022-12-21,1474.81,410.0,Verified,Low,9874398125.0,customer476@email.com,Core Banking System (CBS),BATCH-CBS-004,2024-10-31 00:00:00
+CUST-00477,Customer_477,30.0,Female,Retired,Butwal,Current,2019-11-23,371760.35,435.0,Verified,High,9856815569.0,customer477@email.com,Core Banking System (CBS),BATCH-CBS-009,2023-06-18 00:00:00
+CUST-00478,Customer_478,67.0,Male,Self-Employed,Pokhara,Current,2013-05-17,768543.82,661.0,Verified,Medium,9885227370.0,customer478@email.com,Core Banking System (CBS),BATCH-CBS-025,2024-09-13 00:00:00
+CUST-00479,Customer_479,59.0,Female,Government,Lalitpur,Loan Account,2021-05-19,1865247.23,485.0,Verified,Medium,9846702849.0,customer479@email.com,Core Banking System (CBS),BATCH-CBS-018,2024-03-20 00:00:00
+CUST-00480,Customer_480,47.0,Female,Retired,Butwal,Savings,2021-07-18,140989.38,883.0,Verified,Low,9848626436.0,customer480@email.com,Core Banking System (CBS),BATCH-CBS-027,2023-06-10 00:00:00
+CUST-00481,Customer_481,,Male,Student,Lalitpur,Current,2016-12-11,19961.38,,Verified,Medium,9826357665.0,customer481@email.com,Core Banking System (CBS),BATCH-CBS-012,2023-02-24 00:00:00
+CUST-00482,Customer_482,34.0,Male,Student,Kathmandu,Current,2020-03-11,106314.99,560.0,Verified,Low,9886970753.0,customer482@email.com,Core Banking System (CBS),BATCH-CBS-018,2023-04-14 00:00:00
+CUST-00483,Customer_483,36.0,Male,Government,Lalitpur,Savings,2014-01-18,177998.28,814.0,Verified,Medium,9882905845.0,customer483@email.com,Core Banking System (CBS),BATCH-CBS-027,2023-12-06 00:00:00
+CUST-00484,Customer_484,45.0,Male,Government,Dharan,Savings,2021-01-17,76155.95,748.0,Verified,High,9860961690.0,customer484@email.com,Core Banking System (CBS),BATCH-CBS-025,2023-07-30 00:00:00
+CUST-00485,Customer_485,43.0,Female,Business,Dharan,Fixed Deposit,2021-10-08,960082.87,403.0,Verified,High,9862953249.0,customer485@email.com,Core Banking System (CBS),BATCH-CBS-002,2023-07-14 00:00:00
+CUST-00486,Customer_486,54.0,Male,Retired,Pokhara,Current,2015-08-04,1161933.66,782.0,Verified,Medium,9856323191.0,customer486@email.com,Core Banking System (CBS),BATCH-CBS-025,2024-02-24 00:00:00
+CUST-00487,Customer_487,43.0,Male,Business,Bhaktapur,Fixed Deposit,2013-04-15,544102.26,523.0,Verified,Low,9829659692.0,N/A,Core Banking System (CBS),BATCH-CBS-024,2024-12-14 00:00:00
+CUST-00488,Customer_488,40.0,Female,Business,Lalitpur,Current,2013-04-01,797176.48,790.0,Rejected,High,9848983895.0,N/A,Core Banking System (CBS),BATCH-CBS-015,2024-07-21 00:00:00
+CUST-00489,Customer_489,26.0,Female,Retired,Biratnagar,Loan Account,2021-07-11,184306.97,772.0,Rejected,Medium,9815646068.0,customer489@email.com,Core Banking System (CBS),BATCH-CBS-018,2023-12-06 00:00:00
+CUST-00490,Customer_490,,Male,Salaried,Dharan,Fixed Deposit,2022-11-02,673404.56,309.0,Pending,Low,9848605090.0,customer490@email.com,Core Banking System (CBS),BATCH-CBS-007,2023-09-29 00:00:00
+CUST-00491,Customer_491,,Male,Business,Hetauda,Fixed Deposit,2018-12-26,1045515.86,704.0,Verified,Low,9820607151.0,customer491@email.com,Core Banking System (CBS),BATCH-CBS-014,2024-11-07 00:00:00
+CUST-00492,Customer_492,18.0,Male,Business,Bhaktapur,Business,2014-02-22,1464811.34,601.0,Verified,Low,9856488123.0,customer492@email.com,Core Banking System (CBS),BATCH-CBS-004,2023-10-16 00:00:00
+CUST-00493,Customer_493,64.0,Female,Student,Kathmandu,Fixed Deposit,2014-02-28,7689.38,,Verified,Low,9869374716.0,customer493@email.com,Core Banking System (CBS),BATCH-CBS-024,2023-11-01 00:00:00
+CUST-00494,Customer_494,51.0,Male,Retired,Butwal,Current,2020-05-02,935154.22,365.0,Verified,Low,9898043078.0,customer494@email.com,Core Banking System (CBS),BATCH-CBS-027,2023-09-01 00:00:00
+CUST-00495,Customer_495,49.0,Male,Self-Employed,Butwal,Business,2016-05-26,594708.75,411.0,Verified,Medium,N/A,customer495@email.com,Core Banking System (CBS),BATCH-CBS-021,2023-04-09 00:00:00
+CUST-00496,Customer_496,65.0,Female,Salaried,Dharan,Fixed Deposit,2019-05-16,1705790.82,312.0,Pending,Low,9874300930.0,customer496@email.com,Core Banking System (CBS),BATCH-CBS-025,2023-02-20 00:00:00
+CUST-00497,Customer_497,42.0,Female,Salaried,Bhaktapur,Fixed Deposit,2022-10-29,1431391.08,692.0,Expired,Low,9838720823.0,customer497@email.com,Core Banking System (CBS),BATCH-CBS-008,2024-02-07 00:00:00
+CUST-00498,Customer_498,57.0,Male,Retired,Dharan,Loan Account,2021-01-18,1048026.915,799.0,Pending,Medium,9837121108.0,customer498@email.com,Core Banking System (CBS),BATCH-CBS-010,2024-08-08 00:00:00
+CUST-00499,Customer_499,62.0,Male,Government,Butwal,Fixed Deposit,2020-01-11,555254.03,897.0,Verified,Medium,9882286705.0,customer499@email.com,Core Banking System (CBS),BATCH-CBS-028,2024-07-16 00:00:00
+CUST-00500,Customer_500,18.0,Female,Government,Hetauda,Savings,2022-06-01,1820767.87,533.0,Verified,Medium,N/A,customer500@email.com,Core Banking System (CBS),BATCH-CBS-002,2024-05-17 00:00:00
+CUST-00501,Customer_501,33.0,Male,Student,Lalitpur,Business,2021-07-31,91156.25,613.0,Verified,Low,9885432781.0,customer501@email.com,Core Banking System (CBS),BATCH-CBS-015,2023-06-07 00:00:00
+CUST-00502,Customer_502,56.0,Male,Student,Bhaktapur,Savings,2014-09-07,219825.73,865.0,Verified,High,9846456416.0,customer502@email.com,Core Banking System (CBS),BATCH-CBS-009,2023-12-06 00:00:00
+CUST-00503,Customer_503,,Female,Retired,Pokhara,Business,2018-04-13,783868.65,311.0,Pending,High,9828424464.0,customer503@email.com,Core Banking System (CBS),BATCH-CBS-012,2024-01-05 00:00:00
+CUST-00504,Customer_504,,Male,Student,Lalitpur,Current,2017-02-07,249750.68,508.0,Verified,Low,9824660143.0,customer504@email.com,Core Banking System (CBS),BATCH-CBS-028,2023-01-04 00:00:00
+CUST-00505,Customer_505,46.0,Female,Salaried,Lalitpur,Fixed Deposit,2021-09-23,1912874.98,313.0,Verified,Low,9892634772.0,customer505@email.com,Core Banking System (CBS),BATCH-CBS-027,2024-03-13 00:00:00
+CUST-00506,Customer_506,20.0,Male,Retired,Lalitpur,Fixed Deposit,2014-08-22,1596180.65,717.0,Verified,Medium,9888763056.0,customer506@email.com,Core Banking System (CBS),BATCH-CBS-003,2023-03-31 00:00:00
+CUST-00507,Customer_507,29.0,Male,Self-Employed,Pokhara,Fixed Deposit,2022-04-16,518706.32,736.0,Verified,Medium,9842115895.0,customer507@email.com,Core Banking System (CBS),BATCH-CBS-015,2023-10-29 00:00:00
+CUST-00508,Customer_508,43.0,Male,Government,Hetauda,Current,2017-08-30,1177519.9,676.0,Pending,High,9842542167.0,customer508@email.com,Core Banking System (CBS),BATCH-CBS-028,2024-11-08 00:00:00
+CUST-00509,Customer_509,33.0,Male,Retired,Kathmandu,Fixed Deposit,2017-12-22,1964678.7,319.0,Verified,High,9816813620.0,customer509@email.com,Core Banking System (CBS),BATCH-CBS-004,2024-10-02 00:00:00
+CUST-00510,Customer_510,68.0,Male,Business,Hetauda,Savings,2014-04-12,1768513.76,886.0,Pending,Medium,9899903592.0,customer510@email.com,Core Banking System (CBS),BATCH-CBS-025,2024-09-06 00:00:00
+CUST-00511,Customer_511,54.0,Male,Government,Hetauda,Fixed Deposit,2018-12-11,1201996.09,369.0,Verified,Medium,9881275182.0,customer511@email.com,Core Banking System (CBS),BATCH-CBS-026,2024-05-06 00:00:00
+CUST-00512,Customer_512,39.0,Female,Business,Hetauda,Loan Account,2017-03-31,1807544.21,510.0,Verified,,9840289135.0,N/A,Core Banking System (CBS),BATCH-CBS-008,2023-07-24 00:00:00
+CUST-00513,Customer_513,46.0,Other,Retired,Biratnagar,Savings,2016-05-06,1978380.63,400.0,Pending,Low,9895623471.0,N/A,Core Banking System (CBS),BATCH-CBS-007,2023-04-10 00:00:00
+CUST-00514,Customer_514,31.0,Female,Self-Employed,Dharan,Fixed Deposit,2013-04-01,1486962.29,431.0,Verified,Low,9841250794.0,customer514@email.com,Core Banking System (CBS),BATCH-CBS-026,2023-01-27 00:00:00
+CUST-00515,Customer_515,45.0,Female,Student,Butwal,Fixed Deposit,2017-12-07,130907.83,,Verified,Medium,N/A,customer515@email.com,Core Banking System (CBS),BATCH-CBS-024,2023-07-31 00:00:00
+CUST-00516,Customer_516,22.0,Male,Self-Employed,Dharan,Current,2017-05-09,803758.89,431.0,Verified,Medium,9823448342.0,customer516@email.com,Core Banking System (CBS),BATCH-CBS-019,2023-06-24 00:00:00
+CUST-00517,Customer_517,64.0,Female,Self-Employed,Bhaktapur,Business,2013-04-01,1675813.64,319.0,Verified,Medium,9865472370.0,customer517@email.com,Core Banking System (CBS),BATCH-CBS-023,2024-10-15 00:00:00
+CUST-00518,Customer_518,66.0,Male,Business,Hetauda,Savings,2016-02-08,461907.82,835.0,Verified,Low,N/A,customer518@email.com,Core Banking System (CBS),BATCH-CBS-012,2023-10-26 00:00:00
+CUST-00519,Customer_519,47.0,Female,Student,Kathmandu,Current,2022-07-08,1661454.39,526.0,Expired,Medium,9873404979.0,customer519@email.com,Core Banking System (CBS),BATCH-CBS-028,2023-03-25 00:00:00
+CUST-00520,Customer_520,63.0,Other,Self-Employed,Bhaktapur,Loan Account,2014-11-06,1048026.915,453.0,Verified,,9823494908.0,customer520@email.com,Core Banking System (CBS),BATCH-CBS-023,2024-04-29 00:00:00
+CUST-00521,Customer_521,69.0,Female,Government,Dharan,Business,2014-03-21,1048026.915,768.0,Pending,Low,9828450513.0,customer521@email.com,Core Banking System (CBS),BATCH-CBS-020,2023-04-29 00:00:00
+CUST-00522,Customer_522,22.0,Other,Self-Employed,Butwal,Savings,2013-04-12,768797.13,704.0,Verified,Medium,9810695441.0,customer522@email.com,Core Banking System (CBS),BATCH-CBS-021,2023-11-12 00:00:00
+CUST-00523,Customer_523,29.0,Female,Student,Pokhara,Fixed Deposit,2015-08-13,74427.14,501.0,Verified,Medium,9883867070.0,customer523@email.com,Core Banking System (CBS),BATCH-CBS-014,2024-02-12 00:00:00
+CUST-00524,Customer_524,33.0,Male,Retired,Dharan,Savings,2017-02-26,1914583.26,337.0,Verified,High,9831198492.0,customer524@email.com,Core Banking System (CBS),BATCH-CBS-006,2024-04-27 00:00:00
+CUST-00525,Customer_525,43.0,Male,Student,Lalitpur,Fixed Deposit,2019-08-15,1652585.19,487.0,Verified,Low,9864614193.0,customer525@email.com,Core Banking System (CBS),BATCH-CBS-020,2024-05-15 00:00:00
+CUST-00526,Customer_526,43.0,Female,Business,Dharan,Business,2017-11-12,1601738.6,356.0,Verified,Low,9897629787.0,customer526@email.com,Core Banking System (CBS),BATCH-CBS-005,2024-11-07 00:00:00
+CUST-00527,Customer_527,65.0,Male,Retired,Lalitpur,Current,2015-10-15,1259926.07,319.0,Expired,Low,9873847325.0,customer527@email.com,Core Banking System (CBS),BATCH-CBS-026,2023-09-29 00:00:00
+CUST-00528,Customer_528,38.0,Female,Government,Pokhara,Loan Account,2022-08-27,433431.72,572.0,Verified,,9874082055.0,customer528@email.com,Core Banking System (CBS),BATCH-CBS-007,2023-04-04 00:00:00
+CUST-00529,Customer_529,56.0,Other,Salaried,Dharan,Fixed Deposit,2022-04-27,1037002.47,,Verified,High,9897313825.0,customer529@email.com,Core Banking System (CBS),BATCH-CBS-027,2024-10-19 00:00:00
+CUST-00530,Customer_530,53.0,Male,Student,Kathmandu,Loan Account,2017-08-19,1194950.87,882.0,Verified,Medium,9836770527.0,customer530@email.com,Core Banking System (CBS),BATCH-CBS-007,2024-07-11 00:00:00
+CUST-00531,Customer_531,50.0,Female,Business,Kathmandu,Business,2013-07-02,1050537.97,815.0,Verified,High,9848553376.0,customer531@email.com,Core Banking System (CBS),BATCH-CBS-026,2024-02-01 00:00:00
+CUST-00532,Customer_532,47.0,Female,Government,Bhaktapur,Current,2018-07-01,521206.5,520.0,Verified,Low,9853106399.0,customer532@email.com,Core Banking System (CBS),BATCH-CBS-002,2023-07-09 00:00:00
+CUST-00533,Customer_533,54.0,Female,Retired,Pokhara,Savings,2018-03-22,1030980.6,825.0,Verified,High,9848307798.0,customer533@email.com,Core Banking System (CBS),BATCH-CBS-019,2024-01-15 00:00:00
+CUST-00534,Customer_534,40.0,Female,Government,Hetauda,Loan Account,2015-04-23,982881.5,814.0,Verified,Low,9896690951.0,customer534@email.com,Core Banking System (CBS),BATCH-CBS-012,2024-01-26 00:00:00
+CUST-00535,Customer_535,27.0,Female,Student,Kathmandu,Loan Account,2021-10-16,1992675.22,635.0,Verified,High,9817940667.0,customer535@email.com,Core Banking System (CBS),BATCH-CBS-018,2024-01-14 00:00:00
+CUST-00536,Customer_536,,Female,Self-Employed,Dharan,Current,2013-04-01,1794974.86,354.0,Verified,Low,9822007214.0,customer536@email.com,Core Banking System (CBS),BATCH-CBS-009,2023-07-11 00:00:00
+CUST-00537,Customer_537,53.0,Female,Student,Pokhara,Current,2013-04-01,927298.12,799.0,Verified,,N/A,customer537@email.com,Core Banking System (CBS),BATCH-CBS-020,2024-04-01 00:00:00
+CUST-00538,Customer_538,51.0,Male,Salaried,Butwal,Current,2018-01-11,1246251.83,835.0,Verified,Medium,9887058874.0,customer538@email.com,Core Banking System (CBS),BATCH-CBS-018,2023-02-15 00:00:00
+CUST-00539,Customer_539,69.0,Male,Student,Lalitpur,Fixed Deposit,2022-03-06,1495995.34,461.0,Verified,,9841168067.0,customer539@email.com,Core Banking System (CBS),BATCH-CBS-006,2023-09-27 00:00:00
+CUST-00540,Customer_540,48.0,Female,Retired,Dharan,Current,2022-02-05,1048026.915,,Verified,Low,N/A,customer540@email.com,Core Banking System (CBS),BATCH-CBS-011,2024-03-26 00:00:00
+CUST-00541,Customer_541,27.0,Male,Retired,Lalitpur,Loan Account,2019-05-23,1789947.96,,Verified,Low,9815006085.0,N/A,Core Banking System (CBS),BATCH-CBS-023,2024-04-21 00:00:00
+CUST-00542,Customer_542,36.0,Female,Student,Lalitpur,Fixed Deposit,2016-03-07,1720393.51,487.0,Expired,High,9833496796.0,customer542@email.com,Core Banking System (CBS),BATCH-CBS-010,2023-09-27 00:00:00
+CUST-00543,Customer_543,49.0,Female,Retired,Hetauda,Business,2021-05-04,915406.76,359.0,Pending,Low,N/A,customer543@email.com,Core Banking System (CBS),BATCH-CBS-010,2023-08-20 00:00:00
+CUST-00544,Customer_544,18.0,Male,Self-Employed,Pokhara,Savings,2022-04-07,782948.36,618.0,Verified,Low,9833593960.0,customer544@email.com,Core Banking System (CBS),BATCH-CBS-019,2023-12-06 00:00:00
+CUST-00545,Customer_545,22.0,Female,Government,Pokhara,Current,2021-08-03,546645.79,510.0,Pending,Low,N/A,customer545@email.com,Core Banking System (CBS),BATCH-CBS-009,2024-07-31 00:00:00
+CUST-00546,Customer_546,62.0,Female,Student,Bhaktapur,Business,2019-12-02,953876.98,705.0,Pending,Low,9863283709.0,customer546@email.com,Core Banking System (CBS),BATCH-CBS-028,2023-03-05 00:00:00
+CUST-00547,Customer_547,,Male,Self-Employed,Lalitpur,Loan Account,2016-01-01,89708.95,,Pending,High,9876489301.0,customer547@email.com,Core Banking System (CBS),BATCH-CBS-017,2023-12-06 00:00:00
+CUST-00548,Customer_548,33.0,Male,Government,Bhaktapur,Savings,2015-11-26,1704534.87,375.0,Verified,Medium,9835006323.0,customer548@email.com,Core Banking System (CBS),BATCH-CBS-029,2024-12-14 00:00:00
+CUST-00549,Customer_549,41.0,Male,Government,Hetauda,Business,2016-06-09,71809.31,841.0,Verified,,N/A,customer549@email.com,Core Banking System (CBS),BATCH-CBS-022,2024-11-14 00:00:00
+CUST-00550,Customer_550,33.0,Male,Self-Employed,Lalitpur,Savings,2016-11-07,658773.68,613.0,Pending,High,9815028625.0,customer550@email.com,Core Banking System (CBS),BATCH-CBS-027,2023-04-10 00:00:00
+CUST-00551,Customer_551,19.0,Female,Business,Bhaktapur,Current,2015-01-07,1863247.39,416.0,Verified,Low,9811243818.0,customer551@email.com,Core Banking System (CBS),BATCH-CBS-004,2023-03-29 00:00:00
+CUST-00552,Customer_552,66.0,Male,Student,Bhaktapur,Loan Account,2019-05-11,1470690.1,318.0,Verified,Low,9850049524.0,customer552@email.com,Core Banking System (CBS),BATCH-CBS-005,2024-11-15 00:00:00
+CUST-00553,Customer_553,45.0,Female,Retired,Butwal,Savings,2018-09-24,563500.53,,Verified,Low,9886230551.0,customer553@email.com,Core Banking System (CBS),BATCH-CBS-025,2023-12-19 00:00:00
+CUST-00554,Customer_554,49.0,Male,Government,Bhaktapur,Business,2016-04-21,506045.54,649.0,Verified,Low,9890904160.0,N/A,Core Banking System (CBS),BATCH-CBS-026,2024-07-08 00:00:00
+CUST-00555,Customer_555,44.0,Male,Retired,Pokhara,Current,2017-01-19,11159.2,482.0,Verified,Low,9824401654.0,customer555@email.com,Core Banking System (CBS),BATCH-CBS-014,2024-02-28 00:00:00
+CUST-00556,Customer_556,37.0,Female,Government,Bhaktapur,Current,2019-09-12,1391732.87,412.0,Verified,High,N/A,customer556@email.com,Core Banking System (CBS),BATCH-CBS-030,2024-08-26 00:00:00
+CUST-00557,Customer_557,41.0,Female,Self-Employed,Lalitpur,Business,2017-11-30,98518.38,482.0,Verified,Medium,9848193218.0,N/A,Core Banking System (CBS),BATCH-CBS-002,2023-08-21 00:00:00
+CUST-00558,Customer_558,29.0,Male,Retired,Bhaktapur,Business,2017-05-02,1065672.44,780.0,Verified,,9870981700.0,customer558@email.com,Core Banking System (CBS),BATCH-CBS-009,2024-07-20 00:00:00
+CUST-00559,Customer_559,67.0,Male,Business,Kathmandu,Savings,2016-03-19,1924281.82,445.0,Verified,Medium,9896075494.0,customer559@email.com,Core Banking System (CBS),BATCH-CBS-028,2023-03-04 00:00:00
+CUST-00560,Customer_560,52.0,Male,Student,Biratnagar,Fixed Deposit,2018-03-06,219828.25,412.0,Verified,Medium,9882920556.0,customer560@email.com,Core Banking System (CBS),BATCH-CBS-021,2024-02-01 00:00:00
+CUST-00561,Customer_561,50.0,Male,Student,Lalitpur,Current,2021-11-21,1789065.38,775.0,Verified,High,9880372842.0,customer561@email.com,Core Banking System (CBS),BATCH-CBS-005,2024-06-19 00:00:00
+CUST-00562,Customer_562,50.0,Female,Government,Kathmandu,Savings,2014-02-09,1982959.19,602.0,Verified,High,9876291802.0,customer562@email.com,Core Banking System (CBS),BATCH-CBS-023,2024-03-04 00:00:00
+CUST-00563,Customer_563,68.0,Male,Salaried,Hetauda,Business,2015-02-18,123972.54,417.0,Pending,Medium,9828012011.0,customer563@email.com,Core Banking System (CBS),BATCH-CBS-028,2024-07-02 00:00:00
+CUST-00564,Customer_564,60.0,Male,Salaried,Lalitpur,Current,2021-09-20,1765929.63,460.0,Verified,Medium,9877674279.0,customer564@email.com,Core Banking System (CBS),BATCH-CBS-005,2024-12-04 00:00:00
+CUST-00565,Customer_565,54.0,Male,Self-Employed,Pokhara,Business,2013-06-09,1032641.96,700.0,Verified,Medium,N/A,customer565@email.com,Core Banking System (CBS),BATCH-CBS-008,2024-05-01 00:00:00
+CUST-00566,Customer_566,29.0,Male,Salaried,Biratnagar,Loan Account,2015-08-30,1813120.93,497.0,Verified,Medium,9846619573.0,N/A,Core Banking System (CBS),BATCH-CBS-005,2024-08-09 00:00:00
+CUST-00567,Customer_567,,Other,Self-Employed,Biratnagar,Business,2015-09-14,1143066.56,559.0,Expired,Low,9835878707.0,customer567@email.com,Core Banking System (CBS),BATCH-CBS-023,2023-08-30 00:00:00
+CUST-00568,Customer_568,18.0,Male,Retired,Pokhara,Business,2013-02-27,1324561.91,,Verified,,9825119192.0,customer568@email.com,Core Banking System (CBS),BATCH-CBS-011,2024-05-02 00:00:00
+CUST-00569,Customer_569,50.0,Female,Self-Employed,Biratnagar,Business,2014-05-19,1088014.04,698.0,Verified,Medium,9854383668.0,customer569@email.com,Core Banking System (CBS),BATCH-CBS-027,2023-11-03 00:00:00
+CUST-00570,Customer_570,57.0,Male,Salaried,Pokhara,Fixed Deposit,2016-10-26,1729121.27,858.0,Verified,Low,9831809610.0,customer570@email.com,Core Banking System (CBS),BATCH-CBS-008,2023-03-22 00:00:00
+CUST-00571,Customer_571,27.0,Male,Government,Kathmandu,Business,2014-12-02,1468085.93,377.0,Verified,Low,9871594457.0,customer571@email.com,Core Banking System (CBS),BATCH-CBS-025,2024-02-09 00:00:00
+CUST-00572,Customer_572,,Female,Retired,Hetauda,Current,2013-04-18,1048026.915,423.0,Expired,Medium,9897011385.0,customer572@email.com,Core Banking System (CBS),BATCH-CBS-027,2023-02-05 00:00:00
+CUST-00573,Customer_573,61.0,Female,Salaried,Butwal,Current,2020-08-04,1048026.915,374.0,Pending,Low,9844529507.0,customer573@email.com,Core Banking System (CBS),BATCH-CBS-022,2024-05-29 00:00:00
+CUST-00574,Customer_574,46.0,Female,Self-Employed,Lalitpur,Savings,2018-03-07,491325.78,436.0,Verified,Medium,9834991216.0,customer574@email.com,Core Banking System (CBS),BATCH-CBS-013,2024-08-07 00:00:00
+CUST-00575,Customer_575,30.0,Female,Business,Pokhara,Fixed Deposit,2017-12-09,315523.98,699.0,Verified,Medium,9811890348.0,customer575@email.com,Core Banking System (CBS),BATCH-CBS-016,2024-06-13 00:00:00
+CUST-00576,Customer_576,29.0,Male,Student,Lalitpur,Savings,2013-01-16,321639.81,804.0,Verified,High,9855246430.0,customer576@email.com,Core Banking System (CBS),BATCH-CBS-005,2024-08-08 00:00:00
+CUST-00577,Customer_577,,Female,Salaried,Hetauda,Current,2020-06-10,668683.75,799.0,Verified,Low,9849597485.0,customer577@email.com,Core Banking System (CBS),BATCH-CBS-019,2024-11-24 00:00:00
+CUST-00578,Customer_578,63.0,Male,Self-Employed,Kathmandu,Current,2018-05-13,478141.37,872.0,Verified,Low,9886206305.0,N/A,Core Banking System (CBS),BATCH-CBS-021,2024-09-27 00:00:00
+CUST-00579,Customer_579,19.0,Female,Retired,Butwal,Loan Account,2019-03-15,1860250.61,437.0,Verified,Medium,9835925669.0,N/A,Core Banking System (CBS),BATCH-CBS-009,2023-05-31 00:00:00
+CUST-00580,Customer_580,68.0,Male,Salaried,Hetauda,Business,2013-09-21,212562.35,349.0,Verified,Medium,9833554528.0,N/A,Core Banking System (CBS),BATCH-CBS-021,2023-05-04 00:00:00
+CUST-00581,Customer_581,67.0,Female,Salaried,Kathmandu,Current,2017-12-01,1398282.49,553.0,Verified,High,9892000924.0,N/A,Core Banking System (CBS),BATCH-CBS-014,2024-04-04 00:00:00
+CUST-00582,Customer_582,52.0,Male,Student,Biratnagar,Savings,2018-07-13,379253.86,862.0,Expired,Low,9895728324.0,customer582@email.com,Core Banking System (CBS),BATCH-CBS-013,2023-06-27 00:00:00
+CUST-00583,Customer_583,40.0,Male,Retired,Lalitpur,Savings,2018-05-04,1763392.63,725.0,Verified,Low,9864423996.0,customer583@email.com,Core Banking System (CBS),BATCH-CBS-015,2023-06-21 00:00:00
+CUST-00584,Customer_584,34.0,Female,Business,Dharan,Business,2014-10-27,1922669.26,846.0,Pending,High,9867405358.0,customer584@email.com,Core Banking System (CBS),BATCH-CBS-003,2023-08-05 00:00:00
+CUST-00585,Customer_585,43.0,Male,Retired,Butwal,Business,2021-12-08,931474.55,,Pending,,9879159799.0,customer585@email.com,Core Banking System (CBS),BATCH-CBS-021,2023-07-17 00:00:00
+CUST-00586,Customer_586,25.0,Male,Self-Employed,Biratnagar,Loan Account,2013-04-01,1758263.89,880.0,Verified,Medium,9854013571.0,customer586@email.com,Core Banking System (CBS),BATCH-CBS-026,2023-05-10 00:00:00
+CUST-00587,Customer_587,46.0,Male,Retired,Hetauda,Fixed Deposit,2018-03-20,11285.2,648.0,Pending,Low,9821641746.0,customer587@email.com,Core Banking System (CBS),BATCH-CBS-029,2023-02-13 00:00:00
+CUST-00588,Customer_588,,Male,Salaried,Butwal,Savings,2019-07-01,1640073.89,348.0,Verified,Low,9863798927.0,customer588@email.com,Core Banking System (CBS),BATCH-CBS-025,2024-03-09 00:00:00
+CUST-00589,Customer_589,27.0,Male,Student,Biratnagar,Business,2015-07-18,458021.7,373.0,Verified,,9899826000.0,customer589@email.com,Core Banking System (CBS),BATCH-CBS-003,2023-03-22 00:00:00
+CUST-00590,Customer_590,43.0,Male,Retired,Kathmandu,Savings,2020-02-22,1817493.92,560.0,Verified,Low,9822802372.0,customer590@email.com,Core Banking System (CBS),BATCH-CBS-013,2024-11-30 00:00:00
+CUST-00591,Customer_591,,Female,Retired,Pokhara,Business,2018-10-21,3239.1,655.0,Rejected,Medium,9834800912.0,customer591@email.com,Core Banking System (CBS),BATCH-CBS-017,2024-03-21 00:00:00
+CUST-00592,Customer_592,68.0,Male,Business,Lalitpur,Current,2021-04-16,1112807.29,881.0,Verified,High,9828872606.0,customer592@email.com,Core Banking System (CBS),BATCH-CBS-024,2023-07-26 00:00:00
+CUST-00593,Customer_593,58.0,Female,Student,Bhaktapur,Savings,2015-04-20,1513514.97,559.0,Verified,Low,9874082804.0,customer593@email.com,Core Banking System (CBS),BATCH-CBS-009,2024-10-04 00:00:00
+CUST-00594,Customer_594,24.0,Female,Salaried,Bhaktapur,Current,2017-09-07,518117.97,594.0,Expired,Medium,9853433080.0,customer594@email.com,Core Banking System (CBS),BATCH-CBS-023,2023-06-01 00:00:00
+CUST-00595,Customer_595,21.0,Male,Business,Kathmandu,Savings,2022-04-02,387072.6,612.0,Verified,Low,9843292316.0,customer595@email.com,Core Banking System (CBS),BATCH-CBS-030,2024-09-01 00:00:00
+CUST-00596,Customer_596,67.0,Female,Self-Employed,Hetauda,Fixed Deposit,2021-12-24,169112.35,481.0,Verified,Medium,9810916723.0,customer596@email.com,Core Banking System (CBS),BATCH-CBS-029,2023-09-22 00:00:00
+CUST-00597,Customer_597,62.0,Male,Student,Lalitpur,Loan Account,2013-09-04,1048026.915,663.0,Pending,Low,9845002007.0,customer597@email.com,Core Banking System (CBS),BATCH-CBS-012,2023-11-24 00:00:00
+CUST-00598,Customer_598,28.0,Female,Business,Hetauda,Current,2022-01-17,1120128.78,487.0,Pending,High,9861482483.0,customer598@email.com,Core Banking System (CBS),BATCH-CBS-015,2023-03-10 00:00:00
+CUST-00599,Customer_599,46.0,Male,Salaried,Lalitpur,Business,2021-12-16,232571.87,868.0,Rejected,Medium,9841611127.0,customer599@email.com,Core Banking System (CBS),BATCH-CBS-016,2023-03-31 00:00:00
+CUST-00600,Customer_600,53.0,Male,Government,Kathmandu,Current,2018-02-28,754014.03,842.0,Rejected,Medium,9869959826.0,customer600@email.com,Core Banking System (CBS),BATCH-CBS-011,2024-02-02 00:00:00
+CUST-00601,Customer_601,42.0,Female,Retired,Lalitpur,Savings,2021-12-02,19135.74,895.0,Verified,Medium,9845835371.0,customer601@email.com,Core Banking System (CBS),BATCH-CBS-019,2024-07-23 00:00:00
+CUST-00602,Customer_602,38.0,Female,Retired,Pokhara,Current,2014-08-27,1637540.16,847.0,Pending,Medium,9854241559.0,N/A,Core Banking System (CBS),BATCH-CBS-001,2024-02-11 00:00:00
+CUST-00603,Customer_603,53.0,Male,Salaried,Hetauda,Savings,2014-09-19,257768.99,707.0,Verified,High,9850526484.0,customer603@email.com,Core Banking System (CBS),BATCH-CBS-028,2024-07-19 00:00:00
+CUST-00604,Customer_604,27.0,Male,Salaried,Kathmandu,Savings,2018-10-28,567402.55,713.0,Verified,Medium,9888176558.0,customer604@email.com,Core Banking System (CBS),BATCH-CBS-025,2023-11-30 00:00:00
+CUST-00605,Customer_605,54.0,Female,Retired,Pokhara,Savings,2013-11-24,37837.01,641.0,Verified,High,9886890296.0,customer605@email.com,Core Banking System (CBS),BATCH-CBS-028,2023-10-10 00:00:00
+CUST-00606,Customer_606,26.0,Male,Government,Lalitpur,Loan Account,2021-07-18,865049.33,519.0,Verified,Medium,9811534878.0,customer606@email.com,Core Banking System (CBS),BATCH-CBS-024,2024-06-16 00:00:00
+CUST-00607,Customer_607,41.0,Male,Business,Kathmandu,Loan Account,2016-10-06,1680402.88,462.0,Rejected,Low,9845105069.0,customer607@email.com,Core Banking System (CBS),BATCH-CBS-003,2024-04-14 00:00:00
+CUST-00608,Customer_608,52.0,Male,Retired,Lalitpur,Business,2022-05-01,784910.27,519.0,Expired,Medium,9897735896.0,customer608@email.com,Core Banking System (CBS),BATCH-CBS-024,2023-01-13 00:00:00
+CUST-00609,Customer_609,66.0,Male,Salaried,Hetauda,Current,2016-06-04,359815.15,569.0,Verified,Low,9858258264.0,customer609@email.com,Core Banking System (CBS),BATCH-CBS-015,2024-12-18 00:00:00
+CUST-00610,Customer_610,52.0,Male,Retired,Kathmandu,Fixed Deposit,2016-09-14,1048026.915,699.0,Verified,Medium,9841715995.0,customer610@email.com,Core Banking System (CBS),BATCH-CBS-021,2024-09-30 00:00:00
+CUST-00611,Customer_611,,Male,Self-Employed,Lalitpur,Fixed Deposit,2016-09-14,1577825.16,481.0,Verified,Low,9818338186.0,customer611@email.com,Core Banking System (CBS),BATCH-CBS-022,2024-08-24 00:00:00
+CUST-00612,Customer_612,53.0,Female,Government,Hetauda,Fixed Deposit,2019-04-22,348333.2,,Pending,,9899628735.0,customer612@email.com,Core Banking System (CBS),BATCH-CBS-023,2024-06-19 00:00:00
+CUST-00613,Customer_613,35.0,Male,Retired,Pokhara,Savings,2015-06-28,1048026.915,881.0,Pending,Low,9825867870.0,customer613@email.com,Core Banking System (CBS),BATCH-CBS-012,2024-03-05 00:00:00
+CUST-00614,Customer_614,66.0,Male,Student,Dharan,Loan Account,2021-08-19,1894648.48,855.0,Verified,Low,9872464258.0,customer614@email.com,Core Banking System (CBS),BATCH-CBS-028,2023-04-26 00:00:00
+CUST-00615,Customer_615,56.0,Male,Student,Pokhara,Current,2018-05-25,333588.8,527.0,Verified,Low,9851178850.0,customer615@email.com,Core Banking System (CBS),BATCH-CBS-003,2024-02-29 00:00:00
+CUST-00616,Customer_616,49.0,Female,Salaried,Lalitpur,Savings,2019-01-14,1542197.6,895.0,Verified,High,9831436829.0,customer616@email.com,Core Banking System (CBS),BATCH-CBS-026,2023-06-03 00:00:00
+CUST-00617,Customer_617,41.0,Male,Retired,Kathmandu,Loan Account,2013-03-16,1417435.44,549.0,Verified,Low,9864414096.0,customer617@email.com,Core Banking System (CBS),BATCH-CBS-018,2023-06-01 00:00:00
+CUST-00618,Customer_618,40.0,Male,Business,Bhaktapur,Loan Account,2015-07-17,1048026.915,740.0,Expired,Low,9877447155.0,customer618@email.com,Core Banking System (CBS),BATCH-CBS-013,2024-08-03 00:00:00
+CUST-00619,Customer_619,49.0,Female,Retired,Pokhara,Current,2014-08-03,116783.0,832.0,Verified,Medium,9851738753.0,customer619@email.com,Core Banking System (CBS),BATCH-CBS-007,2024-08-25 00:00:00
+CUST-00620,Customer_620,54.0,Female,Government,Pokhara,Current,2013-04-01,150314.14,,Verified,Medium,9825759274.0,customer620@email.com,Core Banking System (CBS),BATCH-CBS-014,2024-08-19 00:00:00
+CUST-00621,Customer_621,,Male,Student,Hetauda,Current,2013-04-08,1704976.9,818.0,Verified,Low,9895726382.0,customer621@email.com,Core Banking System (CBS),BATCH-CBS-027,2023-04-13 00:00:00
+CUST-00622,Customer_622,66.0,Female,Retired,Biratnagar,Savings,2014-12-01,1980306.6,369.0,Verified,Low,9849599276.0,customer622@email.com,Core Banking System (CBS),BATCH-CBS-007,2023-04-19 00:00:00
+CUST-00623,Customer_623,30.0,Female,Government,Bhaktapur,Business,2022-06-05,1352428.46,698.0,Rejected,Low,9859330907.0,customer623@email.com,Core Banking System (CBS),BATCH-CBS-016,2024-07-30 00:00:00
+CUST-00624,Customer_624,40.0,Female,Business,Lalitpur,Current,2019-10-11,892470.66,502.0,Verified,High,9892493631.0,customer624@email.com,Core Banking System (CBS),BATCH-CBS-009,2023-04-14 00:00:00
+CUST-00625,Customer_625,42.0,Male,Student,Dharan,Business,2013-04-01,1295499.71,447.0,Verified,Low,9839641883.0,customer625@email.com,Core Banking System (CBS),BATCH-CBS-011,2023-10-20 00:00:00
+CUST-00626,Customer_626,52.0,Female,Business,Kathmandu,Savings,2019-07-02,1189197.32,,Verified,Low,9839410942.0,customer626@email.com,Core Banking System (CBS),BATCH-CBS-027,2024-07-02 00:00:00
+CUST-00627,Customer_627,58.0,Female,Retired,Biratnagar,Business,2019-01-22,767840.91,498.0,Verified,Low,9827927298.0,customer627@email.com,Core Banking System (CBS),BATCH-CBS-010,2023-12-19 00:00:00
+CUST-00628,Customer_628,47.0,Male,Government,Lalitpur,Fixed Deposit,2021-11-03,132186.66,725.0,Verified,Low,9874180488.0,customer628@email.com,Core Banking System (CBS),BATCH-CBS-011,2024-02-25 00:00:00
+CUST-00629,Customer_629,34.0,Male,Self-Employed,Butwal,Business,2016-07-09,1643204.38,791.0,Pending,Medium,9830560218.0,customer629@email.com,Core Banking System (CBS),BATCH-CBS-018,2023-09-28 00:00:00
+CUST-00630,Customer_630,66.0,Male,Government,Dharan,Current,2017-04-24,744295.22,441.0,Verified,,9871066203.0,customer630@email.com,Core Banking System (CBS),BATCH-CBS-019,2023-12-06 00:00:00
+CUST-00631,Customer_631,37.0,Male,Retired,Pokhara,Savings,2020-08-13,1637752.5,612.0,Verified,Low,9891300905.0,customer631@email.com,Core Banking System (CBS),BATCH-CBS-005,2024-11-01 00:00:00
+CUST-00632,Customer_632,65.0,Female,Government,Butwal,Current,2021-04-08,505764.99,464.0,Verified,Low,N/A,customer632@email.com,Core Banking System (CBS),BATCH-CBS-019,2024-05-12 00:00:00
+CUST-00633,Customer_633,42.0,Male,Government,Pokhara,Fixed Deposit,2015-08-22,3057.93,,Verified,Low,N/A,customer633@email.com,Core Banking System (CBS),BATCH-CBS-028,2024-08-08 00:00:00
+CUST-00634,Customer_634,,Male,Salaried,Pokhara,Current,2017-08-05,318717.63,320.0,Verified,Low,9883717007.0,customer634@email.com,Core Banking System (CBS),BATCH-CBS-016,2024-09-15 00:00:00
+CUST-00635,Customer_635,30.0,Female,Government,Butwal,Current,2020-06-27,937610.29,381.0,Verified,Medium,N/A,customer635@email.com,Core Banking System (CBS),BATCH-CBS-026,2024-04-29 00:00:00
+CUST-00636,Customer_636,36.0,Male,Government,Dharan,Current,2013-07-02,1888662.97,880.0,Expired,Medium,9882144402.0,customer636@email.com,Core Banking System (CBS),BATCH-CBS-011,2023-02-08 00:00:00
+CUST-00637,Customer_637,66.0,Female,Business,Hetauda,Loan Account,2021-10-15,205285.05,430.0,Expired,High,9899133246.0,customer637@email.com,Core Banking System (CBS),BATCH-CBS-029,2023-06-26 00:00:00
+CUST-00638,Customer_638,53.0,Male,Self-Employed,Butwal,Fixed Deposit,2019-01-28,1708565.34,898.0,Verified,,9839314711.0,customer638@email.com,Core Banking System (CBS),BATCH-CBS-022,2023-10-10 00:00:00
+CUST-00639,Customer_639,29.0,Male,Business,Lalitpur,Current,2013-07-10,1054521.17,604.0,Verified,Medium,9843214247.0,customer639@email.com,Core Banking System (CBS),BATCH-CBS-025,2024-02-17 00:00:00
+CUST-00640,Customer_640,58.0,Male,Business,Biratnagar,Current,2016-10-06,1652015.61,,Verified,Low,9889968863.0,customer640@email.com,Core Banking System (CBS),BATCH-CBS-002,2023-05-28 00:00:00
+CUST-00641,Customer_641,36.0,Male,Student,Biratnagar,Current,2018-11-18,597450.49,683.0,Verified,Medium,9820988446.0,customer641@email.com,Core Banking System (CBS),BATCH-CBS-002,2024-09-25 00:00:00
+CUST-00642,Customer_642,29.0,Male,Salaried,Butwal,Savings,2021-09-18,1680054.38,744.0,Pending,Medium,9880532309.0,customer642@email.com,Core Banking System (CBS),BATCH-CBS-004,2024-09-15 00:00:00
+CUST-00643,Customer_643,26.0,Female,Business,Lalitpur,Loan Account,2014-06-14,1545872.74,724.0,Verified,Medium,9869961498.0,customer643@email.com,Core Banking System (CBS),BATCH-CBS-021,2024-11-28 00:00:00
+CUST-00644,Customer_644,24.0,Female,Retired,Hetauda,Savings,2019-11-17,460877.31,460.0,Verified,Medium,9880890196.0,customer644@email.com,Core Banking System (CBS),BATCH-CBS-026,2024-12-11 00:00:00
+CUST-00645,Customer_645,,Male,Retired,Biratnagar,Loan Account,2016-07-25,263538.92,477.0,Pending,Low,9858557943.0,customer645@email.com,Core Banking System (CBS),BATCH-CBS-027,2024-02-16 00:00:00
+CUST-00646,Customer_646,31.0,Female,Government,Lalitpur,Current,2020-06-19,1736240.59,789.0,Expired,Medium,N/A,customer646@email.com,Core Banking System (CBS),BATCH-CBS-015,2023-02-09 00:00:00
+CUST-00647,Customer_647,48.0,Female,Student,Hetauda,Fixed Deposit,2013-12-13,1048026.915,626.0,Verified,Medium,9885721444.0,customer647@email.com,Core Banking System (CBS),BATCH-CBS-001,2024-02-10 00:00:00
+CUST-00648,Customer_648,69.0,Female,Salaried,Lalitpur,Business,2018-03-11,63573.33,897.0,Verified,,9825060409.0,customer648@email.com,Core Banking System (CBS),BATCH-CBS-004,2023-12-06 00:00:00
+CUST-00649,Customer_649,36.0,Male,Salaried,Pokhara,Business,2013-07-11,1462808.86,588.0,Verified,Low,9818289024.0,customer649@email.com,Core Banking System (CBS),BATCH-CBS-030,2023-12-06 00:00:00
+CUST-00650,Customer_650,64.0,Male,Government,Biratnagar,Current,2016-09-17,1819139.5,892.0,Verified,Low,9883504237.0,customer650@email.com,Core Banking System (CBS),BATCH-CBS-028,2023-09-01 00:00:00
+CUST-00651,Customer_651,33.0,Male,Retired,Hetauda,Current,2014-05-25,1714862.82,872.0,Expired,Low,9877845324.0,customer651@email.com,Core Banking System (CBS),BATCH-CBS-006,2023-02-20 00:00:00
+CUST-00652,Customer_652,22.0,Female,Self-Employed,Biratnagar,Fixed Deposit,2013-10-28,1929076.42,872.0,Pending,Medium,9837133023.0,customer652@email.com,Core Banking System (CBS),BATCH-CBS-015,2024-05-01 00:00:00
+CUST-00653,Customer_653,52.0,Female,Student,Pokhara,Loan Account,2016-01-12,1520428.06,653.0,Pending,Low,9886866717.0,N/A,Core Banking System (CBS),BATCH-CBS-015,2023-10-03 00:00:00
+CUST-00654,Customer_654,,Male,Government,Butwal,Current,2016-02-14,885155.23,327.0,Verified,Low,N/A,customer654@email.com,Core Banking System (CBS),BATCH-CBS-001,2024-01-17 00:00:00
+CUST-00655,Customer_655,42.0,Male,Student,Pokhara,Fixed Deposit,2015-06-08,624592.03,342.0,Pending,,9830112846.0,customer655@email.com,Core Banking System (CBS),BATCH-CBS-014,2023-01-21 00:00:00
+CUST-00656,Customer_656,69.0,Female,Retired,Biratnagar,Fixed Deposit,2015-10-18,642164.74,722.0,Verified,Low,9832083803.0,customer656@email.com,Core Banking System (CBS),BATCH-CBS-007,2023-12-12 00:00:00
+CUST-00657,Customer_657,38.0,Female,Retired,Biratnagar,Loan Account,2016-10-04,1449120.92,,Verified,Medium,9854039203.0,customer657@email.com,Core Banking System (CBS),BATCH-CBS-023,2023-11-07 00:00:00
+CUST-00658,Customer_658,53.0,Other,Self-Employed,Dharan,Fixed Deposit,2022-09-16,1491928.19,476.0,Verified,Low,N/A,customer658@email.com,Core Banking System (CBS),BATCH-CBS-030,2023-11-15 00:00:00
+CUST-00659,Customer_659,40.0,Female,Self-Employed,Hetauda,Savings,2016-03-04,1048026.915,828.0,Verified,Medium,9869302835.0,customer659@email.com,Core Banking System (CBS),BATCH-CBS-005,2023-10-15 00:00:00
+CUST-00660,Customer_660,33.0,Male,Salaried,Butwal,Savings,2015-08-17,1736377.5,793.0,Pending,Medium,9825601471.0,customer660@email.com,Core Banking System (CBS),BATCH-CBS-029,2024-05-18 00:00:00
+CUST-00661,Customer_661,56.0,Female,Student,Pokhara,Savings,2013-09-13,1430133.16,497.0,Verified,High,9837568520.0,N/A,Core Banking System (CBS),BATCH-CBS-021,2024-12-13 00:00:00
+CUST-00662,Customer_662,62.0,Female,Student,Hetauda,Fixed Deposit,2013-04-01,1048026.915,876.0,Verified,High,9888268756.0,customer662@email.com,Core Banking System (CBS),BATCH-CBS-010,2024-12-02 00:00:00
+CUST-00663,Customer_663,59.0,Male,Retired,Kathmandu,Savings,2020-01-02,1048026.915,816.0,Verified,Low,9875609379.0,customer663@email.com,Core Banking System (CBS),BATCH-CBS-006,2023-04-11 00:00:00
+CUST-00664,Customer_664,56.0,Female,Retired,Hetauda,Loan Account,2022-09-05,1086922.38,813.0,Verified,Low,9822205980.0,customer664@email.com,Core Banking System (CBS),BATCH-CBS-028,2023-08-22 00:00:00
+CUST-00665,Customer_665,31.0,Female,Government,Kathmandu,Fixed Deposit,2020-12-24,319332.23,321.0,Verified,Low,9878501420.0,customer665@email.com,Core Banking System (CBS),BATCH-CBS-030,2023-05-18 00:00:00
+CUST-00666,Customer_666,48.0,Male,Student,Butwal,Business,2019-12-09,408198.8,411.0,Verified,Medium,9869791674.0,N/A,Core Banking System (CBS),BATCH-CBS-029,2023-11-04 00:00:00
+CUST-00667,Customer_667,22.0,Female,Salaried,Pokhara,Fixed Deposit,2015-02-14,183237.82,356.0,Pending,High,9817467311.0,customer667@email.com,Core Banking System (CBS),BATCH-CBS-009,2024-03-29 00:00:00
+CUST-00668,Customer_668,52.0,Female,Salaried,Pokhara,Current,2013-04-01,308162.42,365.0,Verified,Low,9870858653.0,customer668@email.com,Core Banking System (CBS),BATCH-CBS-003,2023-11-25 00:00:00
+CUST-00669,Customer_669,40.0,Female,Retired,Lalitpur,Business,2019-07-16,907933.58,397.0,Verified,Medium,9827709269.0,customer669@email.com,Core Banking System (CBS),BATCH-CBS-021,2023-10-03 00:00:00
+CUST-00670,Customer_670,46.0,Male,Salaried,Biratnagar,Fixed Deposit,2019-03-12,1061178.43,443.0,Verified,Low,9878886959.0,N/A,Core Banking System (CBS),BATCH-CBS-012,2024-03-02 00:00:00
+CUST-00671,Customer_671,60.0,Male,Self-Employed,Bhaktapur,Savings,2019-01-25,36705.92,734.0,Pending,Medium,9865757342.0,customer671@email.com,Core Banking System (CBS),BATCH-CBS-009,2024-09-11 00:00:00
+CUST-00672,Customer_672,28.0,Female,Self-Employed,Dharan,Current,2022-12-07,1048026.915,385.0,Verified,High,9871310453.0,customer672@email.com,Core Banking System (CBS),BATCH-CBS-003,2024-10-23 00:00:00
+CUST-00673,Customer_673,35.0,Male,Business,Hetauda,Current,2020-12-19,1048026.915,887.0,Verified,Low,9885686878.0,customer673@email.com,Core Banking System (CBS),BATCH-CBS-012,2023-04-02 00:00:00
+CUST-00674,Customer_674,64.0,Female,Retired,Butwal,Savings,2013-04-01,1823760.23,643.0,Verified,Low,9817749299.0,N/A,Core Banking System (CBS),BATCH-CBS-022,2023-07-12 00:00:00
+CUST-00675,Customer_675,29.0,Female,Government,Bhaktapur,Current,2021-05-25,1935055.02,593.0,Verified,Low,9885000490.0,customer675@email.com,Core Banking System (CBS),BATCH-CBS-029,2024-03-28 00:00:00
+CUST-00676,Customer_676,26.0,Male,Business,Hetauda,Current,2016-08-26,371732.29,870.0,Verified,Medium,N/A,customer676@email.com,Core Banking System (CBS),BATCH-CBS-021,2023-08-05 00:00:00
+CUST-00677,Customer_677,27.0,Male,Self-Employed,Bhaktapur,Savings,2015-08-19,924732.48,542.0,Pending,Medium,9851361818.0,customer677@email.com,Core Banking System (CBS),BATCH-CBS-006,2024-02-21 00:00:00
+CUST-00678,Customer_678,61.0,Male,Business,Butwal,Savings,2018-07-05,3462.44,,Verified,Low,9812921981.0,customer678@email.com,Core Banking System (CBS),BATCH-CBS-002,2024-05-11 00:00:00
+CUST-00679,Customer_679,34.0,Male,Retired,Pokhara,Current,2022-03-22,1048026.915,331.0,Verified,Low,9863143336.0,customer679@email.com,Core Banking System (CBS),BATCH-CBS-013,2024-06-12 00:00:00
+CUST-00680,Customer_680,55.0,Female,Retired,Butwal,Fixed Deposit,2021-05-30,1048026.915,690.0,Pending,Low,9844152669.0,customer680@email.com,Core Banking System (CBS),BATCH-CBS-021,2024-01-18 00:00:00
+CUST-00681,Customer_681,24.0,Female,Salaried,Hetauda,Savings,2014-09-10,495832.37,576.0,Verified,,9810404729.0,customer681@email.com,Core Banking System (CBS),BATCH-CBS-010,2023-02-27 00:00:00
+CUST-00682,Customer_682,63.0,Female,Student,Bhaktapur,Loan Account,2015-11-26,1117266.93,831.0,Verified,Medium,9839246218.0,customer682@email.com,Core Banking System (CBS),BATCH-CBS-024,2024-06-11 00:00:00
+CUST-00683,Customer_683,30.0,Female,Salaried,Biratnagar,Current,2022-08-29,451854.74,453.0,Verified,Low,N/A,customer683@email.com,Core Banking System (CBS),BATCH-CBS-023,2023-06-12 00:00:00
+CUST-00684,Customer_684,57.0,Male,Retired,Dharan,Fixed Deposit,2021-12-22,322490.11,682.0,Verified,Medium,9819801857.0,customer684@email.com,Core Banking System (CBS),BATCH-CBS-025,2023-03-09 00:00:00
+CUST-00685,Customer_685,59.0,Female,Self-Employed,Dharan,Current,2014-08-20,1303387.41,367.0,Verified,,N/A,customer685@email.com,Core Banking System (CBS),BATCH-CBS-008,2023-11-15 00:00:00
+CUST-00686,Customer_686,26.0,Female,Government,Biratnagar,Business,2017-01-20,652525.0,513.0,Verified,Low,9866867700.0,customer686@email.com,Core Banking System (CBS),BATCH-CBS-014,2024-12-27 00:00:00
+CUST-00687,Customer_687,67.0,Female,Self-Employed,Biratnagar,Current,2020-08-03,1048026.915,675.0,Expired,Low,9856241881.0,customer687@email.com,Core Banking System (CBS),BATCH-CBS-021,2024-06-02 00:00:00
+CUST-00688,Customer_688,44.0,Female,Salaried,Pokhara,Loan Account,2018-10-14,867060.25,512.0,Rejected,Medium,9818557710.0,customer688@email.com,Core Banking System (CBS),BATCH-CBS-003,2024-02-18 00:00:00
+CUST-00689,Customer_689,19.0,Male,Retired,Hetauda,Business,2018-04-18,1968718.46,378.0,Verified,High,9882633735.0,customer689@email.com,Core Banking System (CBS),BATCH-CBS-023,2023-05-19 00:00:00
+CUST-00690,Customer_690,22.0,Female,Retired,Kathmandu,Business,2017-11-30,300011.7,680.0,Verified,Low,9818087373.0,customer690@email.com,Core Banking System (CBS),BATCH-CBS-004,2024-06-20 00:00:00
+CUST-00691,Customer_691,46.0,Male,Retired,Butwal,Business,2019-03-07,929732.59,357.0,Verified,Low,N/A,customer691@email.com,Core Banking System (CBS),BATCH-CBS-001,2024-08-05 00:00:00
+CUST-00692,Customer_692,54.0,Male,Retired,Dharan,Savings,2021-03-28,1361232.8,325.0,Pending,Low,9873360324.0,customer692@email.com,Core Banking System (CBS),BATCH-CBS-007,2023-01-30 00:00:00
+CUST-00693,Customer_693,55.0,Male,Government,Biratnagar,Fixed Deposit,2018-11-08,791694.62,,Verified,Medium,9814259382.0,customer693@email.com,Core Banking System (CBS),BATCH-CBS-016,2023-06-27 00:00:00
+CUST-00694,Customer_694,36.0,Female,Government,Butwal,Savings,2019-07-05,1949425.0,365.0,Verified,Low,9848532662.0,N/A,Core Banking System (CBS),BATCH-CBS-003,2023-07-17 00:00:00
+CUST-00695,Customer_695,25.0,Female,Self-Employed,Dharan,Fixed Deposit,2014-11-29,1048026.915,,Pending,Low,9864877191.0,customer695@email.com,Core Banking System (CBS),BATCH-CBS-005,2023-07-25 00:00:00
+CUST-00696,Customer_696,65.0,Female,Retired,Biratnagar,Business,2013-04-01,1314310.73,343.0,Pending,Medium,9834156684.0,customer696@email.com,Core Banking System (CBS),BATCH-CBS-019,2023-03-01 00:00:00
+CUST-00697,Customer_697,62.0,Female,Business,Hetauda,Business,2014-04-17,1514361.48,396.0,Pending,Medium,9828176954.0,customer697@email.com,Core Banking System (CBS),BATCH-CBS-008,2023-09-13 00:00:00
+CUST-00698,Customer_698,18.0,Female,Retired,Dharan,Loan Account,2016-08-21,1905344.63,853.0,Verified,Low,9896104027.0,customer698@email.com,Core Banking System (CBS),BATCH-CBS-017,2023-02-03 00:00:00
+CUST-00699,Customer_699,39.0,Female,Government,Pokhara,Fixed Deposit,2016-04-25,1815729.49,526.0,Pending,Low,9896688655.0,customer699@email.com,Core Banking System (CBS),BATCH-CBS-022,2024-04-12 00:00:00
+CUST-00700,Customer_700,69.0,Male,Retired,Kathmandu,Business,2022-01-19,1448846.33,735.0,Expired,Medium,9866420024.0,customer700@email.com,Core Banking System (CBS),BATCH-CBS-015,2023-02-21 00:00:00
+CUST-00701,Customer_701,34.0,Male,Salaried,Kathmandu,Current,2013-02-04,1498574.12,678.0,Verified,Low,9860259293.0,N/A,Core Banking System (CBS),BATCH-CBS-001,2024-01-05 00:00:00
+CUST-00702,Customer_702,24.0,Male,Business,Biratnagar,Loan Account,2022-05-31,1048026.915,477.0,Verified,Low,9861335545.0,customer702@email.com,Core Banking System (CBS),BATCH-CBS-001,2024-12-22 00:00:00
+CUST-00703,Customer_703,,Female,Student,Dharan,Savings,2021-04-04,206482.02,726.0,Verified,High,9870201634.0,customer703@email.com,Core Banking System (CBS),BATCH-CBS-023,2023-07-23 00:00:00
+CUST-00704,Customer_704,62.0,Male,Salaried,Pokhara,Loan Account,2021-03-28,1142238.1,606.0,Rejected,Low,9860666702.0,customer704@email.com,Core Banking System (CBS),BATCH-CBS-011,2023-10-08 00:00:00
+CUST-00705,Customer_705,21.0,Male,Student,Lalitpur,Current,2014-07-17,37716.91,803.0,Verified,Medium,9860418290.0,customer705@email.com,Core Banking System (CBS),BATCH-CBS-027,2024-01-13 00:00:00
+CUST-00706,Customer_706,53.0,Male,Retired,Butwal,Fixed Deposit,2016-01-28,965230.41,567.0,Verified,High,9820770971.0,N/A,Core Banking System (CBS),BATCH-CBS-004,2024-04-20 00:00:00
+CUST-00707,Customer_707,23.0,Female,Student,Butwal,Savings,2022-06-12,421488.81,885.0,Verified,Low,9898824290.0,customer707@email.com,Core Banking System (CBS),BATCH-CBS-028,2024-06-01 00:00:00
+CUST-00708,Customer_708,48.0,Male,Retired,Bhaktapur,Savings,2015-06-12,692687.12,307.0,Pending,Low,9882383656.0,customer708@email.com,Core Banking System (CBS),BATCH-CBS-014,2024-02-11 00:00:00
+CUST-00709,Customer_709,36.0,Female,Student,Pokhara,Fixed Deposit,2022-02-01,1551833.67,807.0,Verified,Medium,9827849589.0,N/A,Core Banking System (CBS),BATCH-CBS-023,2024-10-12 00:00:00
+CUST-00710,Customer_710,61.0,Female,Government,Dharan,Loan Account,2019-12-14,1882533.77,,Verified,High,9897715861.0,customer710@email.com,Core Banking System (CBS),BATCH-CBS-005,2023-05-07 00:00:00
+CUST-00711,Customer_711,56.0,Male,Salaried,Hetauda,Current,2018-01-13,145760.13,596.0,Verified,High,9856676884.0,customer711@email.com,Core Banking System (CBS),BATCH-CBS-016,2024-11-28 00:00:00
+CUST-00712,Customer_712,44.0,Male,Salaried,Hetauda,Loan Account,2015-07-31,1068950.17,463.0,Expired,Medium,9825922674.0,customer712@email.com,Core Banking System (CBS),BATCH-CBS-003,2023-02-01 00:00:00
+CUST-00713,Customer_713,27.0,Female,Student,Bhaktapur,Current,2018-04-01,1765184.44,784.0,Verified,Low,9833954324.0,customer713@email.com,Core Banking System (CBS),BATCH-CBS-008,2023-09-05 00:00:00
+CUST-00714,Customer_714,43.0,Female,Salaried,Biratnagar,Business,2017-07-22,165934.56,896.0,Verified,Medium,9882109613.0,N/A,Core Banking System (CBS),BATCH-CBS-013,2024-01-17 00:00:00
+CUST-00715,Customer_715,,Female,Government,Dharan,Loan Account,2016-03-12,1649203.58,371.0,Pending,Low,N/A,customer715@email.com,Core Banking System (CBS),BATCH-CBS-003,2024-05-15 00:00:00
+CUST-00716,Customer_716,56.0,Female,Salaried,Bhaktapur,Fixed Deposit,2018-01-17,1048026.915,866.0,Verified,Low,9880980044.0,customer716@email.com,Core Banking System (CBS),BATCH-CBS-024,2024-08-31 00:00:00
+CUST-00717,Customer_717,20.0,Male,Retired,Kathmandu,Current,2018-05-11,644867.31,858.0,Expired,Low,9827092236.0,customer717@email.com,Core Banking System (CBS),BATCH-CBS-026,2024-04-01 00:00:00
+CUST-00718,Customer_718,62.0,Male,Business,Butwal,Current,2019-12-10,1954955.31,537.0,Verified,Low,9839888974.0,customer718@email.com,Core Banking System (CBS),BATCH-CBS-004,2023-07-01 00:00:00
+CUST-00719,Customer_719,30.0,Female,Business,Dharan,Current,2020-08-02,402517.32,403.0,Verified,Medium,9810466177.0,customer719@email.com,Core Banking System (CBS),BATCH-CBS-004,2024-04-30 00:00:00
+CUST-00720,Customer_720,67.0,Male,Self-Employed,Bhaktapur,Business,2014-07-15,1048026.915,509.0,Verified,Low,9813051483.0,N/A,Core Banking System (CBS),BATCH-CBS-011,2024-08-23 00:00:00
+CUST-00721,Customer_721,45.0,Male,Salaried,Kathmandu,Savings,2017-04-04,1643060.02,853.0,Verified,Low,9850045602.0,customer721@email.com,Core Banking System (CBS),BATCH-CBS-012,2024-07-18 00:00:00
+CUST-00722,Customer_722,37.0,Female,Student,Pokhara,Business,2021-09-22,83325.81,767.0,Verified,Low,9872143331.0,customer722@email.com,Core Banking System (CBS),BATCH-CBS-029,2023-12-25 00:00:00
+CUST-00723,Customer_723,45.0,Female,Salaried,Bhaktapur,Loan Account,2019-02-18,1341100.53,753.0,Verified,High,9883074216.0,customer723@email.com,Core Banking System (CBS),BATCH-CBS-010,2023-12-19 00:00:00
+CUST-00724,Customer_724,25.0,Male,Retired,Biratnagar,Savings,2018-03-08,1903148.4,567.0,Pending,Medium,9866925500.0,customer724@email.com,Core Banking System (CBS),BATCH-CBS-005,2023-06-17 00:00:00
+CUST-00725,Customer_725,58.0,Male,Government,Biratnagar,Loan Account,2013-04-01,249315.71,685.0,Verified,Low,N/A,customer725@email.com,Core Banking System (CBS),BATCH-CBS-013,2023-09-22 00:00:00
+CUST-00726,Customer_726,,Female,Salaried,Biratnagar,Savings,2019-10-29,1048026.915,686.0,Verified,Low,9860905625.0,customer726@email.com,Core Banking System (CBS),BATCH-CBS-025,2024-12-06 00:00:00
+CUST-00727,Customer_727,18.0,Male,Salaried,Dharan,Business,2015-05-26,1189958.5,558.0,Verified,Low,9840824989.0,customer727@email.com,Core Banking System (CBS),BATCH-CBS-027,2023-04-03 00:00:00
+CUST-00728,Customer_728,20.0,Male,Business,Hetauda,Current,2015-05-24,1233592.56,582.0,Rejected,High,9843220503.0,customer728@email.com,Core Banking System (CBS),BATCH-CBS-025,2023-10-19 00:00:00
+CUST-00729,Customer_729,30.0,Male,Government,Hetauda,Fixed Deposit,2016-05-08,1226275.41,,Verified,Medium,9871824078.0,customer729@email.com,Core Banking System (CBS),BATCH-CBS-028,2023-01-29 00:00:00
+CUST-00730,Customer_730,45.0,Female,Student,Butwal,Current,2017-07-18,598372.94,785.0,Verified,Medium,9856460773.0,N/A,Core Banking System (CBS),BATCH-CBS-005,2024-01-31 00:00:00
+CUST-00731,Customer_731,66.0,Female,Salaried,Bhaktapur,Business,2017-02-03,1870468.43,519.0,Verified,Medium,9830820038.0,customer731@email.com,Core Banking System (CBS),BATCH-CBS-021,2023-02-20 00:00:00
+CUST-00732,Customer_732,42.0,Female,Business,Pokhara,Savings,2013-04-01,1894753.57,428.0,Verified,Low,9846997080.0,customer732@email.com,Core Banking System (CBS),BATCH-CBS-022,2023-06-16 00:00:00
+CUST-00733,Customer_733,50.0,Male,Self-Employed,Bhaktapur,Current,2019-07-18,1250984.02,819.0,Verified,Medium,9835297417.0,customer733@email.com,Core Banking System (CBS),BATCH-CBS-005,2024-08-08 00:00:00
+CUST-00734,Customer_734,55.0,Female,Government,Butwal,Business,2022-06-29,1567062.03,559.0,Expired,Medium,9825145751.0,customer734@email.com,Core Banking System (CBS),BATCH-CBS-003,2023-08-08 00:00:00
+CUST-00735,Customer_735,23.0,Female,Business,Kathmandu,Loan Account,2020-07-12,1224903.71,665.0,Verified,Low,9814324134.0,customer735@email.com,Core Banking System (CBS),BATCH-CBS-017,2023-08-15 00:00:00
+CUST-00736,Customer_736,61.0,Female,Business,Butwal,Fixed Deposit,2018-07-28,969312.5,843.0,Expired,,9898610233.0,customer736@email.com,Core Banking System (CBS),BATCH-CBS-019,2024-10-24 00:00:00
+CUST-00737,Customer_737,62.0,Female,Business,Biratnagar,Current,2016-04-13,1321979.42,,Verified,Medium,9866269520.0,customer737@email.com,Core Banking System (CBS),BATCH-CBS-001,2023-08-19 00:00:00
+CUST-00738,Customer_738,49.0,Male,Salaried,Dharan,Savings,2022-05-22,1106449.9,315.0,Verified,High,9892533595.0,customer738@email.com,Core Banking System (CBS),BATCH-CBS-020,2024-11-24 00:00:00
+CUST-00739,Customer_739,62.0,Female,Salaried,Kathmandu,Loan Account,2022-12-01,1195354.25,,Expired,Low,9812099943.0,customer739@email.com,Core Banking System (CBS),BATCH-CBS-021,2023-07-31 00:00:00
+CUST-00740,Customer_740,64.0,Male,Self-Employed,Dharan,Business,2020-09-16,1567881.27,874.0,Verified,High,N/A,customer740@email.com,Core Banking System (CBS),BATCH-CBS-006,2023-10-03 00:00:00
+CUST-00741,Customer_741,38.0,Female,Retired,Biratnagar,Fixed Deposit,2019-08-16,962326.76,408.0,Rejected,Medium,9837659807.0,customer741@email.com,Core Banking System (CBS),BATCH-CBS-015,2024-10-29 00:00:00
+CUST-00742,Customer_742,33.0,Male,Retired,Lalitpur,Savings,2020-08-19,1048026.915,832.0,Verified,Low,9819031632.0,N/A,Core Banking System (CBS),BATCH-CBS-012,2024-02-24 00:00:00
+CUST-00743,Customer_743,38.0,Male,Retired,Butwal,Business,2014-05-25,328834.96,568.0,Expired,Low,9823542127.0,customer743@email.com,Core Banking System (CBS),BATCH-CBS-024,2024-06-09 00:00:00
+CUST-00744,Customer_744,28.0,Male,Government,Butwal,Business,2021-06-18,877775.83,461.0,Verified,Low,9889717834.0,customer744@email.com,Core Banking System (CBS),BATCH-CBS-007,2023-01-21 00:00:00
+CUST-00745,Customer_745,54.0,Female,Government,Pokhara,Current,2014-06-07,1449928.29,559.0,Verified,Medium,9814506531.0,customer745@email.com,Core Banking System (CBS),BATCH-CBS-021,2024-11-29 00:00:00
+CUST-00746,Customer_746,53.0,Male,Self-Employed,Bhaktapur,Current,2020-02-20,1186964.02,401.0,Verified,Low,9869920305.0,customer746@email.com,Core Banking System (CBS),BATCH-CBS-024,2023-01-10 00:00:00
+CUST-00747,Customer_747,52.0,Female,Government,Kathmandu,Savings,2019-10-04,1300938.08,805.0,Verified,Low,9890233330.0,customer747@email.com,Core Banking System (CBS),BATCH-CBS-005,2024-04-30 00:00:00
+CUST-00748,Customer_748,36.0,Male,Retired,Hetauda,Business,2019-04-29,959078.58,870.0,Verified,Medium,9816533225.0,customer748@email.com,Core Banking System (CBS),BATCH-CBS-030,2023-05-16 00:00:00
+CUST-00749,Customer_749,37.0,Male,Retired,Dharan,Current,2021-08-28,1231868.3,546.0,Verified,Medium,9842847661.0,customer749@email.com,Core Banking System (CBS),BATCH-CBS-014,2023-12-06 00:00:00
+CUST-00750,Customer_750,35.0,Female,Business,Kathmandu,Fixed Deposit,2022-12-01,658705.86,836.0,Verified,Low,9815937353.0,customer750@email.com,Core Banking System (CBS),BATCH-CBS-020,2023-06-27 00:00:00
+CUST-00751,Customer_751,64.0,Male,Government,Pokhara,Fixed Deposit,2017-06-04,940895.0,430.0,Verified,Low,9863991141.0,customer751@email.com,Core Banking System (CBS),BATCH-CBS-022,2024-09-07 00:00:00
+CUST-00752,Customer_752,58.0,Male,Salaried,Pokhara,Business,2014-08-17,1488813.85,652.0,Pending,Low,9868916591.0,customer752@email.com,Core Banking System (CBS),BATCH-CBS-015,2023-01-09 00:00:00
+CUST-00753,Customer_753,66.0,Female,Retired,Dharan,Current,2018-03-05,1743793.73,495.0,Verified,Medium,9841452485.0,customer753@email.com,Core Banking System (CBS),BATCH-CBS-028,2023-08-18 00:00:00
+CUST-00754,Customer_754,31.0,Male,Business,Hetauda,Savings,2021-01-12,867877.01,681.0,Verified,Medium,9882445335.0,customer754@email.com,Core Banking System (CBS),BATCH-CBS-007,2023-09-16 00:00:00
+CUST-00755,Customer_755,32.0,Male,Business,Bhaktapur,Savings,2021-07-21,88279.65,526.0,Verified,Low,9839161379.0,customer755@email.com,Core Banking System (CBS),BATCH-CBS-003,2024-09-14 00:00:00
+CUST-00756,Customer_756,48.0,Male,Business,Dharan,Savings,2018-09-27,324183.42,775.0,Verified,Medium,9817575790.0,customer756@email.com,Core Banking System (CBS),BATCH-CBS-029,2023-11-09 00:00:00
+CUST-00757,Customer_757,18.0,Female,Salaried,Dharan,Fixed Deposit,2017-01-11,1048026.915,,Verified,Medium,9828808678.0,customer757@email.com,Core Banking System (CBS),BATCH-CBS-004,2024-12-30 00:00:00
+CUST-00758,Customer_758,20.0,Male,Retired,Biratnagar,Current,2015-02-10,1306872.78,564.0,Verified,Medium,9877631755.0,N/A,Core Banking System (CBS),BATCH-CBS-005,2024-12-27 00:00:00
+CUST-00759,Customer_759,33.0,Female,Business,Hetauda,Current,2020-06-03,665296.94,671.0,Expired,Medium,9848824283.0,customer759@email.com,Core Banking System (CBS),BATCH-CBS-025,2024-10-20 00:00:00
+CUST-00760,Customer_760,40.0,Female,Self-Employed,Bhaktapur,Fixed Deposit,2017-05-23,1085414.79,785.0,Pending,Low,9841428626.0,customer760@email.com,Core Banking System (CBS),BATCH-CBS-004,2023-10-09 00:00:00
+CUST-00761,Customer_761,28.0,Male,Business,Butwal,Savings,2016-09-26,987060.42,733.0,Verified,Low,9887324220.0,customer761@email.com,Core Banking System (CBS),BATCH-CBS-019,2024-03-09 00:00:00
+CUST-00762,Customer_762,29.0,Male,Student,Biratnagar,Savings,2013-08-28,163971.45,510.0,Verified,Medium,9852802529.0,customer762@email.com,Core Banking System (CBS),BATCH-CBS-024,2024-01-21 00:00:00
+CUST-00763,Customer_763,27.0,Female,Business,Lalitpur,Business,2015-07-06,807119.46,871.0,Verified,Medium,9887507357.0,customer763@email.com,Core Banking System (CBS),BATCH-CBS-013,2023-12-24 00:00:00
+CUST-00764,Customer_764,49.0,Male,Salaried,Hetauda,Loan Account,2013-12-17,441901.69,676.0,Verified,Medium,9890251151.0,N/A,Core Banking System (CBS),BATCH-CBS-012,2024-04-15 00:00:00
+CUST-00765,Customer_765,33.0,Male,Government,Bhaktapur,Current,2019-01-12,837381.18,694.0,Verified,Low,9853038943.0,customer765@email.com,Core Banking System (CBS),BATCH-CBS-014,2023-09-16 00:00:00
+CUST-00766,Customer_766,25.0,Male,Business,Pokhara,Current,2022-03-12,407952.98,749.0,Verified,High,9841796721.0,customer766@email.com,Core Banking System (CBS),BATCH-CBS-011,2023-08-12 00:00:00
+CUST-00767,Customer_767,55.0,Male,Retired,Biratnagar,Current,2018-07-20,1681064.36,,Verified,Medium,9850502136.0,customer767@email.com,Core Banking System (CBS),BATCH-CBS-026,2024-04-22 00:00:00
+CUST-00768,Customer_768,29.0,Other,Student,Bhaktapur,Loan Account,2013-05-04,349212.48,756.0,Verified,Low,9829228089.0,customer768@email.com,Core Banking System (CBS),BATCH-CBS-005,2023-11-06 00:00:00
+CUST-00769,Customer_769,41.0,Male,Self-Employed,Kathmandu,Business,2014-09-06,1921600.32,525.0,Verified,Low,9898612211.0,customer769@email.com,Core Banking System (CBS),BATCH-CBS-008,2024-11-24 00:00:00
+CUST-00770,Customer_770,45.0,Male,Government,Dharan,Loan Account,2022-07-12,832398.82,430.0,Expired,Medium,9879961132.0,customer770@email.com,Core Banking System (CBS),BATCH-CBS-009,2024-06-17 00:00:00
+CUST-00771,Customer_771,,Male,Retired,Lalitpur,Savings,2018-02-10,1692644.34,,Verified,Medium,9839667854.0,N/A,Core Banking System (CBS),BATCH-CBS-021,2024-09-30 00:00:00
+CUST-00772,Customer_772,45.0,Female,Business,Butwal,Savings,2022-10-17,1257900.87,775.0,Pending,Low,9865507111.0,customer772@email.com,Core Banking System (CBS),BATCH-CBS-003,2024-02-11 00:00:00
+CUST-00773,Customer_773,53.0,Male,Student,Dharan,Current,2017-11-05,1470965.25,576.0,Rejected,High,9850332555.0,customer773@email.com,Core Banking System (CBS),BATCH-CBS-008,2024-08-21 00:00:00
+CUST-00774,Customer_774,43.0,Male,Student,Kathmandu,Fixed Deposit,2022-02-17,1535680.05,455.0,Verified,Low,9846930534.0,N/A,Core Banking System (CBS),BATCH-CBS-018,2023-04-15 00:00:00
+CUST-00775,Customer_775,25.0,Female,Government,Kathmandu,Current,2013-05-02,1010184.92,517.0,Verified,Low,9818181595.0,customer775@email.com,Core Banking System (CBS),BATCH-CBS-020,2023-01-08 00:00:00
+CUST-00776,Customer_776,67.0,Female,Self-Employed,Lalitpur,Fixed Deposit,2019-06-29,1087057.75,489.0,Verified,High,9884721440.0,customer776@email.com,Core Banking System (CBS),BATCH-CBS-020,2023-12-06 00:00:00
+CUST-00777,Customer_777,45.0,Male,Salaried,Butwal,Loan Account,2016-07-18,1028477.74,716.0,Rejected,High,9889412216.0,customer777@email.com,Core Banking System (CBS),BATCH-CBS-024,2024-11-09 00:00:00
+CUST-00778,Customer_778,45.0,Male,Business,Pokhara,Savings,2018-03-10,1176528.7,845.0,Verified,Medium,9833505978.0,N/A,Core Banking System (CBS),BATCH-CBS-020,2024-01-19 00:00:00
+CUST-00779,Customer_779,54.0,Male,Student,Biratnagar,Current,2016-07-28,59759.5,340.0,Verified,High,9894019376.0,customer779@email.com,Core Banking System (CBS),BATCH-CBS-010,2024-07-28 00:00:00
+CUST-00780,Customer_780,58.0,Male,Self-Employed,Hetauda,Loan Account,2018-06-20,791634.82,606.0,Verified,Low,9867337891.0,customer780@email.com,Core Banking System (CBS),BATCH-CBS-025,2024-10-24 00:00:00
+CUST-00781,Customer_781,53.0,Male,Retired,Butwal,Savings,2015-01-17,1212771.24,637.0,Pending,High,9884605013.0,customer781@email.com,Core Banking System (CBS),BATCH-CBS-023,2024-08-31 00:00:00
+CUST-00782,Customer_782,44.0,Male,Student,Hetauda,Current,2015-10-28,1195849.41,,Verified,Low,9876521096.0,customer782@email.com,Core Banking System (CBS),BATCH-CBS-001,2023-12-06 00:00:00
+CUST-00783,Customer_783,,Male,Self-Employed,Bhaktapur,Current,2018-04-27,1586119.23,374.0,Pending,Low,N/A,customer783@email.com,Core Banking System (CBS),BATCH-CBS-028,2023-12-06 00:00:00
+CUST-00784,Customer_784,26.0,Male,Retired,Kathmandu,Current,2019-10-04,1310363.67,578.0,Expired,Low,9856226575.0,customer784@email.com,Core Banking System (CBS),BATCH-CBS-028,2023-11-02 00:00:00
+CUST-00785,Customer_785,50.0,Female,Salaried,Bhaktapur,Current,2021-09-17,1048026.915,,Verified,Low,9896344420.0,customer785@email.com,Core Banking System (CBS),BATCH-CBS-022,2024-12-01 00:00:00
+CUST-00786,Customer_786,37.0,Female,Student,Pokhara,Loan Account,2018-06-17,568425.2,572.0,Verified,Low,9861157708.0,customer786@email.com,Core Banking System (CBS),BATCH-CBS-029,2023-04-21 00:00:00
+CUST-00787,Customer_787,30.0,Female,Student,Bhaktapur,Current,2022-10-08,718942.91,588.0,Verified,Low,9880392240.0,customer787@email.com,Core Banking System (CBS),BATCH-CBS-010,2024-05-08 00:00:00
+CUST-00788,Customer_788,45.0,Male,Government,Butwal,Business,2019-05-12,768310.46,,Verified,Low,9852779814.0,customer788@email.com,Core Banking System (CBS),BATCH-CBS-007,2023-03-07 00:00:00
+CUST-00789,Customer_789,65.0,Male,Business,Bhaktapur,Savings,2021-01-28,932159.8,365.0,Verified,Low,9865878146.0,customer789@email.com,Core Banking System (CBS),BATCH-CBS-017,2023-12-11 00:00:00
+CUST-00790,Customer_790,46.0,Female,Self-Employed,Pokhara,Loan Account,2014-01-06,1048026.915,,Pending,Medium,9864795619.0,customer790@email.com,Core Banking System (CBS),BATCH-CBS-020,2023-10-11 00:00:00
+CUST-00791,Customer_791,30.0,Male,Student,Pokhara,Current,2016-01-27,472348.4,547.0,Expired,Low,9830027648.0,customer791@email.com,Core Banking System (CBS),BATCH-CBS-017,2024-10-17 00:00:00
+CUST-00792,Customer_792,63.0,Male,Business,Pokhara,Current,2017-11-04,1552224.41,455.0,Expired,Low,9850250352.0,customer792@email.com,Core Banking System (CBS),BATCH-CBS-007,2023-11-29 00:00:00
+CUST-00793,Customer_793,52.0,Female,Government,Butwal,Fixed Deposit,2013-09-03,811215.06,346.0,Verified,Medium,9860527631.0,customer793@email.com,Core Banking System (CBS),BATCH-CBS-024,2023-10-11 00:00:00
+CUST-00794,Customer_794,23.0,Female,Business,Pokhara,Current,2013-04-01,1204108.91,753.0,Expired,High,9834679818.0,customer794@email.com,Core Banking System (CBS),BATCH-CBS-013,2023-09-25 00:00:00
+CUST-00795,Customer_795,,Female,Student,Kathmandu,Savings,2018-12-11,1265448.53,500.0,Pending,,9882199509.0,customer795@email.com,Core Banking System (CBS),BATCH-CBS-010,2024-11-02 00:00:00
+CUST-00796,Customer_796,68.0,Male,Salaried,Dharan,Business,2022-01-06,746324.43,423.0,Verified,Low,9873554620.0,customer796@email.com,Core Banking System (CBS),BATCH-CBS-021,2024-12-29 00:00:00
+CUST-00797,Customer_797,22.0,Male,Self-Employed,Pokhara,Fixed Deposit,2018-02-08,1025717.8,,Verified,Medium,9842342202.0,customer797@email.com,Core Banking System (CBS),BATCH-CBS-002,2024-10-29 00:00:00
+CUST-00798,Customer_798,64.0,Female,Self-Employed,Bhaktapur,Business,2013-07-13,826649.32,490.0,Verified,Low,9840245233.0,customer798@email.com,Core Banking System (CBS),BATCH-CBS-026,2023-11-02 00:00:00
+CUST-00799,Customer_799,42.0,Male,Salaried,Biratnagar,Savings,2021-10-25,139196.44,878.0,Expired,Low,9850364158.0,customer799@email.com,Core Banking System (CBS),BATCH-CBS-029,2023-12-06 00:00:00
+CUST-00800,Customer_800,19.0,Female,Student,Bhaktapur,Business,2020-04-10,874893.61,815.0,Verified,Low,9829374563.0,customer800@email.com,Core Banking System (CBS),BATCH-CBS-026,2023-06-03 00:00:00
+CUST-00801,Customer_801,27.0,Female,Self-Employed,Biratnagar,Savings,2018-02-12,195689.39,741.0,Pending,Medium,9872146184.0,customer801@email.com,Core Banking System (CBS),BATCH-CBS-008,2024-06-13 00:00:00
+CUST-00802,Customer_802,47.0,Female,Student,Bhaktapur,Savings,2016-05-25,810636.58,442.0,Verified,Low,9817734153.0,customer802@email.com,Core Banking System (CBS),BATCH-CBS-016,2023-09-04 00:00:00
+CUST-00803,Customer_803,67.0,Male,Government,Butwal,Business,2018-07-06,1186243.88,,Pending,Low,9885482164.0,customer803@email.com,Core Banking System (CBS),BATCH-CBS-013,2023-02-28 00:00:00
+CUST-00804,Customer_804,62.0,Male,Student,Bhaktapur,Savings,2017-02-15,1159250.38,,Verified,Low,9865388634.0,N/A,Core Banking System (CBS),BATCH-CBS-004,2024-09-06 00:00:00
+CUST-00805,Customer_805,22.0,Female,Business,Butwal,Current,2022-02-13,1325579.94,526.0,Verified,High,9865902739.0,customer805@email.com,Core Banking System (CBS),BATCH-CBS-008,2023-12-06 00:00:00
+CUST-00806,Customer_806,50.0,Female,Salaried,Butwal,Savings,2018-07-25,191427.75,612.0,Verified,,9884797762.0,customer806@email.com,Core Banking System (CBS),BATCH-CBS-016,2024-11-07 00:00:00
+CUST-00807,Customer_807,18.0,Male,Student,Pokhara,Loan Account,2013-03-29,1304594.37,601.0,Verified,Low,9881134297.0,customer807@email.com,Core Banking System (CBS),BATCH-CBS-021,2023-11-24 00:00:00
+CUST-00808,Customer_808,35.0,Male,Government,Kathmandu,Savings,2019-07-11,1048026.915,759.0,Pending,Medium,9827997624.0,customer808@email.com,Core Banking System (CBS),BATCH-CBS-020,2024-11-28 00:00:00
+CUST-00809,Customer_809,49.0,Male,Retired,Biratnagar,Loan Account,2014-08-22,1048026.915,700.0,Verified,Medium,9862132722.0,customer809@email.com,Core Banking System (CBS),BATCH-CBS-003,2023-05-24 00:00:00
+CUST-00810,Customer_810,,Female,Salaried,Pokhara,Savings,2019-03-13,1716114.52,850.0,Verified,Medium,9842595918.0,N/A,Core Banking System (CBS),BATCH-CBS-017,2023-01-27 00:00:00
+CUST-00811,Customer_811,66.0,Male,Self-Employed,Pokhara,Savings,2020-07-08,1048026.915,692.0,Verified,Low,9844224936.0,customer811@email.com,Core Banking System (CBS),BATCH-CBS-029,2024-11-02 00:00:00
+CUST-00812,Customer_812,28.0,Female,Retired,Dharan,Business,2019-04-08,1177236.85,506.0,Verified,High,9837291394.0,customer812@email.com,Core Banking System (CBS),BATCH-CBS-001,2024-05-24 00:00:00
+CUST-00813,Customer_813,38.0,Male,Self-Employed,Butwal,Current,2014-04-07,1197829.25,509.0,Verified,,9854327148.0,customer813@email.com,Core Banking System (CBS),BATCH-CBS-012,2023-10-30 00:00:00
+CUST-00814,Customer_814,43.0,Female,Government,Butwal,Current,2021-02-12,793922.89,414.0,Verified,Medium,9896799390.0,customer814@email.com,Core Banking System (CBS),BATCH-CBS-030,2023-09-23 00:00:00
+CUST-00815,Customer_815,42.0,Female,Government,Biratnagar,Fixed Deposit,2022-02-23,474818.69,550.0,Expired,Low,9820612653.0,N/A,Core Banking System (CBS),BATCH-CBS-011,2024-03-04 00:00:00
+CUST-00816,Customer_816,39.0,Female,Self-Employed,Bhaktapur,Business,2017-04-12,470113.4,518.0,Verified,Low,9870369365.0,customer816@email.com,Core Banking System (CBS),BATCH-CBS-005,2024-02-19 00:00:00
+CUST-00817,Customer_817,44.0,Male,Salaried,Bhaktapur,Business,2015-11-26,1767535.63,706.0,Pending,Low,9859805178.0,customer817@email.com,Core Banking System (CBS),BATCH-CBS-013,2024-02-02 00:00:00
+CUST-00818,Customer_818,66.0,Male,Self-Employed,Hetauda,Current,2021-09-21,884606.72,742.0,Rejected,Medium,9822410307.0,customer818@email.com,Core Banking System (CBS),BATCH-CBS-028,2023-02-06 00:00:00
+CUST-00819,Customer_819,30.0,Female,Student,Pokhara,Business,2017-01-19,662447.84,653.0,Verified,Low,9881891784.0,customer819@email.com,Core Banking System (CBS),BATCH-CBS-027,2024-08-20 00:00:00
+CUST-00820,Customer_820,50.0,Male,Self-Employed,Hetauda,Current,2017-04-14,898106.37,857.0,Verified,Medium,9835566010.0,customer820@email.com,Core Banking System (CBS),BATCH-CBS-019,2024-12-26 00:00:00
+CUST-00821,Customer_821,51.0,Male,Business,Lalitpur,Business,2020-10-29,1339111.41,,Verified,Low,9816917129.0,customer821@email.com,Core Banking System (CBS),BATCH-CBS-014,2024-08-08 00:00:00
+CUST-00822,Customer_822,58.0,Female,Business,Lalitpur,Savings,2014-04-19,292367.38,441.0,Rejected,Medium,9846032304.0,customer822@email.com,Core Banking System (CBS),BATCH-CBS-012,2023-07-14 00:00:00
+CUST-00823,Customer_823,52.0,Male,Retired,Hetauda,Current,2019-01-31,899418.24,800.0,Expired,Medium,9860622628.0,customer823@email.com,Core Banking System (CBS),BATCH-CBS-018,2023-12-18 00:00:00
+CUST-00824,Customer_824,18.0,Male,Business,Bhaktapur,Current,2019-01-24,1176180.86,846.0,Verified,Medium,9891197624.0,customer824@email.com,Core Banking System (CBS),BATCH-CBS-022,2023-08-16 00:00:00
+CUST-00825,Customer_825,38.0,Male,Self-Employed,Lalitpur,Loan Account,2014-11-05,1897218.13,841.0,Pending,Medium,9890922827.0,customer825@email.com,Core Banking System (CBS),BATCH-CBS-006,2024-12-03 00:00:00
+CUST-00826,Customer_826,65.0,Female,Business,Dharan,Business,2013-10-26,505803.04,806.0,Verified,Medium,N/A,customer826@email.com,Core Banking System (CBS),BATCH-CBS-025,2024-07-01 00:00:00
+CUST-00827,Customer_827,23.0,Female,Salaried,Bhaktapur,Business,2015-10-07,719142.25,895.0,Rejected,Low,9819768947.0,customer827@email.com,Core Banking System (CBS),BATCH-CBS-016,2024-10-15 00:00:00
+CUST-00828,Customer_828,45.0,Male,Business,Butwal,Current,2013-11-11,759337.82,580.0,Rejected,Medium,9835254849.0,customer828@email.com,Core Banking System (CBS),BATCH-CBS-025,2024-05-02 00:00:00
+CUST-00829,Customer_829,34.0,Male,Student,Pokhara,Savings,2021-05-07,1211470.78,,Verified,Low,9888864147.0,customer829@email.com,Core Banking System (CBS),BATCH-CBS-003,2024-11-18 00:00:00
+CUST-00830,Customer_830,22.0,Male,Salaried,Kathmandu,Savings,2020-05-09,714107.37,569.0,Verified,Medium,9885007641.0,customer830@email.com,Core Banking System (CBS),BATCH-CBS-001,2024-01-03 00:00:00
+CUST-00831,Customer_831,,Male,Retired,Pokhara,Savings,2013-04-01,1067490.34,453.0,Verified,Medium,9839127464.0,customer831@email.com,Core Banking System (CBS),BATCH-CBS-019,2024-06-03 00:00:00
+CUST-00832,Customer_832,22.0,Female,Student,Hetauda,Business,2021-05-12,1563798.87,382.0,Verified,Low,9874343201.0,customer832@email.com,Core Banking System (CBS),BATCH-CBS-003,2023-11-04 00:00:00
+CUST-00833,Customer_833,55.0,Female,Self-Employed,Bhaktapur,Loan Account,2020-02-18,1048026.915,725.0,Pending,Low,N/A,customer833@email.com,Core Banking System (CBS),BATCH-CBS-001,2023-06-24 00:00:00
+CUST-00834,Customer_834,20.0,Male,Self-Employed,Hetauda,Current,2020-10-15,893290.92,574.0,Verified,Low,9854689713.0,customer834@email.com,Core Banking System (CBS),BATCH-CBS-009,2024-11-04 00:00:00
+CUST-00835,Customer_835,40.0,Male,Self-Employed,Dharan,Fixed Deposit,2021-01-21,1728568.14,583.0,Verified,Medium,N/A,customer835@email.com,Core Banking System (CBS),BATCH-CBS-007,2024-07-25 00:00:00
+CUST-00836,Customer_836,54.0,Male,Student,Bhaktapur,Loan Account,2016-03-31,1116722.36,472.0,Verified,High,9812058055.0,customer836@email.com,Core Banking System (CBS),BATCH-CBS-002,2023-07-05 00:00:00
+CUST-00837,Customer_837,54.0,Female,Student,Pokhara,Fixed Deposit,2021-04-15,1080271.77,,Verified,Medium,9838428357.0,customer837@email.com,Core Banking System (CBS),BATCH-CBS-030,2023-10-28 00:00:00
+CUST-00838,Customer_838,27.0,Male,Student,Dharan,Loan Account,2014-06-24,69341.34,362.0,Verified,Medium,N/A,customer838@email.com,Core Banking System (CBS),BATCH-CBS-002,2023-04-10 00:00:00
+CUST-00839,Customer_839,27.0,Female,Salaried,Dharan,Savings,2014-06-28,1973399.27,372.0,Verified,High,9825745913.0,customer839@email.com,Core Banking System (CBS),BATCH-CBS-026,2024-04-27 00:00:00
+CUST-00840,Customer_840,36.0,Female,Government,Dharan,Business,2015-08-27,246818.65,674.0,Verified,Low,9874279671.0,customer840@email.com,Core Banking System (CBS),BATCH-CBS-013,2023-05-12 00:00:00
+CUST-00841,Customer_841,34.0,Female,Salaried,Biratnagar,Fixed Deposit,2022-02-27,463030.69,807.0,Rejected,Low,9842560305.0,customer841@email.com,Core Banking System (CBS),BATCH-CBS-017,2023-09-22 00:00:00
+CUST-00842,Customer_842,,Male,Retired,Bhaktapur,Loan Account,2021-01-06,104341.98,697.0,Pending,Medium,9891121400.0,customer842@email.com,Core Banking System (CBS),BATCH-CBS-010,2024-07-26 00:00:00
+CUST-00843,Customer_843,31.0,Female,Government,Lalitpur,Business,2014-05-03,1280365.93,419.0,Verified,Medium,9837449289.0,customer843@email.com,Core Banking System (CBS),BATCH-CBS-021,2023-07-07 00:00:00
+CUST-00844,Customer_844,26.0,Male,Business,Lalitpur,Fixed Deposit,2015-12-17,450177.65,736.0,Verified,High,9863235053.0,customer844@email.com,Core Banking System (CBS),BATCH-CBS-023,2024-11-27 00:00:00
+CUST-00845,Customer_845,63.0,Male,Retired,Bhaktapur,Current,2017-06-18,360840.86,764.0,Verified,Low,9842122457.0,customer845@email.com,Core Banking System (CBS),BATCH-CBS-017,2023-12-10 00:00:00
+CUST-00846,Customer_846,18.0,Female,Retired,Bhaktapur,Loan Account,2017-10-19,178022.61,585.0,Verified,Low,9884098828.0,customer846@email.com,Core Banking System (CBS),BATCH-CBS-025,2024-11-01 00:00:00
+CUST-00847,Customer_847,68.0,Female,Retired,Biratnagar,Current,2014-07-17,207514.61,564.0,Verified,Low,9853166435.0,N/A,Core Banking System (CBS),BATCH-CBS-014,2023-04-02 00:00:00
+CUST-00848,Customer_848,62.0,Male,Student,Lalitpur,Savings,2016-09-05,1169756.73,619.0,Expired,Low,9847991562.0,N/A,Core Banking System (CBS),BATCH-CBS-014,2023-08-16 00:00:00
+CUST-00849,Customer_849,30.0,Male,Salaried,Bhaktapur,Current,2014-06-25,1048026.915,675.0,Verified,Low,9861091554.0,customer849@email.com,Core Banking System (CBS),BATCH-CBS-023,2023-12-30 00:00:00
+CUST-00850,Customer_850,21.0,Male,Student,Bhaktapur,Current,2016-07-03,795360.6,388.0,Verified,Medium,9872579077.0,customer850@email.com,Core Banking System (CBS),BATCH-CBS-013,2023-08-17 00:00:00
+CUST-00851,Customer_851,18.0,Male,Government,Hetauda,Loan Account,2017-12-20,960314.27,502.0,Verified,Low,9881625307.0,customer851@email.com,Core Banking System (CBS),BATCH-CBS-003,2023-11-11 00:00:00
+CUST-00852,Customer_852,66.0,Male,Retired,Biratnagar,Savings,2015-05-14,1372249.5,,Verified,Medium,9897069904.0,customer852@email.com,Core Banking System (CBS),BATCH-CBS-021,2024-03-06 00:00:00
+CUST-00853,Customer_853,57.0,Male,Government,Biratnagar,Current,2013-02-10,35742.2,521.0,Pending,Low,9858219001.0,customer853@email.com,Core Banking System (CBS),BATCH-CBS-018,2023-12-06 00:00:00
+CUST-00854,Customer_854,49.0,Male,Retired,Pokhara,Business,2016-09-02,646938.18,340.0,Verified,Medium,9851395738.0,customer854@email.com,Core Banking System (CBS),BATCH-CBS-018,2023-12-06 00:00:00
+CUST-00855,Customer_855,51.0,Female,Salaried,Biratnagar,Fixed Deposit,2015-10-17,1946222.4,367.0,Verified,Low,9845106207.0,N/A,Core Banking System (CBS),BATCH-CBS-020,2023-09-24 00:00:00
+CUST-00856,Customer_856,45.0,Female,Student,Kathmandu,Current,2015-11-17,1160644.35,,Verified,Low,9858270683.0,customer856@email.com,Core Banking System (CBS),BATCH-CBS-005,2024-08-22 00:00:00
+CUST-00857,Customer_857,48.0,Female,Retired,Lalitpur,Savings,2015-12-31,509194.94,897.0,Verified,,9878829070.0,customer857@email.com,Core Banking System (CBS),BATCH-CBS-009,2023-10-29 00:00:00
+CUST-00858,Customer_858,25.0,Male,Retired,Pokhara,Current,2013-04-01,1043938.36,426.0,Verified,High,9876743428.0,customer858@email.com,Core Banking System (CBS),BATCH-CBS-003,2024-04-19 00:00:00
+CUST-00859,Customer_859,56.0,Female,Self-Employed,Kathmandu,Fixed Deposit,2013-04-24,685964.32,554.0,Verified,Medium,9872546007.0,customer859@email.com,Core Banking System (CBS),BATCH-CBS-010,2023-05-01 00:00:00
+CUST-00860,Customer_860,43.0,Female,Self-Employed,Bhaktapur,Savings,2015-12-20,1064957.73,315.0,Verified,Low,N/A,customer860@email.com,Core Banking System (CBS),BATCH-CBS-003,2024-04-26 00:00:00
+CUST-00861,Customer_861,51.0,Female,Government,Hetauda,Loan Account,2019-06-17,252357.28,776.0,Verified,Low,9873013937.0,customer861@email.com,Core Banking System (CBS),BATCH-CBS-017,2023-02-24 00:00:00
+CUST-00862,Customer_862,20.0,Female,Student,Hetauda,Savings,2021-04-23,266296.59,361.0,Pending,High,9852980983.0,customer862@email.com,Core Banking System (CBS),BATCH-CBS-030,2024-10-11 00:00:00
+CUST-00863,Customer_863,67.0,Female,Government,Bhaktapur,Loan Account,2018-01-26,287941.18,731.0,Verified,Low,N/A,N/A,Core Banking System (CBS),BATCH-CBS-007,2024-08-20 00:00:00
+CUST-00864,Customer_864,29.0,Female,Salaried,Pokhara,Savings,2022-03-28,1879699.76,567.0,Pending,Low,9859755172.0,customer864@email.com,Core Banking System (CBS),BATCH-CBS-026,2024-08-17 00:00:00
+CUST-00865,Customer_865,18.0,Male,Retired,Biratnagar,Fixed Deposit,2017-09-29,1048026.915,334.0,Verified,Medium,9851999682.0,customer865@email.com,Core Banking System (CBS),BATCH-CBS-005,2024-09-27 00:00:00
+CUST-00866,Customer_866,61.0,Female,Salaried,Dharan,Fixed Deposit,2018-01-16,325601.41,875.0,Expired,High,9865556767.0,N/A,Core Banking System (CBS),BATCH-CBS-018,2023-03-14 00:00:00
+CUST-00867,Customer_867,22.0,Female,Self-Employed,Hetauda,Savings,2015-12-03,377509.82,,Verified,Low,9816135823.0,customer867@email.com,Core Banking System (CBS),BATCH-CBS-011,2024-04-28 00:00:00
+CUST-00868,Customer_868,47.0,Female,Retired,Dharan,Current,2019-08-10,1461928.12,861.0,Verified,Low,N/A,customer868@email.com,Core Banking System (CBS),BATCH-CBS-013,2023-07-19 00:00:00
+CUST-00869,Customer_869,47.0,Female,Government,Bhaktapur,Fixed Deposit,2014-01-27,313171.53,768.0,Verified,High,9839698906.0,N/A,Core Banking System (CBS),BATCH-CBS-019,2024-05-27 00:00:00
+CUST-00870,Customer_870,34.0,Male,Salaried,Dharan,Loan Account,2019-12-03,469888.03,624.0,Verified,Low,9829585415.0,customer870@email.com,Core Banking System (CBS),BATCH-CBS-021,2023-05-03 00:00:00
+CUST-00871,Customer_871,65.0,Male,Business,Butwal,Loan Account,2016-05-15,1926730.32,603.0,Verified,Low,9812176998.0,customer871@email.com,Core Banking System (CBS),BATCH-CBS-025,2024-11-28 00:00:00
+CUST-00872,Customer_872,64.0,Female,Student,Pokhara,Business,2022-05-16,511357.74,,Verified,Medium,9845000508.0,customer872@email.com,Core Banking System (CBS),BATCH-CBS-027,2024-01-26 00:00:00
+CUST-00873,Customer_873,40.0,Female,Student,Kathmandu,Loan Account,2019-01-21,1048026.915,500.0,Verified,High,9884264220.0,customer873@email.com,Core Banking System (CBS),BATCH-CBS-021,2024-06-26 00:00:00
+CUST-00874,Customer_874,32.0,Female,Business,Pokhara,Business,2017-04-24,1957283.94,744.0,Expired,Low,9888387434.0,customer874@email.com,Core Banking System (CBS),BATCH-CBS-022,2023-11-02 00:00:00
+CUST-00875,Customer_875,54.0,Male,Self-Employed,Lalitpur,Savings,2022-03-04,749219.24,623.0,Verified,High,9887731247.0,customer875@email.com,Core Banking System (CBS),BATCH-CBS-021,2024-02-28 00:00:00
+CUST-00876,Customer_876,38.0,Male,Retired,Biratnagar,Savings,2019-07-10,36014.47,334.0,Verified,Medium,9866046380.0,customer876@email.com,Core Banking System (CBS),BATCH-CBS-003,2023-02-25 00:00:00
+CUST-00877,Customer_877,31.0,Female,Student,Biratnagar,Savings,2017-10-28,489050.43,781.0,Pending,Low,9849620038.0,customer877@email.com,Core Banking System (CBS),BATCH-CBS-010,2023-06-04 00:00:00
+CUST-00878,Customer_878,19.0,Female,Business,Pokhara,Current,2017-12-07,1661923.51,779.0,Verified,High,9830456313.0,customer878@email.com,Core Banking System (CBS),BATCH-CBS-023,2023-05-21 00:00:00
+CUST-00879,Customer_879,28.0,Female,Government,Bhaktapur,Current,2022-07-31,1729353.06,364.0,Verified,Low,9836332415.0,N/A,Core Banking System (CBS),BATCH-CBS-014,2023-07-25 00:00:00
+CUST-00880,Customer_880,68.0,Male,Business,Bhaktapur,Business,2022-05-13,1537270.21,307.0,Verified,Low,9854273769.0,customer880@email.com,Core Banking System (CBS),BATCH-CBS-024,2023-12-17 00:00:00
+CUST-00881,Customer_881,56.0,Male,Self-Employed,Butwal,Loan Account,2018-11-13,227106.53,600.0,Rejected,Medium,9840872577.0,customer881@email.com,Core Banking System (CBS),BATCH-CBS-028,2024-02-24 00:00:00
+CUST-00882,Customer_882,55.0,Male,Retired,Butwal,Loan Account,2013-09-04,1591225.23,642.0,Expired,Low,9860981231.0,customer882@email.com,Core Banking System (CBS),BATCH-CBS-008,2024-08-06 00:00:00
+CUST-00883,Customer_883,,Female,Salaried,Biratnagar,Savings,2019-10-14,1837436.92,730.0,Expired,Low,9886475853.0,customer883@email.com,Core Banking System (CBS),BATCH-CBS-002,2024-04-13 00:00:00
+CUST-00884,Customer_884,55.0,Male,Student,Butwal,Fixed Deposit,2022-02-21,1201618.48,723.0,Verified,Low,9842981324.0,customer884@email.com,Core Banking System (CBS),BATCH-CBS-008,2023-05-27 00:00:00
+CUST-00885,Customer_885,67.0,Male,Salaried,Hetauda,Current,2015-10-10,1881809.84,631.0,Pending,Low,9877015110.0,customer885@email.com,Core Banking System (CBS),BATCH-CBS-003,2023-11-20 00:00:00
+CUST-00886,Customer_886,51.0,Female,Business,Hetauda,Current,2013-04-24,1653850.93,737.0,Verified,Medium,9883905989.0,customer886@email.com,Core Banking System (CBS),BATCH-CBS-030,2023-07-04 00:00:00
+CUST-00887,Customer_887,35.0,Female,Retired,Kathmandu,Savings,2013-05-30,1334276.06,887.0,Verified,Medium,9897859993.0,customer887@email.com,Core Banking System (CBS),BATCH-CBS-014,2023-03-24 00:00:00
+CUST-00888,Customer_888,47.0,Male,Retired,Butwal,Current,2021-12-28,1154793.29,473.0,Verified,High,9855307111.0,customer888@email.com,Core Banking System (CBS),BATCH-CBS-004,2024-05-14 00:00:00
+CUST-00889,Customer_889,32.0,Female,Self-Employed,Kathmandu,Savings,2016-02-08,697798.76,858.0,Verified,Low,9844537812.0,N/A,Core Banking System (CBS),BATCH-CBS-015,2023-12-07 00:00:00
+CUST-00890,Customer_890,,Male,Retired,Butwal,Business,2016-05-04,319415.6,826.0,Verified,Low,9875581613.0,customer890@email.com,Core Banking System (CBS),BATCH-CBS-020,2024-10-08 00:00:00
+CUST-00891,Customer_891,68.0,Male,Retired,Biratnagar,Loan Account,2017-04-26,1210302.89,325.0,Verified,Low,9896126771.0,customer891@email.com,Core Banking System (CBS),BATCH-CBS-020,2023-07-01 00:00:00
+CUST-00892,Customer_892,51.0,Male,Retired,Biratnagar,Fixed Deposit,2018-09-10,636905.0,705.0,Verified,Low,9875846624.0,customer892@email.com,Core Banking System (CBS),BATCH-CBS-002,2023-11-17 00:00:00
+CUST-00893,Customer_893,69.0,Male,Business,Kathmandu,Loan Account,2017-10-24,1733010.9,531.0,Verified,Low,9871851421.0,customer893@email.com,Core Banking System (CBS),BATCH-CBS-010,2024-10-11 00:00:00
+CUST-00894,Customer_894,,Male,Retired,Pokhara,Loan Account,2016-06-29,1986680.54,,Pending,Medium,9832579937.0,customer894@email.com,Core Banking System (CBS),BATCH-CBS-022,2023-03-01 00:00:00
+CUST-00895,Customer_895,50.0,Male,Government,Biratnagar,Business,2016-10-14,1048026.915,849.0,Verified,High,9857268285.0,customer895@email.com,Core Banking System (CBS),BATCH-CBS-024,2023-01-05 00:00:00
+CUST-00896,Customer_896,41.0,Male,Retired,Pokhara,Current,2014-02-14,181872.91,,Pending,High,9832718459.0,N/A,Core Banking System (CBS),BATCH-CBS-022,2024-04-07 00:00:00
+CUST-00897,Customer_897,32.0,Female,Retired,Bhaktapur,Fixed Deposit,2014-09-19,578082.51,478.0,Verified,Low,9828784915.0,customer897@email.com,Core Banking System (CBS),BATCH-CBS-024,2023-10-08 00:00:00
+CUST-00898,Customer_898,47.0,Male,Salaried,Hetauda,Current,2022-07-17,219110.15,,Pending,High,9883356206.0,N/A,Core Banking System (CBS),BATCH-CBS-006,2023-08-03 00:00:00
+CUST-00899,Customer_899,59.0,Female,Business,Kathmandu,Loan Account,2017-12-16,1301372.78,754.0,Verified,Low,9875540707.0,customer899@email.com,Core Banking System (CBS),BATCH-CBS-004,2023-06-22 00:00:00
+CUST-00900,Customer_900,68.0,Male,Self-Employed,Dharan,Savings,2013-12-02,1530616.54,647.0,Verified,Low,9834702473.0,customer900@email.com,Core Banking System (CBS),BATCH-CBS-001,2024-08-13 00:00:00
